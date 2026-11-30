@@ -6011,7 +6011,7 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 140085,Nippon India Mutual Fund,Nippon India ETF Nifty Next 50 Junior BeES,INF732E01045,,Open Ended Schemes,Other Scheme - Other  ETFs
 140086,Nippon India Mutual Fund,Nippon India ETF Nifty 1D Rate Liquid BeES,INF732E01037,,Open Ended Schemes,Other Scheme - Other  ETFs
 140087,Nippon India Mutual Fund,Nippon India ETF Nifty Bank BeES,INF204KB15I9,,Open Ended Schemes,Other Scheme - Other  ETFs
-140088,Nippon India Mutual Fund,Nippon India ETF Gold BeES,INF204KB17I5,,Open Ended Schemes,Other Scheme - Gold ETF
+140088,Nippon India Mutual Fund,Nippon India ETF Gold BeES,INF204KB17I5,,Open Ended Schemes,Exchange Traded Funds
 140089,Nippon India Mutual Fund,Nippon India ETF Nifty PSU Bank BeES,INF204KB16I7,,Open Ended Schemes,Other Scheme - Other  ETFs
 140094,Nippon India Mutual Fund,Nippon India ETF Nifty 50 Shariah BeES,INF732E01128,,Open Ended Schemes,Other Scheme - Other  ETFs
 140095,Nippon India Mutual Fund,Nippon India ETF Hang Seng BeES,INF204KB19I1,,Open Ended Schemes,Other Scheme - Other  ETFs
@@ -9754,10 +9754,10 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 148452,Edelweiss Mutual Fund,BHARAT Bond FOF- April 2031,INF754K01LL6,,Open Ended Schemes,Other Scheme - FoF Domestic
 148453,Edelweiss Mutual Fund,BHARAT Bond FOF- April 2031,INF754K01LP7,INF754K01LQ5,Open Ended Schemes,Other Scheme - FoF Domestic
 148456,ICICI Prudential Mutual Fund,ICICI Prudential Nifty Alpha Low- Volatility 30 ETF,INF109KC17V7,,Open Ended Schemes,Other Scheme - Other  ETFs
-148457,Nippon India Mutual Fund,Nippon India Multi Asset Allocation Fund,INF204KB19V4,,Open Ended Schemes,Hybrid Scheme - Multi Asset Allocation
-148458,Nippon India Mutual Fund,Nippon India Multi Asset Allocation Fund,INF204KB10W1,INF204KB11W9,Open Ended Schemes,Hybrid Scheme - Multi Asset Allocation
-148459,Nippon India Mutual Fund,Nippon India Multi Asset Allocation Fund,INF204KB16V0,,Open Ended Schemes,Hybrid Scheme - Multi Asset Allocation
-148460,Nippon India Mutual Fund,Nippon India Multi Asset Allocation Fund,INF204KB17V8,INF204KB18V6,Open Ended Schemes,Hybrid Scheme - Multi Asset Allocation
+148457,Nippon India Mutual Fund,Nippon India Multi Asset Allocation Fund,INF204KB19V4,,Open Ended Schemes,Hybrid Schemes - Multi Asset Allocation Fund
+148458,Nippon India Mutual Fund,Nippon India Multi Asset Allocation Fund,INF204KB10W1,INF204KB11W9,Open Ended Schemes,Hybrid Schemes - Multi Asset Allocation Fund
+148459,Nippon India Mutual Fund,Nippon India Multi Asset Allocation Fund,INF204KB16V0,,Open Ended Schemes,Hybrid Schemes - Multi Asset Allocation Fund
+148460,Nippon India Mutual Fund,Nippon India Multi Asset Allocation Fund,INF204KB17V8,INF204KB18V6,Open Ended Schemes,Hybrid Schemes - Multi Asset Allocation Fund
 148461,HDFC Mutual Fund,HDFC NIFTY BANK ETF,INF179KC1HY0,,Open Ended Schemes,Other Scheme - Other  ETFs
 148466,ICICI Prudential Mutual Fund,ICICI Prudential Nifty IT ETF,INF109KC16I6,,Open Ended Schemes,Other Scheme - Other  ETFs
 148467,Mahindra Manulife Mutual Fund,Mahindra Manulife Arbitrage Fund,INF174V01978,,Open Ended Schemes,Hybrid Schemes - Arbitrage Fund
@@ -9897,10 +9897,10 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 148660,PGIM India Mutual Fund,PGIM India Balanced Advantage Fund,INF663L01V80,INF663L01V98,Open Ended Schemes,Hybrid Scheme - Dynamic Asset Allocation or Balanced Advantage
 148661,Kotak Mahindra Mutual Fund,Kotak US Specific Equity Passive FOF,INF174KA1FR5,,Open Ended Schemes,Other Scheme - FoF Overseas
 148662,Kotak Mahindra Mutual Fund,Kotak US Specific Equity Passive FOF,INF174KA1FQ7,,Open Ended Schemes,Other Scheme - FoF Overseas
-148663,Nippon India Mutual Fund,Nippon India Multi - Asset Omni FoF,INF204KB13Y1,,Open Ended Schemes,Other Scheme - FoF Domestic
-148664,Nippon India Mutual Fund,Nippon India Multi - Asset Omni FoF,INF204KB17Y2,INF204KB18Y0,Open Ended Schemes,Other Scheme - FoF Domestic
-148665,Nippon India Mutual Fund,Nippon India Multi - Asset Omni FoF,INF204KB14Y9,INF204KB15Y6,Open Ended Schemes,Other Scheme - FoF Domestic
-148666,Nippon India Mutual Fund,Nippon India Multi - Asset Omni FoF,INF204KB16Y4,,Open Ended Schemes,Other Scheme - FoF Domestic
+148663,Nippon India Mutual Fund,Nippon India Multi - Asset Omni FoF,INF204KB13Y1,,Open Ended Schemes,Fund of Funds Scheme
+148664,Nippon India Mutual Fund,Nippon India Multi - Asset Omni FoF,INF204KB17Y2,INF204KB18Y0,Open Ended Schemes,Fund of Funds Scheme
+148665,Nippon India Mutual Fund,Nippon India Multi - Asset Omni FoF,INF204KB14Y9,INF204KB15Y6,Open Ended Schemes,Fund of Funds Scheme
+148666,Nippon India Mutual Fund,Nippon India Multi - Asset Omni FoF,INF204KB16Y4,,Open Ended Schemes,Fund of Funds Scheme
 148683,SBI Mutual Fund,SBI Retirement Benefit Fund - Aggressive Plan,INF200KA1S55,,Open Ended Schemes,Solution Oriented Scheme - Retirement Fund
 148684,SBI Mutual Fund,SBI Retirement Benefit Fund - Aggressive Hybrid Plan,INF200KA1S89,,Open Ended Schemes,Solution Oriented Scheme - Retirement Fund
 148685,SBI Mutual Fund,SBI Retirement Benefit Fund - Aggressive Hybrid Plan,INF200KA1S97,,Open Ended Schemes,Solution Oriented Scheme - Retirement Fund
@@ -10569,7 +10569,7 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 149751,Sundaram Mutual Fund,Sundaram Ultra Short to Short Term Fund (Formerly Known as Sundaram Low Duration Fund),INF903JA1JV0,INF903JA1JR8,Open Ended Schemes,Income/Debt Oriented Schemes - Ultra Short to Short Term Fund
 149752,Sundaram Mutual Fund,Sundaram Ultra Short to Short Term Fund (Formerly Known as Sundaram Low Duration Fund),INF903JA1JT4,INF903JA1JS6,Open Ended Schemes,Income/Debt Oriented Schemes - Ultra Short to Short Term Fund
 149757,Kotak Mahindra Mutual Fund,Kotak Nifty Midcap 50 ETF,INF174KA1ZC5,,Open Ended Schemes,Other Scheme - Other  ETFs
-149758,Nippon India Mutual Fund,Nippon India Silver ETF,INF204KC1402,,Open Ended Schemes,Other Scheme - Other  ETFs
+149758,Nippon India Mutual Fund,Nippon India Silver ETF,INF204KC1402,,Open Ended Schemes,Exchange Traded Funds
 149759,Nippon India Mutual Fund,Nippon India Silver ETF FOF,INF204KC1345,,Open Ended Schemes,Other Scheme - FoF Domestic
 149760,Nippon India Mutual Fund,Nippon India Silver ETF FOF,INF204KC1378,,Open Ended Schemes,Other Scheme - FoF Domestic
 149761,Nippon India Mutual Fund,Nippon India Silver ETF FOF,INF204KC1352,INF204KC1360,Open Ended Schemes,Other Scheme - FoF Domestic
@@ -13960,7 +13960,7 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 154287,Kotak Mahindra Mutual Fund,Kotak Quality Overseas Equity Active FOF,INF174KA1ZI2,,Open Ended Schemes,Overseas Fund of Funds - Fund of Funds investing overseas
 154288,Kotak Mahindra Mutual Fund,Kotak Quality Overseas Equity Active FOF,INF174KA1ZJ0,INF174KA1ZK8,Open Ended Schemes,Overseas Fund of Funds - Fund of Funds investing overseas
 154289,Kotak Mahindra Mutual Fund,Kotak Quality Overseas Equity Active FOF,INF174KA1ZM4,INF174KA1ZN2,Open Ended Schemes,Overseas Fund of Funds - Fund of Funds investing overseas
-154294,HSBC Mutual Fund,HSBC Gold ETF,INF336L01RX2,,Open Ended Schemes,Other Scheme - Gold ETF
+154294,HSBC Mutual Fund,HSBC Gold ETF,INF336L01RX2,,Open Ended Schemes,Exchange Traded Funds
 154295,HSBC Mutual Fund,HSBC Gold ETF Fund of Fund,INF336L01SB6,,Open Ended Schemes,Fund of Funds Scheme
 154296,HSBC Mutual Fund,HSBC Gold ETF Fund of Fund,INF336L01SA8,INF336L01RZ7,Open Ended Schemes,Fund of Funds Scheme
 154297,HSBC Mutual Fund,HSBC Gold ETF Fund of Fund,INF336L01SD2,INF336L01SC4,Open Ended Schemes,Fund of Funds Scheme
@@ -36812,3 +36812,6 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 154974,Aditya Birla Sun Life AMC Limited,Aditya Birla Sun Life Fixed Maturity Plan-Series VD (93 Days),,,Close Ended,Income/Debt Oriented Schemes - Fixed Term Plan
 154975,Aditya Birla Sun Life AMC Limited,Aditya Birla Sun Life Fixed Maturity Plan-Series VD (93 Days)-Direct IDCW,,,Close Ended,Income/Debt Oriented Schemes - Fixed Term Plan
 154976,Aditya Birla Sun Life AMC Limited,Aditya Birla Sun Life Fixed Maturity Plan-Series VD (93 Days)-Regular IDCW,,,Close Ended,Income/Debt Oriented Schemes - Fixed Term Plan
+154977,Nippon Life India Asset Management Limited,Nippon India Nifty India Defence ETF,,,Open Ended,Exchange Traded Funds (ETFs) - Equity ETF
+154978,Nippon Life India Asset Management Limited,Nippon India Nifty India Defence Index Fund,,,Open Ended,Index Funds - Equity Funds
+154979,Nippon Life India Asset Management Limited,Nippon India Nifty India Defence Index Fund-,,,Open Ended,Index Funds - Equity Funds
