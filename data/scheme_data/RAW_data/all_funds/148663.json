@@ -2,13 +2,17 @@
     "meta": {
         "fund_house": "Nippon India Mutual Fund",
         "scheme_type": "Open Ended Schemes",
-        "scheme_category": "Other Scheme - FoF Domestic",
+        "scheme_category": "Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic)",
         "scheme_code": 148663,
         "scheme_name": "Nippon India Multi - Asset Omni FoF - Regular Plan - Growth Option",
         "isin_growth": "INF204KB13Y1",
         "isin_div_reinvestment": null
     },
     "data": [
+        {
+            "date": "30-11-2026",
+            "nav": "23.24390"
+        },
         {
             "date": "27-11-2026",
             "nav": "23.02670"

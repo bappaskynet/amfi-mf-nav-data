@@ -2,13 +2,17 @@
     "meta": {
         "fund_house": "Nippon India Mutual Fund",
         "scheme_type": "Open Ended Schemes",
-        "scheme_category": "Other Scheme - Gold ETF",
+        "scheme_category": "Exchange Traded Funds (ETFs) - Gold ETF",
         "scheme_code": 140088,
         "scheme_name": "Nippon India ETF Gold BeES - Direct Plan",
         "isin_growth": "INF204KB17I5",
         "isin_div_reinvestment": null
     },
     "data": [
+        {
+            "date": "30-11-2026",
+            "nav": "102.67110"
+        },
         {
             "date": "27-11-2026",
             "nav": "103.64870"
