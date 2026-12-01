@@ -26813,7 +26813,7 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 140085,Nippon India Mutual Fund,Nippon India ETF Nifty Next 50 Junior BeES - Direct Plan,INF732E01045,,Open Ended Schemes,Other Scheme - Other  ETFs
 140086,Nippon India Mutual Fund,Nippon India ETF Nifty 1D Rate Liquid BeES - Direct Plan,INF732E01037,,Open Ended Schemes,Other Scheme - Other  ETFs
 140087,Nippon India Mutual Fund,Nippon India ETF Nifty Bank BeES - Direct Plan,INF204KB15I9,,Open Ended Schemes,Other Scheme - Other  ETFs
-140088,Nippon India Mutual Fund,Nippon India ETF Gold BeES - Direct Plan,INF204KB17I5,,Open Ended Schemes,Other Scheme - Gold ETF
+140088,Nippon India Mutual Fund,Nippon India ETF Gold BeES - Direct Plan,INF204KB17I5,,Open Ended Schemes,Exchange Traded Funds (ETFs) - Gold ETF
 140089,Nippon India Mutual Fund,Nippon India ETF Nifty PSU Bank BeES - Direct Plan,INF204KB16I7,,Open Ended Schemes,Other Scheme - Other  ETFs
 140094,Nippon India Mutual Fund,Nippon India ETF Nifty 50 Shariah BeES - Direct Plan,INF732E01128,,Open Ended Schemes,Other Scheme - Other  ETFs
 140095,Nippon India Mutual Fund,Nippon India ETF Hang Seng BeES - Direct Plan,INF204KB19I1,,Open Ended Schemes,Other Scheme - Other  ETFs
@@ -33101,10 +33101,10 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 148660,PGIM India Mutual Fund,PGIM India Balanced Advantage Fund - Regular Plan - Regular IDCW,INF663L01V80,INF663L01V98,Open Ended Schemes,Hybrid Scheme - Dynamic Asset Allocation or Balanced Advantage
 148661,Kotak Mahindra Mutual Fund,Kotak US Specific Equity Passive FOF - Regular Plan - Growth,INF174KA1FR5,,Open Ended Schemes,Other Scheme - FoF Overseas
 148662,Kotak Mahindra Mutual Fund,Kotak US Specific Equity Passive FOF - Direct Plan - Growth,INF174KA1FQ7,,Open Ended Schemes,Other Scheme - FoF Overseas
-148663,Nippon India Mutual Fund,Nippon India Multi - Asset Omni FoF - Regular Plan - Growth Option,INF204KB13Y1,,Open Ended Schemes,Other Scheme - FoF Domestic
-148664,Nippon India Mutual Fund,Nippon India Multi - Asset Omni FoF - Direct Plan - IDCW Option,INF204KB17Y2,INF204KB18Y0,Open Ended Schemes,Other Scheme - FoF Domestic
-148665,Nippon India Mutual Fund,Nippon India Multi - Asset Omni FoF - Regular Plan - IDCW Option,INF204KB14Y9,INF204KB15Y6,Open Ended Schemes,Other Scheme - FoF Domestic
-148666,Nippon India Mutual Fund,Nippon India Multi - Asset Omni FoF - Direct Plan - Growth Option,INF204KB16Y4,,Open Ended Schemes,Other Scheme - FoF Domestic
+148663,Nippon India Mutual Fund,Nippon India Multi - Asset Omni FoF - Regular Plan - Growth Option,INF204KB13Y1,,Open Ended Schemes,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic)
+148664,Nippon India Mutual Fund,Nippon India Multi - Asset Omni FoF - Direct Plan - IDCW Option,INF204KB17Y2,INF204KB18Y0,Open Ended Schemes,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic)
+148665,Nippon India Mutual Fund,Nippon India Multi - Asset Omni FoF - Regular Plan - IDCW Option,INF204KB14Y9,INF204KB15Y6,Open Ended Schemes,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic)
+148666,Nippon India Mutual Fund,Nippon India Multi - Asset Omni FoF - Direct Plan - Growth Option,INF204KB16Y4,,Open Ended Schemes,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic)
 148667,Trust Mutual Fund,TRUSTMF BANKING & PSU FUND REGULAR PLAN DAILY INCOME DISTRIBUTION CUM CAPITAL WITHDRAWAL,,INF0GCD01024,Open Ended Schemes,Debt Scheme - Banking and PSU Fund
 148668,Trust Mutual Fund,TRUSTMF BANKING & PSU FUND REGULAR PLAN QUARTERLY INCOME DISTRIBUTION CUM CAPITAL WITHDRAWAL,INF0GCD01073,INF0GCD01065,Open Ended Schemes,Debt Scheme - Banking and PSU Fund
 148669,Trust Mutual Fund,TRUSTMF BANKING & PSU FUND REGULAR PLAN ANNUAL INCOME DISTRIBUTION CUM CAPITAL WITHDRAWAL,INF0GCD01099,INF0GCD01081,Open Ended Schemes,Debt Scheme - Banking and PSU Fund
@@ -33847,7 +33847,7 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 149755,Axis Mutual Fund,Axis CRISIL IBX 70:30 CPSE Plus SDL April 2025 Index Fund - Regular Plan - Growth,INF846K018F6,,Open Ended Schemes,Other Scheme - Index Funds
 149756,Axis Mutual Fund,Axis CRISIL IBX 70:30 CPSE Plus SDL April 2025 Index Fund - Regular Plan - IDCW,INF846K019F4,INF846K010G1,Open Ended Schemes,Other Scheme - Index Funds
 149757,Kotak Mahindra Mutual Fund,Kotak Nifty Midcap 50 ETF,INF174KA1ZC5,,Open Ended Schemes,Other Scheme - Other  ETFs
-149758,Nippon India Mutual Fund,Nippon India Silver ETF - Direct Plan,INF204KC1402,,Open Ended Schemes,Other Scheme - Other  ETFs
+149758,Nippon India Mutual Fund,Nippon India Silver ETF - Direct Plan,INF204KC1402,,Open Ended Schemes,Exchange Traded Funds (ETFs) - Silver ETF
 149759,Nippon India Mutual Fund,Nippon India Silver ETF FOF - Regular Plan - Growth Option,INF204KC1345,,Open Ended Schemes,Other Scheme - FoF Domestic
 149760,Nippon India Mutual Fund,Nippon India Silver ETF FOF - Direct Plan - Growth Option,INF204KC1378,,Open Ended Schemes,Other Scheme - FoF Domestic
 149761,Nippon India Mutual Fund,Nippon India Silver ETF FOF - Regular Plan - IDCW Option,INF204KC1352,INF204KC1360,Open Ended Schemes,Other Scheme - FoF Domestic
@@ -37557,7 +37557,7 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 154291,Axis Mutual Fund,Axis Fixed Maturity Plan - Series 130 (92 Days) - Regular Plan - IDCW,INF846KA1499,,Close Ended Schemes,Income
 154292,Axis Mutual Fund,Axis Fixed Maturity Plan - Series 130 (92 Days) - Direct Plan - Growth,INF846KA1481,,Close Ended Schemes,Income
 154293,Axis Mutual Fund,Axis Fixed Maturity Plan - Series 130 (92 Days) - Direct Plan - IDCW,INF846KA1507,,Close Ended Schemes,Income
-154294,HSBC Mutual Fund,HSBC Gold ETF - Direct Plan - Growth,INF336L01RX2,,Open Ended Schemes,Other Scheme - Gold ETF
+154294,HSBC Mutual Fund,HSBC Gold ETF - Direct Plan - Growth,INF336L01RX2,,Open Ended Schemes,Exchange Traded Funds (ETFs) - Gold ETF
 154295,HSBC Mutual Fund,HSBC Gold ETF Fund of Fund - Direct Plan - Growth,INF336L01SB6,,Open Ended Schemes,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic)
 154296,HSBC Mutual Fund,HSBC Gold ETF Fund of Fund - Regular Plan - IDCW,INF336L01SA8,INF336L01RZ7,Open Ended Schemes,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic)
 154297,HSBC Mutual Fund,HSBC Gold ETF Fund of Fund - Direct Plan - IDCW,INF336L01SD2,INF336L01SC4,Open Ended Schemes,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic)

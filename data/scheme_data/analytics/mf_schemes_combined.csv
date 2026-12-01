@@ -6082,13 +6082,13 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 140226,Edelweiss Mutual Fund,Edelweiss Mid Cap Fund,INF843K01021,INF843K01039,Open Ended Schemes,Equity Scheme - Mid Cap Fund
 140227,Edelweiss Mutual Fund,Edelweiss Mid Cap Fund,INF843K01AP1,INF843K01AQ9,Open Ended Schemes,Equity Scheme - Mid Cap Fund
 140228,Edelweiss Mutual Fund,Edelweiss Mid Cap Fund,INF843K01AO4,,Open Ended Schemes,Equity Scheme - Mid Cap Fund
-140229,Edelweiss Mutual Fund,Edelweiss Money Market Fund,INF843K01344,,Open Ended Schemes,Debt Scheme - Money Market Fund
-140230,Edelweiss Mutual Fund,Edelweiss Money Market Fund,INF843K01377,,Open Ended Schemes,Debt Scheme - Money Market Fund
-140232,Edelweiss Mutual Fund,Edelweiss Money Market Fund,INF843K01351,INF843K01369,Open Ended Schemes,Debt Scheme - Money Market Fund
-140233,Edelweiss Mutual Fund,Edelweiss Money Market Fund,INF843K01922,INF843K01914,Open Ended Schemes,Debt Scheme - Money Market Fund
-140235,Edelweiss Mutual Fund,Edelweiss Money Market Fund,INF843K01CF8,INF843K01CG6,Open Ended Schemes,Debt Scheme - Money Market Fund
-140236,Edelweiss Mutual Fund,Edelweiss Money Market Fund,INF843K01CI2,INF843K01CH4,Open Ended Schemes,Debt Scheme - Money Market Fund
-140237,Edelweiss Mutual Fund,Edelweiss Money Market Fund,INF843K01CE1,,Open Ended Schemes,Debt Scheme - Money Market Fund
+140229,Edelweiss Mutual Fund,Edelweiss Money Market Fund,INF843K01344,,Open Ended Schemes,Income/Debt Oriented Schemes - Money Market Fund
+140230,Edelweiss Mutual Fund,Edelweiss Money Market Fund,INF843K01377,,Open Ended Schemes,Income/Debt Oriented Schemes - Money Market Fund
+140232,Edelweiss Mutual Fund,Edelweiss Money Market Fund,INF843K01351,INF843K01369,Open Ended Schemes,Income/Debt Oriented Schemes - Money Market Fund
+140233,Edelweiss Mutual Fund,Edelweiss Money Market Fund,INF843K01922,INF843K01914,Open Ended Schemes,Income/Debt Oriented Schemes - Money Market Fund
+140235,Edelweiss Mutual Fund,Edelweiss Money Market Fund,INF843K01CF8,INF843K01CG6,Open Ended Schemes,Income/Debt Oriented Schemes - Money Market Fund
+140236,Edelweiss Mutual Fund,Edelweiss Money Market Fund,INF843K01CI2,INF843K01CH4,Open Ended Schemes,Income/Debt Oriented Schemes - Money Market Fund
+140237,Edelweiss Mutual Fund,Edelweiss Money Market Fund,INF843K01CE1,,Open Ended Schemes,Income/Debt Oriented Schemes - Money Market Fund
 140242,Edelweiss Mutual Fund,Edelweiss Greater China Equity Off-shore Fund,INF843K01138,,Open Ended Schemes,Other Scheme - FoF Overseas
 140243,Edelweiss Mutual Fund,Edelweiss Greater China Equity Off-shore Fund,INF843K01AU1,,Open Ended Schemes,Other Scheme - FoF Overseas
 140255,Edelweiss Mutual Fund,Edelweiss ASEAN Equity Off-shore Fund,INF843K01609,,Open Ended Schemes,Other Scheme - FoF Overseas
@@ -35715,6 +35715,8 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 140163,Nippon Life India Asset Management Limited,Reliance Fixed Horizon Fund XXXII- Series 3- Direct Plan- Dividend Payout Option,INF204KB1FX6,,Close Ended,Income
 140160,Nippon Life India Asset Management Limited,Reliance Fixed Horizon Fund XXXII- Series 3- Growth Option,INF204KB1FU2,,Close Ended,Income
 140161,Nippon Life India Asset Management Limited,Reliance Fixed Horizon Fund XXXII- Series 3- Dividend Payout Option,INF204KB1FV0,,Close Ended,Income
+154980,Edelweiss Asset Management Limited,Edelweiss Money Market Fund - Regular Plan- Weekly IDCW Option,INF754K01YC8,INF754K01YD6,Open Ended,Income/Debt Oriented Schemes - Money Market Fund
+154981,Edelweiss Asset Management Limited,Edelweiss Money Market Fund - Direct Plan- Weekly IDCW Option,INF754K01YA2,INF754K01YB0,Open Ended,Income/Debt Oriented Schemes - Money Market Fund
 140533,Nippon Life India Asset Management Limited,Nippon India Fixed Horizon Fund XXXII- Series 8- Direct Plan-Dividend Payout Option,INF204KB1HH5,,Close Ended,Income
 140571,ICICI Prudential Asset Management Company Limited,ICICI Prudential Fixed Maturity Plan - Series 80 - 1180 Days Plan H - Cumulative Option,,,Close Ended,Income
 140572,ICICI Prudential Asset Management Company Limited,ICICI Prudential Fixed Maturity Plan - Series 80 - 1180 Days Plan H - Dividend Option,,,Close Ended,Income
@@ -36808,10 +36810,10 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 154970,quant Money Managers Limited,quant Diversified Equity All Cap Active FOF - Growth Option - Regular Plan,,,Open Ended,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic)
 154971,quant Money Managers Limited,quant Diversified Equity All Cap Active FOF - IDCW Option - Direct Plan,,,Open Ended,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic)
 154972,quant Money Managers Limited,quant Diversified Equity All Cap Active FOF - IDCW Option - Regular Plan,,,Open Ended,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic)
-154973,Aditya Birla Sun Life AMC Limited,Aditya Birla Sun Life Fixed Maturity Plan-Series VD (93 Days) - Direct Growth,,,Close Ended,Income/Debt Oriented Schemes - Fixed Term Plan
-154974,Aditya Birla Sun Life AMC Limited,Aditya Birla Sun Life Fixed Maturity Plan-Series VD (93 Days),,,Close Ended,Income/Debt Oriented Schemes - Fixed Term Plan
-154975,Aditya Birla Sun Life AMC Limited,Aditya Birla Sun Life Fixed Maturity Plan-Series VD (93 Days)-Direct IDCW,,,Close Ended,Income/Debt Oriented Schemes - Fixed Term Plan
-154976,Aditya Birla Sun Life AMC Limited,Aditya Birla Sun Life Fixed Maturity Plan-Series VD (93 Days)-Regular IDCW,,,Close Ended,Income/Debt Oriented Schemes - Fixed Term Plan
+154973,Aditya Birla Sun Life AMC Limited,Aditya Birla Sun Life Fixed Maturity Plan-Series VD (93 Days) - Direct Growth,INF209KC1985,,Close Ended,Income/Debt Oriented Schemes - Fixed Term Plan
+154974,Aditya Birla Sun Life AMC Limited,Aditya Birla Sun Life Fixed Maturity Plan-Series VD (93 Days),INF209KC1951,,Close Ended,Income/Debt Oriented Schemes - Fixed Term Plan
+154975,Aditya Birla Sun Life AMC Limited,Aditya Birla Sun Life Fixed Maturity Plan-Series VD (93 Days)-Direct IDCW,INF209KC1977,INF209KC1969,Close Ended,Income/Debt Oriented Schemes - Fixed Term Plan
+154976,Aditya Birla Sun Life AMC Limited,Aditya Birla Sun Life Fixed Maturity Plan-Series VD (93 Days)-Regular IDCW,INF209KC1AA9,INF209KC1993,Close Ended,Income/Debt Oriented Schemes - Fixed Term Plan
 154977,Nippon Life India Asset Management Limited,Nippon India Nifty India Defence ETF,,,Open Ended,Exchange Traded Funds (ETFs) - Equity ETF
 154978,Nippon Life India Asset Management Limited,Nippon India Nifty India Defence Index Fund,,,Open Ended,Index Funds - Equity Funds
 154979,Nippon Life India Asset Management Limited,Nippon India Nifty India Defence Index Fund-,,,Open Ended,Index Funds - Equity Funds
