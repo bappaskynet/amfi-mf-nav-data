@@ -4913,7 +4913,7 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 134022,Nippon India Mutual Fund,Reliance Fixed Horizon Fund XXVIII- Series 10,INF204KA1H35,,Close Ended Schemes,Income
 134024,Nippon India Mutual Fund,Reliance Fixed Horizon Fund XXVIII- Series 10,INF204KA1H19,,Close Ended Schemes,Income
 134025,Nippon India Mutual Fund,Reliance Fixed Horizon Fund XXVIII- Series 10,INF204KA1H27,,Close Ended Schemes,Income
-134026,UTI Mutual Fund,UTI Banking & PSU Debt Fund,INF789FC1HE1,INF789FC1HF8,Open Ended Schemes,Income/Debt Oriented Schemes - Banking and PSU Debt Fund
+134026,UTI Mutual Fund,UTI Banking & PSU Debt Fund,INF789FC1HC5,INF789FC1HD3,Open Ended Schemes,Income/Debt Oriented Schemes - Banking and PSU Debt Fund
 134042,ICICI Prudential Mutual Fund,ICICI Prudential India Recovery Fund - Series 2,INF109KB1292,,Close Ended Schemes,Growth
 134043,ICICI Prudential Mutual Fund,ICICI Prudential India Recovery Fund - Series 2,INF109KB1300,,Close Ended Schemes,Growth
 134160,ICICI Prudential Mutual Fund,ICICI Prudential Fixed Maturity Plan - Series 76 - 1100 Days Plan T,INF109KB1375,,Close Ended Schemes,Income
@@ -5463,7 +5463,7 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 136084,Kotak Mahindra Mutual Fund,Kotak FMP Series 185,INF174K018B7,,Close Ended Schemes,Income
 136090,HDFC Mutual Fund,HDFC Retirement Fund - Equity Plan,INF179KB1MG8,,Open Ended Schemes,Solution Oriented Schemes ** - Retirement Fund
 136094,HDFC Mutual Fund,HDFC Retirement Fund - Equity Plan,INF179KB1MF0,,Open Ended Schemes,Solution Oriented Schemes ** - Retirement Fund
-136110,UTI Mutual Fund,UTI Banking & PSU Debt Fund,INF789FC1HC5,INF789FC1HD3,Open Ended Schemes,Income/Debt Oriented Schemes - Banking and PSU Debt Fund
+136110,UTI Mutual Fund,UTI Banking & PSU Debt Fund,INF789FC1HE1,INF789FC1HF8,Open Ended Schemes,Income/Debt Oriented Schemes - Banking and PSU Debt Fund
 136111,Invesco Mutual Fund,Invesco India Ultra Short Term Fund,,INF205K018H7,Open Ended Schemes,Income/Debt Oriented Schemes - Ultra Short Term Fund
 136112,Invesco Mutual Fund,Invesco India Ultra Short Term Fund,,INF205K019H5,Open Ended Schemes,Income/Debt Oriented Schemes - Ultra Short Term Fund
 136113,ICICI Prudential Mutual Fund,ICICI Prudential Aggressive Hybrid Fund,INF109KB1QK6,INF109KB1QJ8,Open Ended Schemes,Hybrid Schemes - Aggressive Hybrid Fund
@@ -14478,6 +14478,10 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 154887,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life Fixed Maturity Plan- Series VC (114 Days),INF209KC1928,,Close Ended Schemes,Income/Debt Oriented Schemes - Fixed Term Plan
 154888,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life Fixed Maturity Plan- Series VC (114 Days),INF209KC1944,INF209KC1936,Close Ended Schemes,Income/Debt Oriented Schemes - Fixed Term Plan
 154889,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life Fixed Maturity Plan- Series VC (114 Days),INF209KC1910,INF209KC1902,Close Ended Schemes,Income/Debt Oriented Schemes - Fixed Term Plan
+154890,HDFC Mutual Fund,HDFC Charity Fund for Cancer Cure (Feb 2030),INF179KC1LJ3,,Close Ended Schemes,Income/Debt Oriented Schemes - Fixed Term Plan
+154891,HDFC Mutual Fund,HDFC Charity Fund for Cancer Cure (Feb 2030),INF179KC1LH7,,Close Ended Schemes,Income/Debt Oriented Schemes - Fixed Term Plan
+154892,HDFC Mutual Fund,HDFC Charity Fund for Cancer Cure (Feb 2030),INF179KC1LI5,,Close Ended Schemes,Income/Debt Oriented Schemes - Fixed Term Plan
+154893,HDFC Mutual Fund,HDFC Charity Fund for Cancer Cure (Feb 2030),INF179KC1LK1,,Close Ended Schemes,Income/Debt Oriented Schemes - Fixed Term Plan
 154901,DSP Mutual Fund,DSP Fixed Maturity Plan (FMP) - Series 280 - 90 Days,INF740KA1ZT4,,Close Ended Schemes,Income/Debt Oriented Schemes - Fixed Term Plan
 154902,DSP Mutual Fund,DSP Fixed Maturity Plan (FMP) - Series 280 - 90 Days,INF740KA1ZS6,,Close Ended Schemes,Income/Debt Oriented Schemes - Fixed Term Plan
 154939,Motilal Oswal Mutual Fund,Motilal Oswal Nifty 10 yr Benchmark G-Sec ETF,INF247L01HY0,,Open Ended Schemes,Exchange Traded Funds
@@ -36741,10 +36745,6 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 154809,Bajaj Finserv Asset Management Limited,Bajaj Finserv Business Cycle Fund - Regular - IDCW,INF0QA701CM2,INF0QA701CN0,Open Ended,Equity Schemes - Thematic Fund
 154876,Abakkus Investment Managers Private Limited,Abakkus Dynamic Asset Allocation Fund - Direct Plan - Growth,INF2JJD01219,,Open Ended,Hybrid Schemes - Balanced Advantage Fund/ Dynamic Asset Allocation
 154877,Abakkus Investment Managers Private Limited,Abakkus Dynamic Asset Allocation Fund - Regular Plan - Growth,INF2JJD01227,,Open Ended,Hybrid Schemes - Balanced Advantage Fund/ Dynamic Asset Allocation
-154890,HDFC Asset Management Company Limited,HDFC Charity Fund for Cancer Cure (Feb 2030)-Direct Plan-75% IDCW Donation Option,INF179KC1LJ3,,Close Ended,Income/Debt Oriented Schemes - Fixed Term Plan
-154891,HDFC Asset Management Company Limited,HDFC Charity Fund for Cancer Cure (Feb 2030)-Direct Plan-50% IDCW Donation Option,INF179KC1LH7,,Close Ended,Income/Debt Oriented Schemes - Fixed Term Plan
-154892,HDFC Asset Management Company Limited,HDFC Charity Fund for Cancer Cure (Feb 2030)-50% IDCW Donation Option,INF179KC1LI5,,Close Ended,Income/Debt Oriented Schemes - Fixed Term Plan
-154893,HDFC Asset Management Company Limited,HDFC Charity Fund for Cancer Cure (Feb 2030)-75% IDCW Donation Option,INF179KC1LK1,,Close Ended,Income/Debt Oriented Schemes - Fixed Term Plan
 154894,Invesco Asset Management (India) Private Limited,Invesco India BSE Top 10 Banks ETF,INF205KA1CW5,,Open Ended,Exchange Traded Funds (ETFs) - Equity ETF
 154895,Invesco Asset Management (India) Private Limited,Invesco India Nifty Metal Index Fund - Regular Plan - Growth,INF205KA1CX3,,Open Ended,Index Funds - Equity Funds
 154896,Invesco Asset Management (India) Private Limited,Invesco India Nifty Metal Index Fund - Regular Plan - IDCW,INF205KA1CY1,INF205KA1CZ8,Open Ended,Index Funds - Equity Funds
@@ -36798,12 +36798,12 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 154956,Shriram Asset Management Co. Ltd.,Shriram Large & Mid Cap Fund-Direct-Growth,INF680P01711,,Open Ended,Equity Schemes - Large & Mid Cap Fund
 154957,Shriram Asset Management Co. Ltd.,Shriram Large & Mid Cap Fund-Regular-Growth,INF680P01745,,Open Ended,Equity Schemes - Large & Mid Cap Fund
 154952,Shriram Asset Management Co. Ltd.,Shriram Large & Mid Cap Fund-Direct-IDCW,INF680P01729,,Open Ended,Equity Schemes - Large & Mid Cap Fund
-154961,Jio BlackRock Asset Management Private Limited,JioBlackRock Life Cycle Fund 2056 - Regular Plan - Growth Option,,,Open Ended,Life Cycle Funds - Life Cycle Fund with Maturity of 30 Years
-154962,Jio BlackRock Asset Management Private Limited,JioBlackRock Life Cycle Fund 2056 - Direct Plan - Growth Option,,,Open Ended,Life Cycle Funds - Life Cycle Fund with Maturity of 30 Years
-154963,Jio BlackRock Asset Management Private Limited,JioBlackRock CRISIL-IBX AAA NBFC Index - Jun 2027 Fund - Regular Plan - Growth Option,,,Open Ended,Index Funds - Debt Funds
-154964,Jio BlackRock Asset Management Private Limited,JioBlackRock CRISIL-IBX AAA NBFC Index - Jun 2027 Fund - Direct Plan - Growth Plan,,,Open Ended,Index Funds - Debt Funds
-154965,Jio BlackRock Asset Management Private Limited,JioBlackRock CRISIL-IBX AAA Financial Services Index - Sep 2027 Fund - Regular Plan - Growth Option,,,Open Ended,Index Funds - Debt Funds
-154966,Jio BlackRock Asset Management Private Limited,JioBlackRock CRISIL-IBX AAA Financial Services Index - Sep 2027 Fund - Direct Plan - Growth Option,,,Open Ended,Index Funds - Debt Funds
+154961,Jio BlackRock Asset Management Private Limited,JioBlackRock Life Cycle Fund 2056 - Regular Plan - Growth Option,INF22M001424,,Open Ended,Life Cycle Funds - Life Cycle Fund with Maturity of 30 Years
+154962,Jio BlackRock Asset Management Private Limited,JioBlackRock Life Cycle Fund 2056 - Direct Plan - Growth Option,INF22M001416,,Open Ended,Life Cycle Funds - Life Cycle Fund with Maturity of 30 Years
+154963,Jio BlackRock Asset Management Private Limited,JioBlackRock CRISIL-IBX AAA NBFC Index - Jun 2027 Fund - Regular Plan - Growth Option,INF22M001465,,Open Ended,Index Funds - Debt Funds
+154964,Jio BlackRock Asset Management Private Limited,JioBlackRock CRISIL-IBX AAA NBFC Index - Jun 2027 Fund - Direct Plan - Growth Plan,INF22M001457,,Open Ended,Index Funds - Debt Funds
+154965,Jio BlackRock Asset Management Private Limited,JioBlackRock CRISIL-IBX AAA Financial Services Index - Sep 2027 Fund - Regular Plan - Growth Option,INF22M001440,,Open Ended,Index Funds - Debt Funds
+154966,Jio BlackRock Asset Management Private Limited,JioBlackRock CRISIL-IBX AAA Financial Services Index - Sep 2027 Fund - Direct Plan - Growth Option,INF22M001432,,Open Ended,Index Funds - Debt Funds
 154967,Axis Asset Management Co. Ltd.,Axis Nifty LargeMidcap 250 Index Fund,INF846KA1655,,Open Ended,Index Funds - Equity Funds
 154968,Axis Asset Management Co. Ltd.,Axis Nifty LargeMidcap 250 Index Fund -,INF846KA1648,,Open Ended,Index Funds - Equity Funds
 154969,quant Money Managers Limited,quant Diversified Equity All Cap Active FOF - Growth Option - Direct Plan,,,Open Ended,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic)
@@ -36817,3 +36817,17 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 154977,Nippon Life India Asset Management Limited,Nippon India Nifty India Defence ETF,,,Open Ended,Exchange Traded Funds (ETFs) - Equity ETF
 154978,Nippon Life India Asset Management Limited,Nippon India Nifty India Defence Index Fund,,,Open Ended,Index Funds - Equity Funds
 154979,Nippon Life India Asset Management Limited,Nippon India Nifty India Defence Index Fund-,,,Open Ended,Index Funds - Equity Funds
+154982,Tata Asset Management Private Limited,Tata Nifty Metal Index Fund-Regular Plan-IDCW Reinvestment,INF277KA1FE9,,Open Ended,Index Funds - Equity Funds
+154987,Tata Asset Management Private Limited,Tata Nifty Metal Index Fund-Regular Plan-Growth,INF277KA1FG4,,Open Ended,Index Funds - Equity Funds
+154988,Tata Asset Management Private Limited,Tata Nifty Metal Index Fund-Direct Plan-IDCW Reinvestment,INF277KA1FF6,,Open Ended,Index Funds - Equity Funds
+154989,Tata Asset Management Private Limited,Tata Nifty Metal Index Fund-Direct Plan-Growth,INF277KA1FH2,,Open Ended,Index Funds - Equity Funds
+154990,Tata Asset Management Private Limited,Tata Nifty Metal Index Fund-Direct Plan-IDCW Payout,INF277KA1FJ8,,Open Ended,Index Funds - Equity Funds
+154991,Tata Asset Management Private Limited,Tata Nifty Metal Index Fund-Regular Plan-IDCW Payout,INF277KA1FI0,,Open Ended,Index Funds - Equity Funds
+154986,Kotak Mahindra Asset Management Company Limited.,Kotak Fixed Maturity Plan Series 337 - Regular Plan - Growth,INF174KA1J04,,Close Ended,Income/Debt Oriented Schemes - Fixed Term Plan
+154983,Kotak Mahindra Asset Management Company Limited.,Kotak Fixed Maturity Plan Series 337 - Direct Plan - Growth,INF174KA1I88,,Close Ended,Income/Debt Oriented Schemes - Fixed Term Plan
+154984,Kotak Mahindra Asset Management Company Limited.,Kotak Fixed Maturity Plan Series 337 - Direct Plan - IDCW Payout,INF174KA1I96,,Close Ended,Income/Debt Oriented Schemes - Fixed Term Plan
+154985,Kotak Mahindra Asset Management Company Limited.,Kotak Fixed Maturity Plan Series 337 - Regular Plan - IDCW Payout,INF174KA1J12,,Close Ended,Income/Debt Oriented Schemes - Fixed Term Plan
+154992,Kotak Mahindra Asset Management Company Limited.,Kotak Nifty Infrastructure Index Fund - Regular Plan - IDCW,INF174KA1J61,INF174KA1J79,Open Ended,Index Funds - Equity Funds
+154993,Kotak Mahindra Asset Management Company Limited.,Kotak Nifty Infrastructure Index Fund - Direct Plan - Growth,INF174KA1J20,,Open Ended,Index Funds - Equity Funds
+154994,Kotak Mahindra Asset Management Company Limited.,Kotak Nifty Infrastructure Index Fund - Direct Plan - IDCW,INF174KA1J38,INF174KA1J46,Open Ended,Index Funds - Equity Funds
+154995,Kotak Mahindra Asset Management Company Limited.,Kotak Nifty Infrastructure Index Fund - Regular Plan - Growth,INF174KA1J53,,Open Ended,Index Funds - Equity Funds
