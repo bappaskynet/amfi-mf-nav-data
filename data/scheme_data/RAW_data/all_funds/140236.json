@@ -2,13 +2,21 @@
     "meta": {
         "fund_house": "Edelweiss Mutual Fund",
         "scheme_type": "Open Ended Schemes",
-        "scheme_category": "Debt Scheme - Money Market Fund",
+        "scheme_category": "Income/Debt Oriented Schemes - Money Market Fund",
         "scheme_code": 140236,
         "scheme_name": "Edelweiss Money Market Fund - Direct Plan - Annual IDCW",
         "isin_growth": "INF843K01CI2",
         "isin_div_reinvestment": "INF843K01CH4"
     },
     "data": [
+        {
+            "date": "02-12-2026",
+            "nav": "32.26650"
+        },
+        {
+            "date": "01-12-2026",
+            "nav": "32.25830"
+        },
         {
             "date": "30-11-2026",
             "nav": "32.25560"

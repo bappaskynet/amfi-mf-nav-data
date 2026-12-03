@@ -5,10 +5,18 @@
         "scheme_category": "Income/Debt Oriented Schemes - Banking and PSU Debt Fund",
         "scheme_code": 134026,
         "scheme_name": "UTI Banking & PSU Debt Fund - Direct Plan - Monthly IDCW",
-        "isin_growth": "INF789FC1HE1",
-        "isin_div_reinvestment": "INF789FC1HF8"
+        "isin_growth": "INF789FC1HC5",
+        "isin_div_reinvestment": "INF789FC1HD3"
     },
     "data": [
+        {
+            "date": "02-12-2026",
+            "nav": "13.87670"
+        },
+        {
+            "date": "01-12-2026",
+            "nav": "13.87500"
+        },
         {
             "date": "30-11-2026",
             "nav": "13.87350"

@@ -1,0 +1,22 @@
+{
+    "meta": {
+        "fund_house": "HDFC Mutual Fund",
+        "scheme_type": "Close Ended Schemes",
+        "scheme_category": "Income/Debt Oriented Schemes - Fixed Term Plan",
+        "scheme_code": 154892,
+        "scheme_name": "HDFC Charity Fund for Cancer Cure (Feb 2030) - Regular Plan - 50% IDCW Donation Option",
+        "isin_growth": "INF179KC1LI5",
+        "isin_div_reinvestment": null
+    },
+    "data": [
+        {
+            "date": "02-12-2026",
+            "nav": "10.00580"
+        },
+        {
+            "date": "01-12-2026",
+            "nav": "10.00470"
+        }
+    ],
+    "status": "SUCCESS"
+}
