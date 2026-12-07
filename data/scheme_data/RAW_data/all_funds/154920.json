@@ -1,0 +1,22 @@
+{
+    "meta": {
+        "fund_house": "Nippon India Mutual Fund",
+        "scheme_type": "Open Ended Schemes",
+        "scheme_category": "Index Funds - Debt Funds",
+        "scheme_code": 154920,
+        "scheme_name": "Nippon India CRISIL-IBX SDL- June 2037 Index Fund - Regular Plan - Growth",
+        "isin_growth": "INF204KC1HZ6",
+        "isin_div_reinvestment": null
+    },
+    "data": [
+        {
+            "date": "04-12-2026",
+            "nav": "9.99230"
+        },
+        {
+            "date": "03-12-2026",
+            "nav": "10.00430"
+        }
+    ],
+    "status": "SUCCESS"
+}
