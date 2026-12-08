@@ -14482,6 +14482,11 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 154891,HDFC Mutual Fund,HDFC Charity Fund for Cancer Cure (Feb 2030),INF179KC1LH7,,Close Ended Schemes,Income/Debt Oriented Schemes - Fixed Term Plan
 154892,HDFC Mutual Fund,HDFC Charity Fund for Cancer Cure (Feb 2030),INF179KC1LI5,,Close Ended Schemes,Income/Debt Oriented Schemes - Fixed Term Plan
 154893,HDFC Mutual Fund,HDFC Charity Fund for Cancer Cure (Feb 2030),INF179KC1LK1,,Close Ended Schemes,Income/Debt Oriented Schemes - Fixed Term Plan
+154894,Invesco Mutual Fund,Invesco India BSE Top 10 Banks ETF,INF205KA1CW5,,Open Ended Schemes,Exchange Traded Funds
+154895,Invesco Mutual Fund,Invesco India Nifty Metal Index Fund,INF205KA1CX3,,Open Ended Schemes,Index Funds - Equity Funds
+154896,Invesco Mutual Fund,Invesco India Nifty Metal Index Fund,INF205KA1CY1,INF205KA1CZ8,Open Ended Schemes,Index Funds - Equity Funds
+154897,Invesco Mutual Fund,Invesco India Nifty Metal Index Fund,INF205KA1DA9,,Open Ended Schemes,Index Funds - Equity Funds
+154900,Invesco Mutual Fund,Invesco India Nifty Metal Index Fund,INF205KA1DB7,INF205KA1DC5,Open Ended Schemes,Index Funds - Equity Funds
 154901,DSP Mutual Fund,DSP Fixed Maturity Plan (FMP) - Series 280 - 90 Days,INF740KA1ZT4,,Close Ended Schemes,Income/Debt Oriented Schemes - Fixed Term Plan
 154902,DSP Mutual Fund,DSP Fixed Maturity Plan (FMP) - Series 280 - 90 Days,INF740KA1ZS6,,Close Ended Schemes,Income/Debt Oriented Schemes - Fixed Term Plan
 154919,Nippon India Mutual Fund,Nippon India CRISIL-IBX SDL- June 2037 Index Fund,INF204KC1IA7,,Open Ended Schemes,Index Funds - Debt Funds
@@ -36749,11 +36754,6 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 154809,Bajaj Finserv Asset Management Limited,Bajaj Finserv Business Cycle Fund - Regular - IDCW,INF0QA701CM2,INF0QA701CN0,Open Ended,Equity Schemes - Thematic Fund
 154876,Abakkus Investment Managers Private Limited,Abakkus Dynamic Asset Allocation Fund - Direct Plan - Growth,INF2JJD01219,,Open Ended,Hybrid Schemes - Balanced Advantage Fund/ Dynamic Asset Allocation
 154877,Abakkus Investment Managers Private Limited,Abakkus Dynamic Asset Allocation Fund - Regular Plan - Growth,INF2JJD01227,,Open Ended,Hybrid Schemes - Balanced Advantage Fund/ Dynamic Asset Allocation
-154894,Invesco Asset Management (India) Private Limited,Invesco India BSE Top 10 Banks ETF,INF205KA1CW5,,Open Ended,Exchange Traded Funds (ETFs) - Equity ETF
-154895,Invesco Asset Management (India) Private Limited,Invesco India Nifty Metal Index Fund - Regular Plan - Growth,INF205KA1CX3,,Open Ended,Index Funds - Equity Funds
-154896,Invesco Asset Management (India) Private Limited,Invesco India Nifty Metal Index Fund - Regular Plan - IDCW,INF205KA1CY1,INF205KA1CZ8,Open Ended,Index Funds - Equity Funds
-154897,Invesco Asset Management (India) Private Limited,Invesco India Nifty Metal Index Fund - Direct Plan - Growth,INF205KA1DA9,,Open Ended,Index Funds - Equity Funds
-154900,Invesco Asset Management (India) Private Limited,Invesco India Nifty Metal Index Fund - Direct Plan - IDCW,INF205KA1DB7,INF205KA1DC5,Open Ended,Index Funds - Equity Funds
 154903,SBI Funds Management Limited,SBI BSE India Defence ETF FOF - Direct Plan - IDCW,,,Open Ended,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic)
 154908,SBI Funds Management Limited,SBI BSE India Defence ETF FOF - Direct Plan - Growth,,,Open Ended,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic)
 154909,SBI Funds Management Limited,SBI BSE India Defence ETF FOF - Regular Plan - Growth,,,Open Ended,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic)
