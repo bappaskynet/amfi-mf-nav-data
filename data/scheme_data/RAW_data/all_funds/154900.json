@@ -1,0 +1,18 @@
+{
+    "meta": {
+        "fund_house": "Invesco Mutual Fund",
+        "scheme_type": "Open Ended Schemes",
+        "scheme_category": "Index Funds - Equity Funds",
+        "scheme_code": 154900,
+        "scheme_name": "Invesco India Nifty Metal Index Fund - Direct Plan - IDCW",
+        "isin_growth": "INF205KA1DB7",
+        "isin_div_reinvestment": "INF205KA1DC5"
+    },
+    "data": [
+        {
+            "date": "07-12-2026",
+            "nav": "10.11640"
+        }
+    ],
+    "status": "SUCCESS"
+}

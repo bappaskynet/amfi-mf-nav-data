@@ -1,0 +1,18 @@
+{
+    "meta": {
+        "fund_house": "Invesco Mutual Fund",
+        "scheme_type": "Open Ended Schemes",
+        "scheme_category": "Index Funds - Equity Funds",
+        "scheme_code": 154895,
+        "scheme_name": "Invesco India Nifty Metal Index Fund - Regular Plan - Growth",
+        "isin_growth": "INF205KA1CX3",
+        "isin_div_reinvestment": null
+    },
+    "data": [
+        {
+            "date": "07-12-2026",
+            "nav": "10.11530"
+        }
+    ],
+    "status": "SUCCESS"
+}

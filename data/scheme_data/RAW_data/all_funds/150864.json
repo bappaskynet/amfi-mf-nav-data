@@ -2,13 +2,17 @@
     "meta": {
         "fund_house": "Baroda BNP Paribas Mutual Fund",
         "scheme_type": "Open Ended Schemes",
-        "scheme_category": "Hybrid Scheme - Multi Asset Allocation",
+        "scheme_category": "Hybrid Schemes - Multi Asset Allocation Fund",
         "scheme_code": 150864,
-        "scheme_name": "Baroda BNP Paribas Multi Asset Fund - Regular Plan - IDCW Option",
+        "scheme_name": "Baroda BNP Paribas Multi Asset Allocation Fund - Regular Plan - IDCW Option",
         "isin_growth": "INF251K01RD7",
         "isin_div_reinvestment": "INF251K01RE5"
     },
     "data": [
+        {
+            "date": "07-12-2026",
+            "nav": "14.30540"
+        },
         {
             "date": "04-12-2026",
             "nav": "14.18970"
