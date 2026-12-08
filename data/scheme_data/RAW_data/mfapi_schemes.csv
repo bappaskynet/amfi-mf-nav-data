@@ -23635,7 +23635,7 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 133476,UTI Mutual Fund,UTI FTIF Series XX - XVII (1102 Days) - Growth Option,,,IL&FS Mutual Fund,IDF
 133478,UTI Mutual Fund,UTI FTIF Series XX - XVII (1102 Days) - Annual Div Option - Direct,,,IL&FS Mutual Fund,IDF
 133482,UTI Mutual Fund,UTI FTIF Series XX - XVII (1102 Days) - Flexi Div Option,,,IL&FS Mutual Fund,IDF
-133483,UTI Mutual Fund,UTI FTIF Series XX - XVII (1102 Days) - Annual Div Option,,,IL&FS Mutual Fund,IDF
+133483,,,,,,
 133484,UTI Mutual Fund,UTI - Money Market Fund - Regular Plan - Monthly IDCW,INF789FA1L21,INF789FA1L39,Open Ended Schemes,Debt Scheme - Money Market Fund
 133486,Baroda BNP Paribas Mutual Fund,Baroda BNP Paribas Credit Risk Fund (scheme has Two segregated portfolios) - Regular Plan - Growth Option,INF955L01FP0,,Open Ended Schemes,Debt Scheme - Credit Risk Fund
 133488,Baroda BNP Paribas Mutual Fund,Baroda BNP Paribas Credit Risk Fund (scheme has Two segregated portfolios) - Direct Plan - Growth Option,INF955L01FR6,,Open Ended Schemes,Debt Scheme - Credit Risk Fund
@@ -34617,10 +34617,10 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 150856,Union Mutual Fund,Union Multicap Fund - Regular Plan - IDCW Option,INF582M01IT6,INF582M01IU4,Open Ended Schemes,Equity Scheme - Multi Cap Fund
 150857,Union Mutual Fund,Union Multicap Fund - Direct Plan - IDCW Option,INF582M01IP4,INF582M01IQ2,Open Ended Schemes,Equity Scheme - Multi Cap Fund
 150858,Union Mutual Fund,Union Multicap Fund - Direct Plan - Growth Option,INF582M01IO7,,Open Ended Schemes,Equity Scheme - Multi Cap Fund
-150863,Baroda BNP Paribas Mutual Fund,Baroda BNP Paribas Multi Asset Fund - Regular Plan - Growth Option,INF251K01RC9,,Open Ended Schemes,Hybrid Scheme - Multi Asset Allocation
-150864,Baroda BNP Paribas Mutual Fund,Baroda BNP Paribas Multi Asset Fund - Regular Plan - IDCW Option,INF251K01RD7,INF251K01RE5,Open Ended Schemes,Hybrid Scheme - Multi Asset Allocation
-150865,Baroda BNP Paribas Mutual Fund,Baroda BNP Paribas Multi Asset Fund - Direct Plan - Growth Option,INF251K01RF2,,Open Ended Schemes,Hybrid Scheme - Multi Asset Allocation
-150866,Baroda BNP Paribas Mutual Fund,Baroda BNP Paribas Multi Asset Fund - Direct Plan - IDCW Option,INF251K01RG0,INF251K01RH8,Open Ended Schemes,Hybrid Scheme - Multi Asset Allocation
+150863,Baroda BNP Paribas Mutual Fund,Baroda BNP Paribas Multi Asset Allocation Fund - Regular Plan - Growth Option,INF251K01RC9,,Open Ended Schemes,Hybrid Schemes - Multi Asset Allocation Fund
+150864,Baroda BNP Paribas Mutual Fund,Baroda BNP Paribas Multi Asset Allocation Fund - Regular Plan - IDCW Option,INF251K01RD7,INF251K01RE5,Open Ended Schemes,Hybrid Schemes - Multi Asset Allocation Fund
+150865,Baroda BNP Paribas Mutual Fund,Baroda BNP Paribas Multi Asset Allocation Fund - Direct Plan - Growth Option,INF251K01RF2,,Open Ended Schemes,Hybrid Schemes - Multi Asset Allocation Fund
+150866,Baroda BNP Paribas Mutual Fund,Baroda BNP Paribas Multi Asset Allocation Fund - Direct Plan - IDCW Option,INF251K01RG0,INF251K01RH8,Open Ended Schemes,Hybrid Schemes - Multi Asset Allocation Fund
 150867,Bandhan Mutual Fund,BANDHAN CRISIL IBX 90:10 SDL PLUS GILT - NOV 2026 INDEX FUND - Direct Plan - IDCW,INF194KB1EU7,INF194KB1EV5,Open Ended Schemes,Other Scheme - Index Funds
 150868,Bandhan Mutual Fund,BANDHAN CRISIL IBX 90:10 SDL PLUS GILT - NOV 2026 INDEX FUND - Direct Plan - Growth,INF194KB1ET9,,Open Ended Schemes,Other Scheme - Index Funds
 150869,Bandhan Mutual Fund,BANDHAN CRISIL IBX 90:10 SDL PLUS GILT - NOV 2026 INDEX FUND - Regular Plan - Growth,INF194KB1EW3,,Open Ended Schemes,Other Scheme - Index Funds
@@ -38079,6 +38079,11 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 154891,HDFC Mutual Fund,HDFC Charity Fund for Cancer Cure (Feb 2030) - Direct Plan - 50% IDCW Donation Option,INF179KC1LH7,,Close Ended Schemes,Income/Debt Oriented Schemes - Fixed Term Plan
 154892,HDFC Mutual Fund,HDFC Charity Fund for Cancer Cure (Feb 2030) - Regular Plan - 50% IDCW Donation Option,INF179KC1LI5,,Close Ended Schemes,Income/Debt Oriented Schemes - Fixed Term Plan
 154893,HDFC Mutual Fund,HDFC Charity Fund for Cancer Cure (Feb 2030) - Regular Plan - 75% IDCW Donation Option,INF179KC1LK1,,Close Ended Schemes,Income/Debt Oriented Schemes - Fixed Term Plan
+154894,Invesco Mutual Fund,Invesco India BSE Top 10 Banks ETF - Regular Plan - Growth,INF205KA1CW5,,Open Ended Schemes,Exchange Traded Funds (ETFs) - Equity ETF
+154895,Invesco Mutual Fund,Invesco India Nifty Metal Index Fund - Regular Plan - Growth,INF205KA1CX3,,Open Ended Schemes,Index Funds - Equity Funds
+154896,Invesco Mutual Fund,Invesco India Nifty Metal Index Fund - Regular Plan - IDCW,INF205KA1CY1,INF205KA1CZ8,Open Ended Schemes,Index Funds - Equity Funds
+154897,Invesco Mutual Fund,Invesco India Nifty Metal Index Fund - Direct Plan - Growth,INF205KA1DA9,,Open Ended Schemes,Index Funds - Equity Funds
+154900,Invesco Mutual Fund,Invesco India Nifty Metal Index Fund - Direct Plan - IDCW,INF205KA1DB7,INF205KA1DC5,Open Ended Schemes,Index Funds - Equity Funds
 154901,DSP Mutual Fund,DSP Fixed Maturity Plan (FMP) - Series 280 - 90 Days - Direct Plan - Growth,INF740KA1ZT4,,Close Ended Schemes,Income/Debt Oriented Schemes - Fixed Term Plan
 154902,DSP Mutual Fund,DSP Fixed Maturity Plan (FMP) - Series 280 - 90 Days - Regular Plan - Growth,INF740KA1ZS6,,Close Ended Schemes,Income/Debt Oriented Schemes - Fixed Term Plan
 154919,Nippon India Mutual Fund,Nippon India CRISIL-IBX SDL- June 2037 Index Fund - Direct Plan - Growth,INF204KC1IA7,,Open Ended Schemes,Index Funds - Debt Funds
