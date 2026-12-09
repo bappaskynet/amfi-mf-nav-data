@@ -2,13 +2,17 @@
     "meta": {
         "fund_house": "Navi Mutual Fund",
         "scheme_type": "Open Ended Schemes",
-        "scheme_category": "Other Scheme - Index Funds",
+        "scheme_category": "Index Funds - Equity Funds",
         "scheme_code": 149447,
         "scheme_name": "Navi Nifty Next 50 Index Fund - Direct Plan - Growth",
         "isin_growth": "INF959L01FR8",
         "isin_div_reinvestment": null
     },
     "data": [
+        {
+            "date": "08-12-2026",
+            "nav": "17.62010"
+        },
         {
             "date": "07-12-2026",
             "nav": "17.60730"

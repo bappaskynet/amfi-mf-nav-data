@@ -1,0 +1,18 @@
+{
+    "meta": {
+        "fund_house": "Kotak Mahindra Mutual Fund",
+        "scheme_type": "Open Ended Schemes",
+        "scheme_category": "Index Funds - Equity Funds",
+        "scheme_code": 154913,
+        "scheme_name": "Kotak Nifty Pharma Index Fund - Direct Plan - Growth",
+        "isin_growth": "INF174KA1I21",
+        "isin_div_reinvestment": null
+    },
+    "data": [
+        {
+            "date": "08-12-2026",
+            "nav": "10.13100"
+        }
+    ],
+    "status": "SUCCESS"
+}
