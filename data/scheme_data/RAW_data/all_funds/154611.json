@@ -1,0 +1,18 @@
+{
+    "meta": {
+        "fund_house": "Kotak Mahindra Mutual Fund",
+        "scheme_type": "Open Ended Schemes",
+        "scheme_category": "Income/Debt Oriented Schemes - Money Market Fund",
+        "scheme_code": 154611,
+        "scheme_name": "Kotak Money Market Fund",
+        "isin_growth": "INF174KA1F16",
+        "isin_div_reinvestment": "INF174KA1F32"
+    },
+    "data": [
+        {
+            "date": "09-12-2026",
+            "nav": "1000.05500"
+        }
+    ],
+    "status": "SUCCESS"
+}
