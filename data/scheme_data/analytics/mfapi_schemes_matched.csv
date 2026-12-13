@@ -31540,14 +31540,39 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 154900,Invesco Mutual Fund,Invesco India Nifty Metal Index Fund - Direct Plan - IDCW,INF205KA1DB7,INF205KA1DC5,Open Ended Schemes,Index Funds - Equity Funds
 154901,DSP Mutual Fund,DSP Fixed Maturity Plan (FMP) - Series 280 - 90 Days - Direct Plan - Growth,INF740KA1ZT4,,Close Ended Schemes,Income/Debt Oriented Schemes - Fixed Term Plan
 154902,DSP Mutual Fund,DSP Fixed Maturity Plan (FMP) - Series 280 - 90 Days - Regular Plan - Growth,INF740KA1ZS6,,Close Ended Schemes,Income/Debt Oriented Schemes - Fixed Term Plan
+154903,SBI Mutual Fund,SBI BSE India Defence ETF FOF - Direct Plan - IDCW,,,Open Ended Schemes,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic)
+154908,SBI Mutual Fund,SBI BSE India Defence ETF FOF - Direct Plan - Growth,,,Open Ended Schemes,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic)
+154909,SBI Mutual Fund,SBI BSE India Defence ETF FOF - Regular Plan - Growth,,,Open Ended Schemes,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic)
+154910,SBI Mutual Fund,SBI BSE India Defence ETF FOF - Regular Plan - IDCW,,,Open Ended Schemes,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic)
 154913,Kotak Mahindra Mutual Fund,Kotak Nifty Pharma Index Fund - Direct Plan - Growth,INF174KA1I21,,Open Ended Schemes,Index Funds - Equity Funds
 154914,Kotak Mahindra Mutual Fund,Kotak Nifty Pharma Index Fund - Direct Plan - IDCW,INF174KA1I39,INF174KA1I47,Open Ended Schemes,Index Funds - Equity Funds
 154915,Kotak Mahindra Mutual Fund,Kotak Nifty Pharma Index Fund - Regular Plan - Growth,INF174KA1I54,,Open Ended Schemes,Index Funds - Equity Funds
 154916,Kotak Mahindra Mutual Fund,Kotak Nifty Pharma Index Fund - Regular Plan - IDCW Option,INF174KA1I62,INF174KA1I70,Open Ended Schemes,Index Funds - Equity Funds
 154919,Nippon India Mutual Fund,Nippon India CRISIL-IBX SDL- June 2037 Index Fund - Direct Plan - Growth,INF204KC1IA7,,Open Ended Schemes,Index Funds - Debt Funds
 154920,Nippon India Mutual Fund,Nippon India CRISIL-IBX SDL- June 2037 Index Fund - Regular Plan - Growth,INF204KC1HZ6,,Open Ended Schemes,Index Funds - Debt Funds
+154925,Invesco Mutual Fund,Invesco India Financial Services Debt Fund - Regular Plan - Growth,INF205KA1DD3,,Open Ended Schemes,Income/Debt Oriented Schemes - Sectoral Fund
+154926,Invesco Mutual Fund,Invesco India Financial Services Debt Fund - Regular Plan - Weekly IDCW,INF205KA1DE1,INF205KA1DI2,Open Ended Schemes,Income/Debt Oriented Schemes - Sectoral Fund
+154927,Invesco Mutual Fund,Invesco India Financial Services Debt Fund - Regular Plan - Daily IDCW,,INF205KA1DH4,Open Ended Schemes,Income/Debt Oriented Schemes - Sectoral Fund
+154928,Invesco Mutual Fund,Invesco India Financial Services Debt Fund - Regular Plan - Monthly IDCW,INF205KA1DF8,INF205KA1DJ0,Open Ended Schemes,Income/Debt Oriented Schemes - Sectoral Fund
+154929,Invesco Mutual Fund,Invesco India Financial Services Debt Fund - Regular Plan - Discretionary IDCW,INF205KA1DG6,INF205KA1DK8,Open Ended Schemes,Income/Debt Oriented Schemes - Sectoral Fund
+154930,Invesco Mutual Fund,Invesco India Financial Services Debt Fund - Direct Plan - Growth,INF205KA1DL6,,Open Ended Schemes,Income/Debt Oriented Schemes - Sectoral Fund
+154932,Invesco Mutual Fund,Invesco India Financial Services Debt Fund - Direct Plan - Weekly IDCW,INF205KA1DM4,INF205KA1DQ5,Open Ended Schemes,Income/Debt Oriented Schemes - Sectoral Fund
+154933,Invesco Mutual Fund,Invesco India Financial Services Debt Fund - Direct Plan - Monthly IDCW,INF205KA1DN2,INF205KA1DR3,Open Ended Schemes,Income/Debt Oriented Schemes - Sectoral Fund
+154934,Invesco Mutual Fund,Invesco India Financial Services Debt Fund - Direct Plan - Discretionary IDCW,INF205KA1DO0,INF205KA1DS1,Open Ended Schemes,Income/Debt Oriented Schemes - Sectoral Fund
+154935,quant Mutual Fund,quant Nifty Next 50 Index Fund - Direct Plan - Growth Option,INF966L01FN2,,Open Ended Schemes,Index Funds - Equity Funds
+154936,quant Mutual Fund,quant Nifty Next 50 Index Fund - Regular Plan - Growth Option,INF966L01FQ5,,Open Ended Schemes,Index Funds - Equity Funds
+154937,quant Mutual Fund,quant Nifty Next 50 Index Fund - Direct Plan - IDCW Payout Option,INF966L01FO0,INF966L01FP7,Open Ended Schemes,Index Funds - Equity Funds
+154938,quant Mutual Fund,quant Nifty Next 50 Index Fund - Regular Plan - IDCW Payout Option,INF966L01FR3,INF966L01FS1,Open Ended Schemes,Index Funds - Equity Funds
 154939,Motilal Oswal Mutual Fund,Motilal Oswal Nifty 10 yr Benchmark G-Sec ETF - Direct Plan - GROWTH,INF247L01HY0,,Open Ended Schemes,Exchange Traded Funds (ETFs) - Debt ETF
 154940,Motilal Oswal Mutual Fund,Motilal Oswal Nifty500 Growth 50 ETF - Direct Plan - GROWTH,INF247L01HZ7,,Open Ended Schemes,Exchange Traded Funds (ETFs) - Equity ETF
 154941,Motilal Oswal Mutual Fund,Motilal Oswal Nifty PSU Bank ETF - Direct Plan - GROWTH,INF247L01IA8,,Open Ended Schemes,Exchange Traded Funds (ETFs) - Equity ETF
 154942,Motilal Oswal Mutual Fund,Motilal Oswal Nifty Private Bank ETF - Direct Plan - GROWTH,INF247L01IB6,,Open Ended Schemes,Exchange Traded Funds (ETFs) - Equity ETF
 154943,Motilal Oswal Mutual Fund,Motilal Oswal Nifty REITS & Realty ETF - Direct Plan - GROWTH,INF247L01IC4,,Open Ended Schemes,Exchange Traded Funds (ETFs) - Equity ETF
+154951,Canara Robeco Mutual Fund,Canara Robeco Arbitrage Fund - Direct Plan - Growth,INF760K01LT6,,Open Ended Schemes,Hybrid Schemes - Arbitrage Fund
+154958,Canara Robeco Mutual Fund,Canara Robeco Arbitrage Fund - Direct Plan - IDCW,INF760K01LV2,INF760K01LX8,Open Ended Schemes,Hybrid Schemes - Arbitrage Fund
+154959,Canara Robeco Mutual Fund,Canara Robeco Arbitrage Fund - Regular Plan - IDCW,INF760K01LU4,INF760K01LW0,Open Ended Schemes,Hybrid Schemes - Arbitrage Fund
+154960,Canara Robeco Mutual Fund,Canara Robeco Arbitrage Fund - Regular Plan - Growth,INF760K01LS8,,Open Ended Schemes,Hybrid Schemes - Arbitrage Fund
+154973,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life Fixed Maturity Plan -Series VD (93 Days) - Regular Plan - Growth,INF209KC1985,,Close Ended Schemes,Income/Debt Oriented Schemes - Fixed Term Plan
+154974,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life Fixed Maturity Plan -Series VD (93 Days) - Direct Plan - Growth,INF209KC1951,,Close Ended Schemes,Income/Debt Oriented Schemes - Fixed Term Plan
+154975,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life Fixed Maturity Plan -Series VD (93 Days) - Direct Plan - IDCW,INF209KC1977,INF209KC1969,Close Ended Schemes,Income/Debt Oriented Schemes - Fixed Term Plan
+154976,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life Fixed Maturity Plan -Series VD (93 Days) - Regular Plan - IDCW,INF209KC1AA9,INF209KC1993,Close Ended Schemes,Income/Debt Oriented Schemes - Fixed Term Plan
