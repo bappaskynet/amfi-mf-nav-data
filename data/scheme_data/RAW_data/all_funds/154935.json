@@ -1,0 +1,18 @@
+{
+    "meta": {
+        "fund_house": "quant Mutual Fund",
+        "scheme_type": "Open Ended Schemes",
+        "scheme_category": "Index Funds - Equity Funds",
+        "scheme_code": 154935,
+        "scheme_name": "quant Nifty Next 50 Index Fund - Direct Plan - Growth Option",
+        "isin_growth": "INF966L01FN2",
+        "isin_div_reinvestment": null
+    },
+    "data": [
+        {
+            "date": "10-12-2026",
+            "nav": "9.91190"
+        }
+    ],
+    "status": "SUCCESS"
+}

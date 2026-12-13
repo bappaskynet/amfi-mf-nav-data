@@ -1,0 +1,18 @@
+{
+    "meta": {
+        "fund_house": "Invesco Mutual Fund",
+        "scheme_type": "Open Ended Schemes",
+        "scheme_category": "Income/Debt Oriented Schemes - Sectoral Fund",
+        "scheme_code": 154927,
+        "scheme_name": "Invesco India Financial Services Debt Fund - Regular Plan - Daily IDCW",
+        "isin_growth": null,
+        "isin_div_reinvestment": "INF205KA1DH4"
+    },
+    "data": [
+        {
+            "date": "10-12-2026",
+            "nav": "1000.00000"
+        }
+    ],
+    "status": "SUCCESS"
+}

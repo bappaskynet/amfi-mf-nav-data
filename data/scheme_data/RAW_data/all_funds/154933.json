@@ -1,0 +1,18 @@
+{
+    "meta": {
+        "fund_house": "Invesco Mutual Fund",
+        "scheme_type": "Open Ended Schemes",
+        "scheme_category": "Income/Debt Oriented Schemes - Sectoral Fund",
+        "scheme_code": 154933,
+        "scheme_name": "Invesco India Financial Services Debt Fund - Direct Plan - Monthly IDCW",
+        "isin_growth": "INF205KA1DN2",
+        "isin_div_reinvestment": "INF205KA1DR3"
+    },
+    "data": [
+        {
+            "date": "10-12-2026",
+            "nav": "1000.46570"
+        }
+    ],
+    "status": "SUCCESS"
+}

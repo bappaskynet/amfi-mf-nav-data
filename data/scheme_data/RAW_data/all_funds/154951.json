@@ -1,0 +1,18 @@
+{
+    "meta": {
+        "fund_house": "Canara Robeco Mutual Fund",
+        "scheme_type": "Open Ended Schemes",
+        "scheme_category": "Hybrid Schemes - Arbitrage Fund",
+        "scheme_code": 154951,
+        "scheme_name": "Canara Robeco Arbitrage Fund - Direct Plan - Growth",
+        "isin_growth": "INF760K01LT6",
+        "isin_div_reinvestment": null
+    },
+    "data": [
+        {
+            "date": "10-12-2026",
+            "nav": "10.00570"
+        }
+    ],
+    "status": "SUCCESS"
+}

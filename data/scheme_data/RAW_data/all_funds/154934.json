@@ -1,0 +1,18 @@
+{
+    "meta": {
+        "fund_house": "Invesco Mutual Fund",
+        "scheme_type": "Open Ended Schemes",
+        "scheme_category": "Income/Debt Oriented Schemes - Sectoral Fund",
+        "scheme_code": 154934,
+        "scheme_name": "Invesco India Financial Services Debt Fund - Direct Plan - Discretionary IDCW",
+        "isin_growth": "INF205KA1DO0",
+        "isin_div_reinvestment": "INF205KA1DS1"
+    },
+    "data": [
+        {
+            "date": "10-12-2026",
+            "nav": "1000.47350"
+        }
+    ],
+    "status": "SUCCESS"
+}

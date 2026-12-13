@@ -1,0 +1,18 @@
+{
+    "meta": {
+        "fund_house": "quant Mutual Fund",
+        "scheme_type": "Open Ended Schemes",
+        "scheme_category": "Index Funds - Equity Funds",
+        "scheme_code": 154938,
+        "scheme_name": "quant Nifty Next 50 Index Fund - Regular Plan - IDCW Payout Option",
+        "isin_growth": "INF966L01FR3",
+        "isin_div_reinvestment": "INF966L01FS1"
+    },
+    "data": [
+        {
+            "date": "10-12-2026",
+            "nav": "9.91170"
+        }
+    ],
+    "status": "SUCCESS"
+}
