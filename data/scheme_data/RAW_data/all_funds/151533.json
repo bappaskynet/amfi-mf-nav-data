@@ -4,11 +4,19 @@
         "scheme_type": "Open Ended Schemes",
         "scheme_category": "Exchange Traded Funds (ETFs) - Debt ETF",
         "scheme_code": 151533,
-        "scheme_name": "Aditya Birla Sun Life CRISIL Liquid Overnight ETF",
+        "scheme_name": "Aditya Birla Sun Life CRISIL Liquid Overnight ETF-IDCW",
         "isin_growth": "INF209KB18T9",
         "isin_div_reinvestment": null
     },
     "data": [
+        {
+            "date": "13-12-2026",
+            "nav": "1000.00000"
+        },
+        {
+            "date": "11-12-2026",
+            "nav": "1000.00000"
+        },
         {
             "date": "10-12-2026",
             "nav": "1000.00000"
