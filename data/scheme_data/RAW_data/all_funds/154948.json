@@ -1,0 +1,22 @@
+{
+    "meta": {
+        "fund_house": "DSP Mutual Fund",
+        "scheme_type": "Open Ended Schemes",
+        "scheme_category": "Index Funds - Debt Funds",
+        "scheme_code": 154948,
+        "scheme_name": "DSP CRISIL-IBX Financial Services 9 to 12 Months Debt Index Fund - Direct Plan - GROWTH",
+        "isin_growth": "INF740KA1ZX6",
+        "isin_div_reinvestment": null
+    },
+    "data": [
+        {
+            "date": "11-12-2026",
+            "nav": "10.00310"
+        },
+        {
+            "date": "10-12-2026",
+            "nav": "10.00150"
+        }
+    ],
+    "status": "SUCCESS"
+}
