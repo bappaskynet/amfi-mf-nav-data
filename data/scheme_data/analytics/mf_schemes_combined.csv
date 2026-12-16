@@ -41,10 +41,10 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 100244,JM Financial Mutual Fund,JM Liquid Fund,INF192K01866,INF192K01874,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund
 100247,JM Financial Mutual Fund,JM Liquid Fund,INF192K01981,,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund
 100254,JM Financial Mutual Fund,JM Value Fund,INF137A01037,,Open Ended Schemes,Equity Schemes - Value Fund
-100264,Kotak Mahindra Mutual Fund,Kotak Gilt Fund,INF174K01FK1,INF174K01FJ3,Open Ended Schemes,Debt Scheme - Gilt Fund
-100265,Kotak Mahindra Mutual Fund,Kotak Gilt Fund,INF174K01FI5,,Open Ended Schemes,Debt Scheme - Gilt Fund
-100280,Kotak Mahindra Mutual Fund,Kotak Gilt Fund,INF174K01FM7,,Open Ended Schemes,Debt Scheme - Gilt Fund
-100281,Kotak Mahindra Mutual Fund,Kotak Gilt Fund,INF174K01FL9,,Open Ended Schemes,Debt Scheme - Gilt Fund
+100264,Kotak Mahindra Mutual Fund,Kotak Gilt Fund,INF174K01FK1,INF174K01FJ3,Open Ended Schemes,Income/Debt Oriented Schemes - Gilt Fund
+100265,Kotak Mahindra Mutual Fund,Kotak Gilt Fund,INF174K01FI5,,Open Ended Schemes,Income/Debt Oriented Schemes - Gilt Fund
+100280,Kotak Mahindra Mutual Fund,Kotak Gilt Fund,INF174K01FM7,,Open Ended Schemes,Income/Debt Oriented Schemes - Gilt Fund
+100281,Kotak Mahindra Mutual Fund,Kotak Gilt Fund,INF174K01FL9,,Open Ended Schemes,Income/Debt Oriented Schemes - Gilt Fund
 100286,Kotak Mahindra Mutual Fund,Kotak Aggressive Hybrid Fund,INF174K01450,INF174K01443,Open Ended Schemes,Hybrid Scheme - Aggressive Hybrid Fund
 100291,Kotak Mahindra Mutual Fund,Kotak Medium to Long Term Fund,INF174K01EK4,INF174K01EL2,Open Ended Schemes,Income/Debt Oriented Schemes - Medium to Long Term Fund
 100292,Kotak Mahindra Mutual Fund,Kotak Medium to Long Term Fund,INF174K01EJ6,,Open Ended Schemes,Income/Debt Oriented Schemes - Medium to Long Term Fund
@@ -2317,9 +2317,9 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 119751,Kotak Mahindra Mutual Fund,Kotak Ultra Short Term Fund,INF174K01JQ0,,Open Ended Schemes,Income/Debt Oriented Schemes - Ultra Short Term Fund
 119753,Kotak Mahindra Mutual Fund,Kotak Dynamic Term Fund,INF174K01JX6,,Open Ended Schemes,Income/Debt Oriented Schemes - Dynamic Term Fund
 119755,Kotak Mahindra Mutual Fund,Kotak Dynamic Term Fund,INF174K01JU2,,Open Ended Schemes,Income/Debt Oriented Schemes - Dynamic Term Fund
-119757,Kotak Mahindra Mutual Fund,Kotak Gilt Fund,INF174K01KM7,,Open Ended Schemes,Debt Scheme - Gilt Fund
-119758,Kotak Mahindra Mutual Fund,Kotak Gilt Fund,INF174K01KF1,,Open Ended Schemes,Debt Scheme - Gilt Fund
-119759,Kotak Mahindra Mutual Fund,Kotak Gilt Fund,INF174K01KE4,,Open Ended Schemes,Debt Scheme - Gilt Fund
+119757,Kotak Mahindra Mutual Fund,Kotak Gilt Fund,INF174K01KM7,,Open Ended Schemes,Income/Debt Oriented Schemes - Gilt Fund
+119758,Kotak Mahindra Mutual Fund,Kotak Gilt Fund,INF174K01KF1,,Open Ended Schemes,Income/Debt Oriented Schemes - Gilt Fund
+119759,Kotak Mahindra Mutual Fund,Kotak Gilt Fund,INF174K01KE4,,Open Ended Schemes,Income/Debt Oriented Schemes - Gilt Fund
 119764,Kotak Mahindra Mutual Fund,Kotak Liquid Fund,,INF174K01NH1,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund
 119766,Kotak Mahindra Mutual Fund,Kotak Liquid Fund,INF174K01NE8,,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund
 119767,Kotak Mahindra Mutual Fund,Kotak Aggressive Hybrid Fund,INF174K01LL7,INF174K01LM5,Open Ended Schemes,Hybrid Scheme - Aggressive Hybrid Fund
@@ -11830,26 +11830,26 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 151822,Canara Robeco Mutual Fund,Canara Robeco Multi Cap Fund,INF760K01KQ4,INF760K01KP6,Open Ended Schemes,Equity Schemes - Multi Cap Fund
 151823,Canara Robeco Mutual Fund,Canara Robeco Multi Cap Fund,INF760K01KT8,INF760K01KS0,Open Ended Schemes,Equity Schemes - Multi Cap Fund
 151824,Canara Robeco Mutual Fund,Canara Robeco Multi Cap Fund,INF760K01KO9,,Open Ended Schemes,Equity Schemes - Multi Cap Fund
-151833,Bajaj Finserv Mutual Fund,Bajaj Finserv Liquid Fund,INF0QA701011,,Open Ended Schemes,Debt Scheme - Liquid Fund
-151834,Bajaj Finserv Mutual Fund,Bajaj Finserv Liquid Fund,INF0QA701060,INF0QA701037,Open Ended Schemes,Debt Scheme - Liquid Fund
-151835,Bajaj Finserv Mutual Fund,Bajaj Finserv Liquid Fund,,INF0QA701029,Open Ended Schemes,Debt Scheme - Liquid Fund
-151836,Bajaj Finserv Mutual Fund,Bajaj Finserv Liquid Fund,INF0QA701086,INF0QA701052,Open Ended Schemes,Debt Scheme - Liquid Fund
-151837,Bajaj Finserv Mutual Fund,Bajaj Finserv Liquid Fund,INF0QA701094,,Open Ended Schemes,Debt Scheme - Liquid Fund
-151838,Bajaj Finserv Mutual Fund,Bajaj Finserv Liquid Fund,INF0QA701078,INF0QA701045,Open Ended Schemes,Debt Scheme - Liquid Fund
-151839,Bajaj Finserv Mutual Fund,Bajaj Finserv Liquid Fund,,INF0QA701136,Open Ended Schemes,Debt Scheme - Liquid Fund
-151840,Bajaj Finserv Mutual Fund,Bajaj Finserv Liquid Fund,INF0QA701144,INF0QA701102,Open Ended Schemes,Debt Scheme - Liquid Fund
-151841,Bajaj Finserv Mutual Fund,Bajaj Finserv Liquid Fund,INF0QA701151,INF0QA701110,Open Ended Schemes,Debt Scheme - Liquid Fund
-151842,Bajaj Finserv Mutual Fund,Bajaj Finserv Liquid Fund,INF0QA701169,INF0QA701128,Open Ended Schemes,Debt Scheme - Liquid Fund
-151843,Bajaj Finserv Mutual Fund,Bajaj Finserv Overnight Fund,,INF0QA701185,Open Ended Schemes,Debt Scheme - Overnight Fund
-151844,Bajaj Finserv Mutual Fund,Bajaj Finserv Overnight Fund,INF0QA701227,INF0QA701193,Open Ended Schemes,Debt Scheme - Overnight Fund
-151845,Bajaj Finserv Mutual Fund,Bajaj Finserv Overnight Fund,INF0QA701243,INF0QA701219,Open Ended Schemes,Debt Scheme - Overnight Fund
-151846,Bajaj Finserv Mutual Fund,Bajaj Finserv Overnight Fund,INF0QA701300,INF0QA701268,Open Ended Schemes,Debt Scheme - Overnight Fund
-151847,Bajaj Finserv Mutual Fund,Bajaj Finserv Overnight Fund,INF0QA701318,INF0QA701276,Open Ended Schemes,Debt Scheme - Overnight Fund
-151848,Bajaj Finserv Mutual Fund,Bajaj Finserv Overnight Fund,INF0QA701326,INF0QA701284,Open Ended Schemes,Debt Scheme - Overnight Fund
-151849,Bajaj Finserv Mutual Fund,Bajaj Finserv Overnight Fund,INF0QA701177,,Open Ended Schemes,Debt Scheme - Overnight Fund
-151850,Bajaj Finserv Mutual Fund,Bajaj Finserv Overnight Fund,INF0QA701235,INF0QA701201,Open Ended Schemes,Debt Scheme - Overnight Fund
-151851,Bajaj Finserv Mutual Fund,Bajaj Finserv Overnight Fund,INF0QA701250,,Open Ended Schemes,Debt Scheme - Overnight Fund
-151852,Bajaj Finserv Mutual Fund,Bajaj Finserv Overnight Fund,,INF0QA701292,Open Ended Schemes,Debt Scheme - Overnight Fund
+151833,Bajaj Finserv Mutual Fund,Bajaj Finserv Liquid Fund,INF0QA701011,,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund
+151834,Bajaj Finserv Mutual Fund,Bajaj Finserv Liquid Fund,INF0QA701060,INF0QA701037,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund
+151835,Bajaj Finserv Mutual Fund,Bajaj Finserv Liquid Fund,,INF0QA701029,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund
+151836,Bajaj Finserv Mutual Fund,Bajaj Finserv Liquid Fund,INF0QA701086,INF0QA701052,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund
+151837,Bajaj Finserv Mutual Fund,Bajaj Finserv Liquid Fund,INF0QA701094,,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund
+151838,Bajaj Finserv Mutual Fund,Bajaj Finserv Liquid Fund,INF0QA701078,INF0QA701045,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund
+151839,Bajaj Finserv Mutual Fund,Bajaj Finserv Liquid Fund,,INF0QA701136,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund
+151840,Bajaj Finserv Mutual Fund,Bajaj Finserv Liquid Fund,INF0QA701144,INF0QA701102,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund
+151841,Bajaj Finserv Mutual Fund,Bajaj Finserv Liquid Fund,INF0QA701151,INF0QA701110,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund
+151842,Bajaj Finserv Mutual Fund,Bajaj Finserv Liquid Fund,INF0QA701169,INF0QA701128,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund
+151843,Bajaj Finserv Mutual Fund,Bajaj Finserv Overnight Fund,,INF0QA701185,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund
+151844,Bajaj Finserv Mutual Fund,Bajaj Finserv Overnight Fund,INF0QA701227,INF0QA701193,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund
+151845,Bajaj Finserv Mutual Fund,Bajaj Finserv Overnight Fund,INF0QA701243,INF0QA701219,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund
+151846,Bajaj Finserv Mutual Fund,Bajaj Finserv Overnight Fund,INF0QA701300,INF0QA701268,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund
+151847,Bajaj Finserv Mutual Fund,Bajaj Finserv Overnight Fund,INF0QA701318,INF0QA701276,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund
+151848,Bajaj Finserv Mutual Fund,Bajaj Finserv Overnight Fund,INF0QA701326,INF0QA701284,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund
+151849,Bajaj Finserv Mutual Fund,Bajaj Finserv Overnight Fund,INF0QA701177,,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund
+151850,Bajaj Finserv Mutual Fund,Bajaj Finserv Overnight Fund,INF0QA701235,INF0QA701201,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund
+151851,Bajaj Finserv Mutual Fund,Bajaj Finserv Overnight Fund,INF0QA701250,,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund
+151852,Bajaj Finserv Mutual Fund,Bajaj Finserv Overnight Fund,,INF0QA701292,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund
 151853,quant Mutual Fund,quant Healthcare Fund,INF966L01CD0,,Open Ended Schemes,Equity Scheme - Sectoral/ Thematic
 151854,quant Mutual Fund,quant Healthcare Fund,INF966L01CE8,INF966L01CF5,Open Ended Schemes,Equity Scheme - Sectoral/ Thematic
 151855,quant Mutual Fund,quant Healthcare Fund,INF966L01CG3,,Open Ended Schemes,Equity Scheme - Sectoral/ Thematic
@@ -12446,10 +12446,10 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 152636,Groww Mutual Fund,Groww Nifty Non-Cyclical Consumer Index Fund,INF666M01IF6,INF666M01IG4,Open Ended Schemes,Index Funds - Equity Funds
 152637,Groww Mutual Fund,Groww Nifty Non-Cyclical Consumer Index Fund,INF666M01IE9,,Open Ended Schemes,Index Funds - Equity Funds
 152638,Bajaj Finserv Mutual Fund,Bajaj Finserv Nifty 1D Rate Liquid ETF - Growth,INF0QA701854,,Open Ended Schemes,Other Scheme - Other  ETFs
-152639,Bajaj Finserv Mutual Fund,Bajaj Finserv Multi Asset Allocation Fund,INF0QA701821,,Open Ended Schemes,Hybrid Scheme - Multi Asset Allocation
-152640,Bajaj Finserv Mutual Fund,Bajaj Finserv Multi Asset Allocation Fund,INF0QA701805,INF0QA701813,Open Ended Schemes,Hybrid Scheme - Multi Asset Allocation
-152641,Bajaj Finserv Mutual Fund,Bajaj Finserv Multi Asset Allocation Fund,INF0QA701839,INF0QA701847,Open Ended Schemes,Hybrid Scheme - Multi Asset Allocation
-152642,Bajaj Finserv Mutual Fund,Bajaj Finserv Multi Asset Allocation Fund,INF0QA701797,,Open Ended Schemes,Hybrid Scheme - Multi Asset Allocation
+152639,Bajaj Finserv Mutual Fund,Bajaj Finserv Multi Asset Allocation Fund,INF0QA701821,,Open Ended Schemes,Hybrid Schemes - Multi Asset Allocation Fund
+152640,Bajaj Finserv Mutual Fund,Bajaj Finserv Multi Asset Allocation Fund,INF0QA701805,INF0QA701813,Open Ended Schemes,Hybrid Schemes - Multi Asset Allocation Fund
+152641,Bajaj Finserv Mutual Fund,Bajaj Finserv Multi Asset Allocation Fund,INF0QA701839,INF0QA701847,Open Ended Schemes,Hybrid Schemes - Multi Asset Allocation Fund
+152642,Bajaj Finserv Mutual Fund,Bajaj Finserv Multi Asset Allocation Fund,INF0QA701797,,Open Ended Schemes,Hybrid Schemes - Multi Asset Allocation Fund
 152643,WhiteOak Capital Mutual Fund,WhiteOak Capital Special Opportunities Fund,INF03VN01894,,Open Ended Schemes,Equity Schemes - Thematic Fund
 152644,WhiteOak Capital Mutual Fund,WhiteOak Capital Special Opportunities Fund,INF03VN01902,,Open Ended Schemes,Equity Schemes - Thematic Fund
 152645,Mirae Asset Mutual Fund,Mirae Asset Nifty MidSmallcap400 Momentum Quality 100 ETF Fund of Fund,INF769K01LN0,,Open Ended Schemes,Fund of Funds Scheme
@@ -12840,10 +12840,10 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 153069,ICICI Prudential Mutual Fund,ICICI Prudential Equity Minimum Variance Fund,INF109KC17X3,,Open Ended Schemes,Equity Scheme - Sectoral/ Thematic
 153070,ICICI Prudential Mutual Fund,ICICI Prudential Equity Minimum Variance Fund,INF109KC10Y6,,Open Ended Schemes,Equity Scheme - Sectoral/ Thematic
 153071,ICICI Prudential Mutual Fund,ICICI Prudential Equity Minimum Variance Fund,INF109KC12Y2,INF109KC11Y4,Open Ended Schemes,Equity Scheme - Sectoral/ Thematic
-153072,Bajaj Finserv Mutual Fund,Bajaj Finserv Consumption Fund,INF0QA701979,,Open Ended Schemes,Equity Scheme - Sectoral/ Thematic
-153073,Bajaj Finserv Mutual Fund,Bajaj Finserv Consumption Fund,INF0QA701920,INF0QA701938,Open Ended Schemes,Equity Scheme - Sectoral/ Thematic
-153074,Bajaj Finserv Mutual Fund,Bajaj Finserv Consumption Fund,INF0QA701953,INF0QA701961,Open Ended Schemes,Equity Scheme - Sectoral/ Thematic
-153075,Bajaj Finserv Mutual Fund,Bajaj Finserv Consumption Fund,INF0QA701946,,Open Ended Schemes,Equity Scheme - Sectoral/ Thematic
+153072,Bajaj Finserv Mutual Fund,Bajaj Finserv Consumption Fund,INF0QA701979,,Open Ended Schemes,Equity Schemes - Thematic Fund
+153073,Bajaj Finserv Mutual Fund,Bajaj Finserv Consumption Fund,INF0QA701920,INF0QA701938,Open Ended Schemes,Equity Schemes - Thematic Fund
+153074,Bajaj Finserv Mutual Fund,Bajaj Finserv Consumption Fund,INF0QA701953,INF0QA701961,Open Ended Schemes,Equity Schemes - Thematic Fund
+153075,Bajaj Finserv Mutual Fund,Bajaj Finserv Consumption Fund,INF0QA701946,,Open Ended Schemes,Equity Schemes - Thematic Fund
 153076,Shriram Mutual Fund,Shriram Multi Sector Rotation Fund,INF680P01455,,Open Ended Schemes,Equity Scheme - Sectoral/ Thematic
 153077,Shriram Mutual Fund,Shriram Multi Sector Rotation Fund,INF680P01463,,Open Ended Schemes,Equity Scheme - Sectoral/ Thematic
 153078,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life BSE India Infrastructure Index Fund,INF209KC1340,,Open Ended Schemes,Index Funds - Equity Funds
@@ -12923,10 +12923,10 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 153152,SBI Mutual Fund,SBI Quant Fund,INF200KB1480,INF200KB1498,Open Ended Schemes,Equity Scheme - Sectoral/ Thematic
 153153,SBI Mutual Fund,SBI Quant Fund,INF200KB1472,,Open Ended Schemes,Equity Scheme - Sectoral/ Thematic
 153154,SBI Mutual Fund,SBI Quant Fund,INF200KB1506,,Open Ended Schemes,Equity Scheme - Sectoral/ Thematic
-153155,Bajaj Finserv Mutual Fund,Bajaj Finserv Healthcare Fund,INF0QA701987,,Open Ended Schemes,Equity Scheme - Sectoral/ Thematic
-153156,Bajaj Finserv Mutual Fund,Bajaj Finserv Healthcare Fund,INF0QA701AC7,INF0QA701AD5,Open Ended Schemes,Equity Scheme - Sectoral/ Thematic
-153157,Bajaj Finserv Mutual Fund,Bajaj Finserv Healthcare Fund,INF0QA701AB9,,Open Ended Schemes,Equity Scheme - Sectoral/ Thematic
-153158,Bajaj Finserv Mutual Fund,Bajaj Finserv Healthcare Fund,INF0QA701995,INF0QA701AA1,Open Ended Schemes,Equity Scheme - Sectoral/ Thematic
+153155,Bajaj Finserv Mutual Fund,Bajaj Finserv Healthcare Fund,INF0QA701987,,Open Ended Schemes,Equity Schemes - Thematic Fund
+153156,Bajaj Finserv Mutual Fund,Bajaj Finserv Healthcare Fund,INF0QA701AC7,INF0QA701AD5,Open Ended Schemes,Equity Schemes - Thematic Fund
+153157,Bajaj Finserv Mutual Fund,Bajaj Finserv Healthcare Fund,INF0QA701AB9,,Open Ended Schemes,Equity Schemes - Thematic Fund
+153158,Bajaj Finserv Mutual Fund,Bajaj Finserv Healthcare Fund,INF0QA701995,INF0QA701AA1,Open Ended Schemes,Equity Schemes - Thematic Fund
 153159,ICICI Prudential Mutual Fund,ICICI Prudential Nifty 500 Index Fund,INF109KC18Y9,INF109KC17Y1,Open Ended Schemes,Other Scheme - Index Funds
 153160,ICICI Prudential Mutual Fund,ICICI Prudential Nifty 500 Index Fund,INF109KC15Y5,INF109KC14Y8,Open Ended Schemes,Other Scheme - Index Funds
 153161,ICICI Prudential Mutual Fund,ICICI Prudential Nifty 500 Index Fund,INF109KC16Y3,,Open Ended Schemes,Other Scheme - Index Funds
@@ -12968,10 +12968,10 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 153203,Bajaj Finserv Mutual Fund,Bajaj Finserv ELSS - Tax Saver Fund,INF0QA701AL8,,Open Ended Schemes,Equity Schemes - ELSS- Tax Saver Fund
 153204,UTI Mutual Fund,UTI Quant Fund,INF789F1AA98,,Open Ended Schemes,Equity Schemes - Thematic Fund
 153205,UTI Mutual Fund,UTI Quant Fund,INF789F1AA80,,Open Ended Schemes,Equity Schemes - Thematic Fund
-153206,Bajaj Finserv Mutual Fund,Bajaj Finserv Gilt Fund,INF0QA701AP9,,Open Ended Schemes,Debt Scheme - Gilt Fund
-153207,Bajaj Finserv Mutual Fund,Bajaj Finserv Gilt Fund,INF0QA701AQ7,INF0QA701AR5,Open Ended Schemes,Debt Scheme - Gilt Fund
-153209,Bajaj Finserv Mutual Fund,Bajaj Finserv Gilt Fund,INF0QA701AN4,INF0QA701AO2,Open Ended Schemes,Debt Scheme - Gilt Fund
-153211,Bajaj Finserv Mutual Fund,Bajaj Finserv Gilt Fund,INF0QA701AM6,,Open Ended Schemes,Debt Scheme - Gilt Fund
+153206,Bajaj Finserv Mutual Fund,Bajaj Finserv Gilt Fund,INF0QA701AP9,,Open Ended Schemes,Income/Debt Oriented Schemes - Gilt Fund
+153207,Bajaj Finserv Mutual Fund,Bajaj Finserv Gilt Fund,INF0QA701AQ7,INF0QA701AR5,Open Ended Schemes,Income/Debt Oriented Schemes - Gilt Fund
+153209,Bajaj Finserv Mutual Fund,Bajaj Finserv Gilt Fund,INF0QA701AN4,INF0QA701AO2,Open Ended Schemes,Income/Debt Oriented Schemes - Gilt Fund
+153211,Bajaj Finserv Mutual Fund,Bajaj Finserv Gilt Fund,INF0QA701AM6,,Open Ended Schemes,Income/Debt Oriented Schemes - Gilt Fund
 153212,Bandhan Mutual Fund,Bandhan Nifty Alpha Low Volatility 30 Index Fund,INF194KB1JB6,,Open Ended Schemes,Other Scheme - Index Funds
 153213,Bandhan Mutual Fund,Bandhan Nifty Alpha Low Volatility 30 Index Fund,INF194KB1JC4,,Open Ended Schemes,Other Scheme - Index Funds
 153214,Edelweiss Mutual Fund,Edelweiss Consumption Fund,INF754K01TY2,,Open Ended Schemes,Equity Scheme - Sectoral/ Thematic
@@ -13188,8 +13188,8 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 153434,SBI Mutual Fund,SBI BSE PSU BANK INDEX FUND,INF200KB1654,,Open Ended Schemes,Other Scheme - Index Funds
 153435,SBI Mutual Fund,SBI BSE PSU BANK ETF,INF200KB1712,,Open Ended Schemes,Other Scheme - Other  ETFs
 153436,Zerodha CASE Mutual Fund,Zerodha CASE Overnight Fund,INF0R8F01075,,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund
-153437,Bajaj Finserv Mutual Fund,Bajaj Finserv Overnight Fund,INF0QA701AE3,,Open Ended Schemes,Debt Scheme - Overnight Fund
-153438,Bajaj Finserv Mutual Fund,Bajaj Finserv Overnight Fund,INF0QA701AF0,,Open Ended Schemes,Debt Scheme - Overnight Fund
+153437,Bajaj Finserv Mutual Fund,Bajaj Finserv Overnight Fund,INF0QA701AE3,,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund
+153438,Bajaj Finserv Mutual Fund,Bajaj Finserv Overnight Fund,INF0QA701AF0,,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund
 153441,UTI Mutual Fund,UTI Income Plus Arbitrage Active Fund of Fund,INF789F1AB63,,Open Ended Schemes,Fund of Funds Scheme
 153442,UTI Mutual Fund,UTI Income Plus Arbitrage Active Fund of Fund,INF789F1AB55,,Open Ended Schemes,Fund of Funds Scheme
 153443,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life Crisil-IBX Financial Services 9-12 Months Debt Index Fund,INF209KC1498,,Open Ended Schemes,Other Scheme - Index Funds
@@ -13641,10 +13641,10 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 153932,Zerodha CASE Mutual Fund,Zerodha CASE BSE SENSEX Index Fund,INF0R8F01174,,Open Ended Schemes,Index Funds - Equity Funds
 153933,Choice Mutual Fund,Choice Gold ETF,INF2KCX01012,,Open Ended Schemes,Exchange Traded Funds
 153934,Kotak Mahindra Mutual Fund,Kotak Nifty Chemicals ETF,INF174KA1XV0,,Open Ended Schemes,Other Scheme - Other  ETFs
-153935,Bajaj Finserv Mutual Fund,Bajaj Finserv Banking and Financial Services Fund,INF0QA701BW3,,Open Ended Schemes,Equity Scheme - Sectoral/ Thematic
-153936,Bajaj Finserv Mutual Fund,Bajaj Finserv Banking and Financial Services Fund,INF0QA701BX1,INF0QA701BY9,Open Ended Schemes,Equity Scheme - Sectoral/ Thematic
-153937,Bajaj Finserv Mutual Fund,Bajaj Finserv Banking and Financial Services Fund,INF0QA701BZ6,,Open Ended Schemes,Equity Scheme - Sectoral/ Thematic
-153938,Bajaj Finserv Mutual Fund,Bajaj Finserv Banking and Financial Services Fund,INF0QA701CA7,INF0QA701CB5,Open Ended Schemes,Equity Scheme - Sectoral/ Thematic
+153935,Bajaj Finserv Mutual Fund,Bajaj Finserv Banking and Financial Services Fund,INF0QA701BW3,,Open Ended Schemes,Equity Schemes - Sectoral Fund
+153936,Bajaj Finserv Mutual Fund,Bajaj Finserv Banking and Financial Services Fund,INF0QA701BX1,INF0QA701BY9,Open Ended Schemes,Equity Schemes - Sectoral Fund
+153937,Bajaj Finserv Mutual Fund,Bajaj Finserv Banking and Financial Services Fund,INF0QA701BZ6,,Open Ended Schemes,Equity Schemes - Sectoral Fund
+153938,Bajaj Finserv Mutual Fund,Bajaj Finserv Banking and Financial Services Fund,INF0QA701CA7,INF0QA701CB5,Open Ended Schemes,Equity Schemes - Sectoral Fund
 153939,Groww Mutual Fund,Groww Nifty Midcap 150 Index Fund,INF666M01MP7,,Open Ended Schemes,Index Funds - Equity Funds
 153940,Groww Mutual Fund,Groww Nifty Midcap 150 ETF,INF666M01MV5,,Open Ended Schemes,Exchange Traded Funds
 153941,Franklin Templeton Mutual Fund,Franklin India Multi-Factor Fund,INF090I01YP3,INF090I01YO6,Open Ended Schemes,Equity Scheme - Sectoral/ Thematic
@@ -14405,6 +14405,10 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 154803,Jio BlackRock Mutual Fund,JioBlackRock Income Plus Arbitrage Omni FOF,INF22M001390,,Open Ended Schemes,Fund of Funds Scheme
 154804,ICICI Prudential Mutual Fund,ICICI Prudential Nifty Pharma ETF,INF109K1A716,,Open Ended Schemes,Exchange Traded Funds
 154805,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life Financial Services Sectoral Debt Fund,INF209KC1779,,Open Ended Schemes,Income/Debt Oriented Schemes - Sectoral Fund
+154806,Bajaj Finserv Mutual Fund,Bajaj Finserv Business Cycle Fund,INF0QA701CL4,,Open Ended Schemes,Equity Schemes - Thematic Fund
+154807,Bajaj Finserv Mutual Fund,Bajaj Finserv Business Cycle Fund,INF0QA701CP5,INF0QA701CQ3,Open Ended Schemes,Equity Schemes - Thematic Fund
+154808,Bajaj Finserv Mutual Fund,Bajaj Finserv Business Cycle Fund,INF0QA701CO8,,Open Ended Schemes,Equity Schemes - Thematic Fund
+154809,Bajaj Finserv Mutual Fund,Bajaj Finserv Business Cycle Fund,INF0QA701CM2,INF0QA701CN0,Open Ended Schemes,Equity Schemes - Thematic Fund
 154810,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life Financial Services Sectoral Debt Fund,INF209KC1803,,Open Ended Schemes,Income/Debt Oriented Schemes - Sectoral Fund
 154811,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life Financial Services Sectoral Debt Fund,INF209KC1787,INF209KC1795,Open Ended Schemes,Income/Debt Oriented Schemes - Sectoral Fund
 154812,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life Financial Services Sectoral Debt Fund,INF209KC1811,INF209KC1829,Open Ended Schemes,Income/Debt Oriented Schemes - Sectoral Fund
@@ -14498,6 +14502,8 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 154914,Kotak Mahindra Mutual Fund,Kotak Nifty Pharma Index Fund,INF174KA1I39,INF174KA1I47,Open Ended Schemes,Index Funds - Equity Funds
 154915,Kotak Mahindra Mutual Fund,Kotak Nifty Pharma Index Fund,INF174KA1I54,,Open Ended Schemes,Index Funds - Equity Funds
 154916,Kotak Mahindra Mutual Fund,Kotak Nifty Pharma Index Fund,INF174KA1I62,INF174KA1I70,Open Ended Schemes,Index Funds - Equity Funds
+154917,Bandhan Mutual Fund,Bandhan Nifty Commodities Index Fund,INF194KB1LF3,,Open Ended Schemes,Index Funds - Equity Funds
+154918,Bandhan Mutual Fund,Bandhan Nifty Commodities Index Fund,INF194KB1LE6,,Open Ended Schemes,Index Funds - Equity Funds
 154919,Nippon India Mutual Fund,Nippon India CRISIL-IBX SDL- June 2037 Index Fund,INF204KC1IA7,,Open Ended Schemes,Index Funds - Debt Funds
 154920,Nippon India Mutual Fund,Nippon India CRISIL-IBX SDL- June 2037 Index Fund,INF204KC1HZ6,,Open Ended Schemes,Index Funds - Debt Funds
 154925,Invesco Mutual Fund,Invesco India Financial Services Debt Fund,INF205KA1DD3,,Open Ended Schemes,Income/Debt Oriented Schemes - Sectoral Fund
@@ -34971,12 +34977,12 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 100242,JM Financial Asset Management Limited,JM High Liquidity Fund-Montly Dividend,,,Open Ended,Income/Debt Oriented Schemes - Liquid Fund
 100248,JM Financial Asset Management Limited,JM G-Sec Fund-Short Term Plan,,,Open Ended,Debt Scheme - Gilt Fund
 120418,JM Financial Asset Management Limited,JM G-Sec Fund - (Direct) - Bonus Option - Principal Units,,,Open Ended,Debt Scheme - Gilt Fund
-100266,Kotak Mahindra Asset Management Company Limited.,Kotak Gilt-Serial 2001-Dividend,,,Open Ended,Debt Scheme - Gilt Fund
-100267,Kotak Mahindra Asset Management Company Limited.,Kotak Gilt-Serial 2001-Growth,,,Open Ended,Debt Scheme - Gilt Fund
-100268,Kotak Mahindra Asset Management Company Limited.,Kotak Gilt-Serial 2003-Dividend,,,Open Ended,Debt Scheme - Gilt Fund
-100269,Kotak Mahindra Asset Management Company Limited.,Kotak Gilt-Serial 2003-Growth,,,Open Ended,Debt Scheme - Gilt Fund
-119760,Kotak Mahindra Asset Management Company Limited.,Kotak Gilt Fund -Investment  Provident Fund and Trust-Dividend - Direct,INF174K01KN5,INF174K01KO3,Open Ended,Debt Scheme - Gilt Fund
-100274,Kotak Mahindra Asset Management Company Limited.,Kotak Gilt-Serial 2011-Dividend,,,Open Ended,Debt Scheme - Gilt Fund
+100266,Kotak Mahindra Asset Management Company Limited.,Kotak Gilt-Serial 2001-Dividend,,,Open Ended,Income/Debt Oriented Schemes - Gilt Fund
+100267,Kotak Mahindra Asset Management Company Limited.,Kotak Gilt-Serial 2001-Growth,,,Open Ended,Income/Debt Oriented Schemes - Gilt Fund
+100268,Kotak Mahindra Asset Management Company Limited.,Kotak Gilt-Serial 2003-Dividend,,,Open Ended,Income/Debt Oriented Schemes - Gilt Fund
+100269,Kotak Mahindra Asset Management Company Limited.,Kotak Gilt-Serial 2003-Growth,,,Open Ended,Income/Debt Oriented Schemes - Gilt Fund
+119760,Kotak Mahindra Asset Management Company Limited.,Kotak Gilt Fund -Investment  Provident Fund and Trust-Dividend - Direct,INF174K01KN5,INF174K01KO3,Open Ended,Income/Debt Oriented Schemes - Gilt Fund
+100274,Kotak Mahindra Asset Management Company Limited.,Kotak Gilt-Serial 2011-Dividend,,,Open Ended,Income/Debt Oriented Schemes - Gilt Fund
 100293,Kotak Mahindra Asset Management Company Limited.,Kotak Bond-Deposit-Dividend,,,Open Ended,Income/Debt Oriented Schemes - Medium to Long Term Fund
 100294,Kotak Mahindra Asset Management Company Limited.,Kotak Bond-Deposit-Dividend,,,Open Ended,Income/Debt Oriented Schemes - Medium to Long Term Fund
 100309,Kotak Mahindra Asset Management Company Limited.,Kotak Bond-Serial 2005-Dividend,,,Open Ended,Income/Debt Oriented Schemes - Medium to Long Term Fund
@@ -36785,16 +36791,10 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 154729,Shriram Asset Management Co. Ltd.,Shriram Gold ETF Passive FOF-Direct-IDCWPAYOUT,INF680P01679,,Open Ended,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic)
 154725,Shriram Asset Management Co. Ltd.,Shriram Gold ETF Passive FOF-Regular-IDCWPAYOUT,INF680P01687,,Open Ended,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic)
 154779,Carnelian Investment Managers Private Limited,Carnelian Liquid Fund - Regular Plan - Weekly IDCW Reinvest,INF30CN01087,,Open Ended,Income/Debt Oriented Schemes - Liquid Fund
-154806,Bajaj Finserv Asset Management Limited,Bajaj Finserv Business Cycle Fund - Regular - Growth,INF0QA701CL4,,Open Ended,Equity Schemes - Thematic Fund
-154807,Bajaj Finserv Asset Management Limited,Bajaj Finserv Business Cycle Fund - Direct - IDCW,INF0QA701CP5,INF0QA701CQ3,Open Ended,Equity Schemes - Thematic Fund
-154808,Bajaj Finserv Asset Management Limited,Bajaj Finserv Business Cycle Fund - Direct- Growth,INF0QA701CO8,,Open Ended,Equity Schemes - Thematic Fund
-154809,Bajaj Finserv Asset Management Limited,Bajaj Finserv Business Cycle Fund - Regular - IDCW,INF0QA701CM2,INF0QA701CN0,Open Ended,Equity Schemes - Thematic Fund
 154876,Abakkus Investment Managers Private Limited,Abakkus Dynamic Asset Allocation Fund - Direct Plan - Growth,INF2JJD01219,,Open Ended,Hybrid Schemes - Balanced Advantage Fund/ Dynamic Asset Allocation
 154877,Abakkus Investment Managers Private Limited,Abakkus Dynamic Asset Allocation Fund - Regular Plan - Growth,INF2JJD01227,,Open Ended,Hybrid Schemes - Balanced Advantage Fund/ Dynamic Asset Allocation
 154911,WhiteOak Capital Asset Management Limited,WhiteOak Capital Contra Fund Direct Plan Growth,INF03VN01BJ8,,Open Ended,Equity Schemes - Contra Fund
 154912,WhiteOak Capital Asset Management Limited,WhiteOak Capital Contra Fund Regular Plan Growth,INF03VN01BK6,,Open Ended,Equity Schemes - Contra Fund
-154917,Bandhan AMC Limited,Bandhan Nifty Commodities Index Fund - Direct Plan - Growth,INF194KB1LF3,,Open Ended,Index Funds - Equity Funds
-154918,Bandhan AMC Limited,Bandhan Nifty Commodities Index Fund - Regular Plan - Growth,INF194KB1LE6,,Open Ended,Index Funds - Equity Funds
 154921,Mirae Asset Investment Managers (India) Pvt. Ltd,Mirae Asset Contra Fund - Direct Plan - Growth,INF769K01SE4,,Open Ended,Equity Schemes - Contra Fund
 154922,Mirae Asset Investment Managers (India) Pvt. Ltd,Mirae Asset Contra Fund - Direct Plan - IDCW,INF769K01SG9,INF769K01SF1,Open Ended,Equity Schemes - Contra Fund
 154923,Mirae Asset Investment Managers (India) Pvt. Ltd,Mirae Asset Contra Fund - Regular Plan - IDCW,INF769K01SD6,INF769K01SC8,Open Ended,Equity Schemes - Contra Fund
@@ -36811,7 +36811,7 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 154961,Jio BlackRock Asset Management Private Limited,JioBlackRock Life Cycle Fund 2056 - Regular Plan - Growth Option,INF22M001424,,Open Ended,Life Cycle Funds - Life Cycle Fund with Maturity of 30 Years
 154962,Jio BlackRock Asset Management Private Limited,JioBlackRock Life Cycle Fund 2056 - Direct Plan - Growth Option,INF22M001416,,Open Ended,Life Cycle Funds - Life Cycle Fund with Maturity of 30 Years
 154963,Jio BlackRock Asset Management Private Limited,JioBlackRock CRISIL-IBX AAA NBFC Index - Jun 2027 Fund - Regular Plan - Growth Option,INF22M001465,,Open Ended,Index Funds - Debt Funds
-154964,Jio BlackRock Asset Management Private Limited,JioBlackRock CRISIL-IBX AAA NBFC Index - Jun 2027 Fund - Direct Plan - Growth Plan,INF22M001457,,Open Ended,Index Funds - Debt Funds
+154964,Jio BlackRock Asset Management Private Limited,JioBlackRock CRISIL-IBX AAA NBFC Index - Jun 2027 Fund - Direct Plan - Growth Option,INF22M001457,,Open Ended,Index Funds - Debt Funds
 154965,Jio BlackRock Asset Management Private Limited,JioBlackRock CRISIL-IBX AAA Financial Services Index - Sep 2027 Fund - Regular Plan - Growth Option,INF22M001440,,Open Ended,Index Funds - Debt Funds
 154966,Jio BlackRock Asset Management Private Limited,JioBlackRock CRISIL-IBX AAA Financial Services Index - Sep 2027 Fund - Direct Plan - Growth Option,INF22M001432,,Open Ended,Index Funds - Debt Funds
 154967,Axis Asset Management Co. Ltd.,Axis Nifty LargeMidcap 250 Index Fund,INF846KA1655,,Open Ended,Index Funds - Equity Funds
@@ -36887,3 +36887,5 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 155049,Tata Asset Management Private Limited,Tata Fixed Maturity Plan Series 62 Scheme B (171 days) - Regular Plan IDCW Payout Option,INF277KA1FV3,,Close Ended,Income/Debt Oriented Schemes - Fixed Term Plan
 155050,Tata Asset Management Private Limited,Tata Fixed Maturity Plan Series 62 Scheme B (171 days) - Direct Plan IDCW Payout Option,INF277KA1FX9,,Close Ended,Income/Debt Oriented Schemes - Fixed Term Plan
 155051,Tata Asset Management Private Limited,Tata Fixed Maturity Plan Series 62 Scheme B (171 days) - Regular Plan Growth Option,INF277KA1FU5,,Close Ended,Income/Debt Oriented Schemes - Fixed Term Plan
+155052,Motilal Oswal Asset Management Company Limited,Motilal Oswal Nifty Energy Index Fund - Direct,INF247L01ID2,,Open Ended,Index Funds - Equity Funds
+155053,Motilal Oswal Asset Management Company Limited,Motilal Oswal Nifty Energy Index Fund - Regular,INF247L01IE0,,Open Ended,Index Funds - Equity Funds
