@@ -2,13 +2,21 @@
     "meta": {
         "fund_house": "Bajaj Finserv Mutual Fund",
         "scheme_type": "Open Ended Schemes",
-        "scheme_category": "Debt Scheme - Overnight Fund",
+        "scheme_category": "Income/Debt Oriented Schemes - Overnight Fund",
         "scheme_code": 153437,
         "scheme_name": "Bajaj Finserv Overnight Fund - Direct Plan - Unclaimed less than 3 years IDCW Plan",
         "isin_growth": "INF0QA701AE3",
         "isin_div_reinvestment": null
     },
     "data": [
+        {
+            "date": "16-12-2026",
+            "nav": "1090.43100"
+        },
+        {
+            "date": "15-12-2026",
+            "nav": "1090.25860"
+        },
         {
             "date": "14-12-2026",
             "nav": "1090.00000"

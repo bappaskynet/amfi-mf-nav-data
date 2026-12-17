@@ -2,13 +2,21 @@
     "meta": {
         "fund_house": "Bajaj Finserv Mutual Fund",
         "scheme_type": "Open Ended Schemes",
-        "scheme_category": "Debt Scheme - Gilt Fund",
+        "scheme_category": "Income/Debt Oriented Schemes - Gilt Fund",
         "scheme_code": 153207,
         "scheme_name": "Bajaj Finserv Gilt Fund - Direct Plan - IDCW",
         "isin_growth": "INF0QA701AQ7",
         "isin_div_reinvestment": "INF0QA701AR5"
     },
     "data": [
+        {
+            "date": "16-12-2026",
+            "nav": "1092.36760"
+        },
+        {
+            "date": "15-12-2026",
+            "nav": "1092.76690"
+        },
         {
             "date": "14-12-2026",
             "nav": "1092.06520"

@@ -1,0 +1,22 @@
+{
+    "meta": {
+        "fund_house": "Bajaj Finserv Mutual Fund",
+        "scheme_type": "Open Ended Schemes",
+        "scheme_category": "Equity Schemes - Thematic Fund",
+        "scheme_code": 154806,
+        "scheme_name": "Bajaj Finserv Business Cycle Fund - Regular Plan - Growth",
+        "isin_growth": "INF0QA701CL4",
+        "isin_div_reinvestment": null
+    },
+    "data": [
+        {
+            "date": "16-12-2026",
+            "nav": "10.00400"
+        },
+        {
+            "date": "15-12-2026",
+            "nav": "10.01600"
+        }
+    ],
+    "status": "SUCCESS"
+}

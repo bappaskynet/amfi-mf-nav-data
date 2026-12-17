@@ -2,13 +2,21 @@
     "meta": {
         "fund_house": "Sundaram Mutual Fund",
         "scheme_type": "Open Ended Schemes",
-        "scheme_category": "Equity Scheme - Large Cap Fund",
+        "scheme_category": "Equity Schemes - Large Cap Fund",
         "scheme_code": 148507,
         "scheme_name": "Sundaram Large Cap Fund ( Formerly Know as Sundaram Blue Chip Fund) - Direct Plan - GROWTH",
         "isin_growth": "INF903JA1JC0",
         "isin_div_reinvestment": null
     },
     "data": [
+        {
+            "date": "16-12-2026",
+            "nav": "24.24590"
+        },
+        {
+            "date": "15-12-2026",
+            "nav": "24.42750"
+        },
         {
             "date": "14-12-2026",
             "nav": "24.43660"

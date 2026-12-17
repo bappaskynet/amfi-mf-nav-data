@@ -2,13 +2,21 @@
     "meta": {
         "fund_house": "Sundaram Mutual Fund",
         "scheme_type": "Open Ended Schemes",
-        "scheme_category": "Equity Scheme - Flexi Cap Fund",
+        "scheme_category": "Equity Schemes - Flexi Cap Fund",
         "scheme_code": 150568,
         "scheme_name": "Sundaram Flexicap Fund - Regular Plan - GROWTH",
         "isin_growth": "INF903JA1LB8",
         "isin_div_reinvestment": null
     },
     "data": [
+        {
+            "date": "16-12-2026",
+            "nav": "14.90320"
+        },
+        {
+            "date": "15-12-2026",
+            "nav": "14.99920"
+        },
         {
             "date": "14-12-2026",
             "nav": "15.01590"

@@ -2,13 +2,21 @@
     "meta": {
         "fund_house": "Bajaj Finserv Mutual Fund",
         "scheme_type": "Open Ended Schemes",
-        "scheme_category": "Debt Scheme - Gilt Fund",
+        "scheme_category": "Income/Debt Oriented Schemes - Gilt Fund",
         "scheme_code": 153211,
         "scheme_name": "Bajaj Finserv Gilt Fund - Regular Plan - Growth",
         "isin_growth": "INF0QA701AM6",
         "isin_div_reinvestment": null
     },
     "data": [
+        {
+            "date": "16-12-2026",
+            "nav": "1075.04940"
+        },
+        {
+            "date": "15-12-2026",
+            "nav": "1075.46890"
+        },
         {
             "date": "14-12-2026",
             "nav": "1074.80460"

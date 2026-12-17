@@ -2,13 +2,21 @@
     "meta": {
         "fund_house": "Bajaj Finserv Mutual Fund",
         "scheme_type": "Open Ended Schemes",
-        "scheme_category": "Debt Scheme - Overnight Fund",
+        "scheme_category": "Income/Debt Oriented Schemes - Overnight Fund",
         "scheme_code": 151847,
         "scheme_name": "Bajaj Finserv Overnight Fund - Regular Plan - Fortnightly - IDCW",
         "isin_growth": "INF0QA701318",
         "isin_div_reinvestment": "INF0QA701276"
     },
     "data": [
+        {
+            "date": "16-12-2026",
+            "nav": "1033.25410"
+        },
+        {
+            "date": "15-12-2026",
+            "nav": "1033.08360"
+        },
         {
             "date": "14-12-2026",
             "nav": "1032.88590"

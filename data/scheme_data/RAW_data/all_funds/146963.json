@@ -2,13 +2,21 @@
     "meta": {
         "fund_house": "Sundaram Mutual Fund",
         "scheme_type": "Open Ended Schemes",
-        "scheme_category": "Debt Scheme - Overnight Fund",
+        "scheme_category": "Income/Debt Oriented Schemes - Overnight Fund",
         "scheme_code": 146963,
         "scheme_name": "Sundaram Overnight Fund - Direct Plan - GROWTH",
         "isin_growth": "INF903JA1HG5",
         "isin_div_reinvestment": null
     },
     "data": [
+        {
+            "date": "16-12-2026",
+            "nav": "1484.48320"
+        },
+        {
+            "date": "15-12-2026",
+            "nav": "1484.24080"
+        },
         {
             "date": "14-12-2026",
             "nav": "1483.99180"

@@ -2,13 +2,21 @@
     "meta": {
         "fund_house": "Sundaram Mutual Fund",
         "scheme_type": "Open Ended Schemes",
-        "scheme_category": "Equity Scheme - Sectoral/ Thematic",
+        "scheme_category": "Equity Schemes - Thematic Fund",
         "scheme_code": 153669,
         "scheme_name": "Sundaram Multi-Factor Fund - Direct Plan - GROWTH",
         "isin_growth": "INF903JA1LV6",
         "isin_div_reinvestment": null
     },
     "data": [
+        {
+            "date": "16-12-2026",
+            "nav": "10.11510"
+        },
+        {
+            "date": "15-12-2026",
+            "nav": "10.21540"
+        },
         {
             "date": "14-12-2026",
             "nav": "10.21790"

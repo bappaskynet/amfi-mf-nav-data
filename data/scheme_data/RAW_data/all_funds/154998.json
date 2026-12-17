@@ -1,0 +1,18 @@
+{
+    "meta": {
+        "fund_house": "Aditya Birla Sun Life Mutual Fund",
+        "scheme_type": "Open Ended Schemes",
+        "scheme_category": "Exchange Traded Funds (ETFs) - Debt ETF",
+        "scheme_code": 154998,
+        "scheme_name": "Aditya Birla Sun Life Crisil Liquid Overnight ETF-Growth - Growth",
+        "isin_growth": "INF209KC1AB7",
+        "isin_div_reinvestment": null
+    },
+    "data": [
+        {
+            "date": "16-12-2026",
+            "nav": "1001.24750"
+        }
+    ],
+    "status": "SUCCESS"
+}

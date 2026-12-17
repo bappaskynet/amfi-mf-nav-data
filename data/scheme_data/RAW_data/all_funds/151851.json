@@ -2,13 +2,21 @@
     "meta": {
         "fund_house": "Bajaj Finserv Mutual Fund",
         "scheme_type": "Open Ended Schemes",
-        "scheme_category": "Debt Scheme - Overnight Fund",
+        "scheme_category": "Income/Debt Oriented Schemes - Overnight Fund",
         "scheme_code": 151851,
         "scheme_name": "Bajaj Finserv Overnight Fund - Regular Plan - Growth",
         "isin_growth": "INF0QA701250",
         "isin_div_reinvestment": null
     },
     "data": [
+        {
+            "date": "16-12-2026",
+            "nav": "1224.86900"
+        },
+        {
+            "date": "15-12-2026",
+            "nav": "1224.66690"
+        },
         {
             "date": "14-12-2026",
             "nav": "1224.46000"

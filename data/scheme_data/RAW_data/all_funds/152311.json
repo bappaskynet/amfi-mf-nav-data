@@ -2,13 +2,21 @@
     "meta": {
         "fund_house": "Sundaram Mutual Fund",
         "scheme_type": "Open Ended Schemes",
-        "scheme_category": "Hybrid Scheme - Multi Asset Allocation",
+        "scheme_category": "Hybrid Schemes - Multi Asset Allocation Fund",
         "scheme_code": 152311,
         "scheme_name": "Sundaram Multi Asset Allocation Fund - Regular Plan - GROWTH",
         "isin_growth": "INF903JA1LH5",
         "isin_div_reinvestment": null
     },
     "data": [
+        {
+            "date": "16-12-2026",
+            "nav": "13.11760"
+        },
+        {
+            "date": "15-12-2026",
+            "nav": "13.18520"
+        },
         {
             "date": "14-12-2026",
             "nav": "13.15760"

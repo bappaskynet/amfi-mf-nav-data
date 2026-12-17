@@ -2,13 +2,21 @@
     "meta": {
         "fund_house": "Bajaj Finserv Mutual Fund",
         "scheme_type": "Open Ended Schemes",
-        "scheme_category": "Equity Scheme - Sectoral/ Thematic",
+        "scheme_category": "Equity Schemes - Sectoral Fund",
         "scheme_code": 153935,
         "scheme_name": "Bajaj Finserv Banking and Financial Services Fund - Regular Plan - Growth",
         "isin_growth": "INF0QA701BW3",
         "isin_div_reinvestment": null
     },
     "data": [
+        {
+            "date": "16-12-2026",
+            "nav": "10.41500"
+        },
+        {
+            "date": "15-12-2026",
+            "nav": "10.51300"
+        },
         {
             "date": "14-12-2026",
             "nav": "10.53600"

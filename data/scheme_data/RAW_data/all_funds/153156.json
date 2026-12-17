@@ -2,13 +2,21 @@
     "meta": {
         "fund_house": "Bajaj Finserv Mutual Fund",
         "scheme_type": "Open Ended Schemes",
-        "scheme_category": "Equity Scheme - Sectoral/ Thematic",
+        "scheme_category": "Equity Schemes - Thematic Fund",
         "scheme_code": 153156,
         "scheme_name": "Bajaj Finserv Healthcare Fund - Direct Plan - IDCW",
         "isin_growth": "INF0QA701AC7",
         "isin_div_reinvestment": "INF0QA701AD5"
     },
     "data": [
+        {
+            "date": "16-12-2026",
+            "nav": "13.42600"
+        },
+        {
+            "date": "15-12-2026",
+            "nav": "13.49500"
+        },
         {
             "date": "14-12-2026",
             "nav": "13.37400"

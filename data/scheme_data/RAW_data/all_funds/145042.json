@@ -2,13 +2,21 @@
     "meta": {
         "fund_house": "Sundaram Mutual Fund",
         "scheme_type": "Open Ended Schemes",
-        "scheme_category": "Debt Scheme - Money Market Fund",
+        "scheme_category": "Income/Debt Oriented Schemes - Money Market Fund",
         "scheme_code": 145042,
         "scheme_name": "Sundaram Money Market Fund - Regular Plan - GROWTH",
         "isin_growth": "INF903JA1FJ3",
         "isin_div_reinvestment": null
     },
     "data": [
+        {
+            "date": "16-12-2026",
+            "nav": "16.42350"
+        },
+        {
+            "date": "15-12-2026",
+            "nav": "16.41930"
+        },
         {
             "date": "14-12-2026",
             "nav": "16.41550"

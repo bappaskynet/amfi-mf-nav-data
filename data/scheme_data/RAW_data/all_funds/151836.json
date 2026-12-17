@@ -2,13 +2,21 @@
     "meta": {
         "fund_house": "Bajaj Finserv Mutual Fund",
         "scheme_type": "Open Ended Schemes",
-        "scheme_category": "Debt Scheme - Liquid Fund",
+        "scheme_category": "Income/Debt Oriented Schemes - Liquid Fund",
         "scheme_code": 151836,
         "scheme_name": "Bajaj Finserv Liquid Fund - Direct Plan - Monthly - IDCW",
         "isin_growth": "INF0QA701086",
         "isin_div_reinvestment": "INF0QA701052"
     },
     "data": [
+        {
+            "date": "16-12-2026",
+            "nav": "1034.93160"
+        },
+        {
+            "date": "15-12-2026",
+            "nav": "1034.69390"
+        },
         {
             "date": "14-12-2026",
             "nav": "1039.81680"

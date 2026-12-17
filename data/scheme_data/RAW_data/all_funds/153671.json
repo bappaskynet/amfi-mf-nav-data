@@ -2,13 +2,21 @@
     "meta": {
         "fund_house": "Sundaram Mutual Fund",
         "scheme_type": "Open Ended Schemes",
-        "scheme_category": "Equity Scheme - Sectoral/ Thematic",
+        "scheme_category": "Equity Schemes - Thematic Fund",
         "scheme_code": 153671,
         "scheme_name": "Sundaram Multi-Factor Fund - Regular Plan - IDCW (Income Distribution CUM Capital Withdrawal)",
         "isin_growth": "INF903JA1LX2",
-        "isin_div_reinvestment": null
+        "isin_div_reinvestment": "INF903JA1LW4"
     },
     "data": [
+        {
+            "date": "16-12-2026",
+            "nav": "9.89410"
+        },
+        {
+            "date": "15-12-2026",
+            "nav": "9.99270"
+        },
         {
             "date": "14-12-2026",
             "nav": "9.99550"

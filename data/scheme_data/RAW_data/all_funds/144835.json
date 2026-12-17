@@ -2,13 +2,21 @@
     "meta": {
         "fund_house": "Sundaram Mutual Fund",
         "scheme_type": "Open Ended Schemes",
-        "scheme_category": "Equity Scheme - Sectoral/ Thematic",
+        "scheme_category": "Equity Schemes - Thematic Fund",
         "scheme_code": 144835,
         "scheme_name": "Sundaram Services Fund - Direct Plan - GROWTH",
         "isin_growth": "INF903JA1FA2",
         "isin_div_reinvestment": null
     },
     "data": [
+        {
+            "date": "16-12-2026",
+            "nav": "41.25440"
+        },
+        {
+            "date": "15-12-2026",
+            "nav": "41.48280"
+        },
         {
             "date": "14-12-2026",
             "nav": "41.34730"

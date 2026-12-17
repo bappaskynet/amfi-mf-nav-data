@@ -2,13 +2,21 @@
     "meta": {
         "fund_house": "Sundaram Mutual Fund",
         "scheme_type": "Open Ended Schemes",
-        "scheme_category": "Debt Scheme - Money Market Fund",
+        "scheme_category": "Income/Debt Oriented Schemes - Money Market Fund",
         "scheme_code": 145044,
         "scheme_name": "Sundaram Money Market Fund - Regular Plan - IDCW (Income Distribution CUM Capital Withdrawal)",
         "isin_growth": "INF903JA1FK1",
-        "isin_div_reinvestment": null
+        "isin_div_reinvestment": "INF903JA1FP0"
     },
     "data": [
+        {
+            "date": "16-12-2026",
+            "nav": "10.90260"
+        },
+        {
+            "date": "15-12-2026",
+            "nav": "10.89980"
+        },
         {
             "date": "14-12-2026",
             "nav": "10.89730"

@@ -2,13 +2,21 @@
     "meta": {
         "fund_house": "Bajaj Finserv Mutual Fund",
         "scheme_type": "Open Ended Schemes",
-        "scheme_category": "Equity Scheme - Sectoral/ Thematic",
+        "scheme_category": "Equity Schemes - Thematic Fund",
         "scheme_code": 153074,
         "scheme_name": "Bajaj Finserv Consumption Fund - Direct Plan - IDCW",
         "isin_growth": "INF0QA701953",
         "isin_div_reinvestment": "INF0QA701961"
     },
     "data": [
+        {
+            "date": "16-12-2026",
+            "nav": "9.85300"
+        },
+        {
+            "date": "15-12-2026",
+            "nav": "9.89800"
+        },
         {
             "date": "14-12-2026",
             "nav": "9.88300"

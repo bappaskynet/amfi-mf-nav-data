@@ -2,13 +2,21 @@
     "meta": {
         "fund_house": "Sundaram Mutual Fund",
         "scheme_type": "Open Ended Schemes",
-        "scheme_category": "Equity Scheme - Large Cap Fund",
+        "scheme_category": "Equity Schemes - Large Cap Fund",
         "scheme_code": 148505,
         "scheme_name": "Sundaram Large Cap Fund ( Formerly Know as Sundaram Blue Chip Fund) - Regular Plan - IDCW (Income Distribution CUM Capital Withdrawal)",
         "isin_growth": "INF903JA1JA4",
-        "isin_div_reinvestment": null
+        "isin_div_reinvestment": "INF903JA1JB2"
     },
     "data": [
+        {
+            "date": "16-12-2026",
+            "nav": "15.29580"
+        },
+        {
+            "date": "15-12-2026",
+            "nav": "15.41080"
+        },
         {
             "date": "14-12-2026",
             "nav": "15.41700"

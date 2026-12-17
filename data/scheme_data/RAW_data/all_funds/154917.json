@@ -1,0 +1,22 @@
+{
+    "meta": {
+        "fund_house": "Bandhan Mutual Fund",
+        "scheme_type": "Open Ended Schemes",
+        "scheme_category": "Index Funds - Equity Funds",
+        "scheme_code": 154917,
+        "scheme_name": "Bandhan Nifty Commodities Index Fund - Direct Plan - Growth",
+        "isin_growth": "INF194KB1LF3",
+        "isin_div_reinvestment": null
+    },
+    "data": [
+        {
+            "date": "16-12-2026",
+            "nav": "9.90710"
+        },
+        {
+            "date": "15-12-2026",
+            "nav": "9.97100"
+        }
+    ],
+    "status": "SUCCESS"
+}

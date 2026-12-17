@@ -1,0 +1,22 @@
+{
+    "meta": {
+        "fund_house": "Bajaj Finserv Mutual Fund",
+        "scheme_type": "Open Ended Schemes",
+        "scheme_category": "Equity Schemes - Thematic Fund",
+        "scheme_code": 154809,
+        "scheme_name": "Bajaj Finserv Business Cycle Fund - Regular Plan - IDCW",
+        "isin_growth": "INF0QA701CM2",
+        "isin_div_reinvestment": "INF0QA701CN0"
+    },
+    "data": [
+        {
+            "date": "16-12-2026",
+            "nav": "10.00400"
+        },
+        {
+            "date": "15-12-2026",
+            "nav": "10.01600"
+        }
+    ],
+    "status": "SUCCESS"
+}
