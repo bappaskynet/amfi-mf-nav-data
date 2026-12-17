@@ -122,12 +122,12 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 100261,Kotak Mahindra Mutual Fund,Kotak Gilt-Savings-Monthly Dividend,,,Open Ended Schemes,Income
 100262,Kotak Mahindra Mutual Fund,Kotak Gilt-Savings-Growth,,,Open Ended Schemes,Income
 100263,Kotak Mahindra Mutual Fund,Kotak Gilt-Savings-Annual Dividend,,,Open Ended Schemes,Income
-100264,Kotak Mahindra Mutual Fund,Kotak Gilt Fund - Regular Plan - Payout of Income Distribution cum capital withdrawal option,INF174K01FK1,INF174K01FJ3,Open Ended Schemes,Debt Scheme - Gilt Fund
-100265,Kotak Mahindra Mutual Fund,Kotak Gilt Fund - Regular Plan - Growth,INF174K01FI5,,Open Ended Schemes,Debt Scheme - Gilt Fund
+100264,Kotak Mahindra Mutual Fund,Kotak Gilt Fund - Regular Plan - Investment Regular Income Distribution cum capital withdrawal option,INF174K01FK1,INF174K01FJ3,Open Ended Schemes,Income/Debt Oriented Schemes - Gilt Fund
+100265,Kotak Mahindra Mutual Fund,Kotak Gilt Fund - Regular Plan - Growth,INF174K01FI5,,Open Ended Schemes,Income/Debt Oriented Schemes - Gilt Fund
 100278,Kotak Mahindra Mutual Fund,Kotak Gilt-Serial 2019-Dividend,,,Open Ended Schemes,Income
 100279,Kotak Mahindra Mutual Fund,Kotak Gilt-Serial 2019-Growth,,,Open Ended Schemes,Income
-100280,Kotak Mahindra Mutual Fund,Kotak Gilt Fund - Regular Plan - Payout of Income Distribution cum capital withdrawal option,INF174K01FM7,,Open Ended Schemes,Debt Scheme - Gilt Fund
-100281,Kotak Mahindra Mutual Fund,Kotak Gilt Fund - Regular Plan - Investment Provident Fund and Trust-Growth,INF174K01FL9,,Open Ended Schemes,Debt Scheme - Gilt Fund
+100280,Kotak Mahindra Mutual Fund,Kotak Gilt Fund - Regular Plan - Investment Provident Fund and Trust-Income Distribution cum capital withdrawal option,INF174K01FM7,,Open Ended Schemes,Income/Debt Oriented Schemes - Gilt Fund
+100281,Kotak Mahindra Mutual Fund,Kotak Gilt Fund - Regular Plan - Investment Provident Fund and Trust-Growth,INF174K01FL9,,Open Ended Schemes,Income/Debt Oriented Schemes - Gilt Fund
 100282,HDFC Mutual Fund,HDFC FMP 3M MAY 2006(1)-INSTITUTIONAL PLAN-Growth,,,Close Ended Schemes,Income
 100283,HDFC Mutual Fund,HDFC FMP 3M MAY 2006(1)-INSTITUTIONAL PLAN-Dividend,,,Close Ended Schemes,Income
 100284,HDFC Mutual Fund,HDFC FMP 3M MAY 2006(1)-RETAIL-Growth,,,Close Ended Schemes,Income
@@ -14688,9 +14688,9 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 119754,Kotak Mahindra Mutual Fund,Kotak Dynamic Bond Fund - Daily Dividend - Direct,,,Open Ended Schemes,Income
 119755,Kotak Mahindra Mutual Fund,Kotak Dynamic Term Fund - Direct Plan - Growth,INF174K01JU2,,Open Ended Schemes,Income/Debt Oriented Schemes - Dynamic Term Fund
 119756,Kotak Mahindra Mutual Fund,Kotak Dynamic Bond Fund - Weekly Dividend Direct,,,Open Ended Schemes,Income
-119757,Kotak Mahindra Mutual Fund,Kotak Gilt Fund - Direct Plan - Investment Provident Fund and Trust-Growth,INF174K01KM7,,Open Ended Schemes,Debt Scheme - Gilt Fund
-119758,Kotak Mahindra Mutual Fund,Kotak Gilt Fund - Direct Plan - Payout of Income Distribution cum capital withdrawal option - Direct,INF174K01KF1,,Open Ended Schemes,Debt Scheme - Gilt Fund
-119759,Kotak Mahindra Mutual Fund,Kotak Gilt Fund - Direct Plan - Growth,INF174K01KE4,,Open Ended Schemes,Debt Scheme - Gilt Fund
+119757,Kotak Mahindra Mutual Fund,Kotak Gilt Fund - Direct Plan - Investment Provident Fund and Trust-Growth,INF174K01KM7,,Open Ended Schemes,Income/Debt Oriented Schemes - Gilt Fund
+119758,Kotak Mahindra Mutual Fund,Kotak Gilt Fund - Direct Plan - Payout of Income Distribution cum capital withdrawal option - Direct,INF174K01KF1,,Open Ended Schemes,Income/Debt Oriented Schemes - Gilt Fund
+119759,Kotak Mahindra Mutual Fund,Kotak Gilt Fund - Direct Plan - Growth,INF174K01KE4,,Open Ended Schemes,Income/Debt Oriented Schemes - Gilt Fund
 119761,Kotak Mahindra Mutual Fund,Kotak Gilt-Savings-Annual Dividend - Direct,,,Open Ended Schemes,Income
 119762,Kotak Mahindra Mutual Fund,Kotak Gilt-Savings-Growth - Direct,,,Open Ended Schemes,Income
 119763,Kotak Mahindra Mutual Fund,Kotak Gilt-Savings-Monthly Dividend - Direct,,,Open Ended Schemes,Income
@@ -30320,11 +30320,11 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 144832,Axis Mutual Fund,Axis Fixed Term Plan Series 96 (1124 Days) - Regular Plan - Quarterly IDCW,,,Close Ended Schemes,Income
 144833,Axis Mutual Fund,Axis Fixed Term Plan Series 96 (1124 Days) - Regular Plan - Regular IDCW,,,Close Ended Schemes,Income
 144834,Sundaram Mutual Fund,Sundaram Services Fund - Regular Plan - IDCW (Income Distribution CUM Capital Withdrawal),,INF903JA1EZ2,Open Ended Schemes,Equity Scheme - Sectoral/ Thematic
-144835,Sundaram Mutual Fund,Sundaram Services Fund - Direct Plan - GROWTH,INF903JA1FA2,,Open Ended Schemes,Equity Scheme - Sectoral/ Thematic
-144836,Sundaram Mutual Fund,Sundaram Services Fund - Direct Plan - IDCW (Income Distribution CUM Capital Withdrawal),INF903JA1FB0,,Open Ended Schemes,Equity Scheme - Sectoral/ Thematic
+144835,Sundaram Mutual Fund,Sundaram Services Fund - Direct Plan - GROWTH,INF903JA1FA2,,Open Ended Schemes,Equity Schemes - Thematic Fund
+144836,Sundaram Mutual Fund,Sundaram Services Fund - Direct Plan - IDCW (Income Distribution CUM Capital Withdrawal),INF903JA1FB0,INF903JA1FC8,Open Ended Schemes,Equity Schemes - Thematic Fund
 144837,Sundaram Mutual Fund,Sundaram Services Fund - Direct Plan - IDCW (Income Distribution CUM Capital Withdrawal),,INF903JA1FC8,Open Ended Schemes,Equity Scheme - Sectoral/ Thematic
 144838,Sundaram Mutual Fund,Sundaram Services Fund - Regular Plan - GROWTH,INF903JA1EX7,,Open Ended Schemes,Equity Scheme - Sectoral/ Thematic
-144839,Sundaram Mutual Fund,Sundaram Services Fund - Regular Plan - IDCW (Income Distribution CUM Capital Withdrawal),INF903JA1EY5,,Open Ended Schemes,Equity Scheme - Sectoral/ Thematic
+144839,Sundaram Mutual Fund,Sundaram Services Fund - Regular Plan - IDCW (Income Distribution CUM Capital Withdrawal),INF903JA1EY5,INF903JA1EZ2,Open Ended Schemes,Equity Schemes - Thematic Fund
 144840,SBI Mutual Fund,SBI Debt Fund Series C - 23 - (1100 Days) - Regular Plan - Growth,,,IL&FS Mutual Fund,IDF
 144841,SBI Mutual Fund,SBI Debt Fund Series - C - 23 (1100 Days) - Regular Plan - Income Distribution cum Capital Withdrawal Option (IDCW),,,IL&FS Mutual Fund,IDF
 144842,SBI Mutual Fund,SBI Debt Fund Series C - 23 - (1100 Days) - Direct Plan - Growth,,,IL&FS Mutual Fund,IDF
@@ -30474,16 +30474,16 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 145039,HDFC Mutual Fund,HDFC Ultra Short Term Fund - Direct Plan - Daily IDCW Option,,INF179KB16Q4,Open Ended Schemes,Debt Scheme - Ultra Short Duration Fund
 145040,HDFC Mutual Fund,HDFC Ultra Short Term Fund - Regular Plan - Growth Option,INF179KB11R3,,Open Ended Schemes,Debt Scheme - Ultra Short Duration Fund
 145041,HDFC Mutual Fund,HDFC Ultra Short Term Fund - Regular Plan - Daily IDCW Option,,INF179KB12R1,Open Ended Schemes,Debt Scheme - Ultra Short Duration Fund
-145042,Sundaram Mutual Fund,Sundaram Money Market Fund - Regular Plan - GROWTH,INF903JA1FJ3,,Open Ended Schemes,Debt Scheme - Money Market Fund
+145042,Sundaram Mutual Fund,Sundaram Money Market Fund - Regular Plan - GROWTH,INF903JA1FJ3,,Open Ended Schemes,Income/Debt Oriented Schemes - Money Market Fund
 145043,Sundaram Mutual Fund,Sundaram Money Market Fund Regular Plan - Daily Reinvestment of Income Distribution cum Capital Withdrawal (IDCW),,,Open Ended Schemes,Debt Scheme - Money Market Fund
-145044,Sundaram Mutual Fund,Sundaram Money Market Fund - Regular Plan - IDCW (Income Distribution CUM Capital Withdrawal),INF903JA1FK1,,Open Ended Schemes,Debt Scheme - Money Market Fund
+145044,Sundaram Mutual Fund,Sundaram Money Market Fund - Regular Plan - IDCW (Income Distribution CUM Capital Withdrawal),INF903JA1FK1,INF903JA1FP0,Open Ended Schemes,Income/Debt Oriented Schemes - Money Market Fund
 145045,Sundaram Mutual Fund,Sundaram Money Market Fund Regular Plan - Quarterly Payout of Income Distribution cum Capital Withdrawal (IDCW),INF903JA1FL9,,Open Ended Schemes,Debt Scheme - Money Market Fund
 145046,Sundaram Mutual Fund,Sundaram Money Market Fund Regular Plan - Quarterly Reinvestment of Income Distribution cum Capital Withdrawal (IDCW),,INF903JA1FQ8,Open Ended Schemes,Debt Scheme - Money Market Fund
 145047,Sundaram Mutual Fund,Sundaram Money Market Fund Regular Plan - Weekly Reinvestment of Income Distribution cum Capital Withdrawal (IDCW),,,Open Ended Schemes,Debt Scheme - Money Market Fund
 145048,Sundaram Mutual Fund,Sundaram Money Market Fund Regular Plan - Fortnightly Reinvestment of Income Distribution cum Capital Withdrawal (IDCW),,,Open Ended Schemes,Debt Scheme - Money Market Fund
 145049,Sundaram Mutual Fund,Sundaram Money Market Fund - Regular Plan - IDCW (Income Distribution CUM Capital Withdrawal),,INF903JA1FP0,Open Ended Schemes,Debt Scheme - Money Market Fund
-145050,Sundaram Mutual Fund,Sundaram Money Market Fund - Direct Plan - GROWTH,INF903JA1FR6,,Open Ended Schemes,Debt Scheme - Money Market Fund
-145051,Sundaram Mutual Fund,Sundaram Money Market Fund - Direct Plan - IDCW (Income Distribution CUM Capital Withdrawal),INF903JA1FS4,,Open Ended Schemes,Debt Scheme - Money Market Fund
+145050,Sundaram Mutual Fund,Sundaram Money Market Fund - Direct Plan - GROWTH,INF903JA1FR6,,Open Ended Schemes,Income/Debt Oriented Schemes - Money Market Fund
+145051,Sundaram Mutual Fund,Sundaram Money Market Fund - Direct Plan - IDCW (Income Distribution CUM Capital Withdrawal),INF903JA1FS4,INF903JA1FX4,Open Ended Schemes,Income/Debt Oriented Schemes - Money Market Fund
 145052,Sundaram Mutual Fund,Sundaram Money Market Fund Direct Plan - Quarterly Payout of Income Distribution cum Capital Withdrawal (IDCW),INF903JA1FT2,,Open Ended Schemes,Debt Scheme - Money Market Fund
 145053,Sundaram Mutual Fund,Sundaram Money Market Fund Direct Plan - Fortnightly Reinvestment of Income Distribution cum Capital Withdrawal (IDCW),,,Open Ended Schemes,Debt Scheme - Money Market Fund
 145054,Sundaram Mutual Fund,Sundaram Money Market Fund Direct Plan - Daily Reinvestment of Income Distribution cum Capital Withdrawal (IDCW),,,Open Ended Schemes,Debt Scheme - Money Market Fund
@@ -31783,11 +31783,11 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 146956,Sundaram Mutual Fund,Sundaram Overnight Fund Direct Plan - Fortnightly Reinvestment of Income Distribution cum Capital Withdrawal (IDCW),,,Open Ended Schemes,Debt Scheme - Overnight Fund
 146957,Sundaram Mutual Fund,Sundaram Overnight Fund - Direct Plan - IDCW (Income Distribution CUM Capital Withdrawal),,INF903JA1HM3,Open Ended Schemes,Debt Scheme - Overnight Fund
 146958,Sundaram Mutual Fund,Sundaram Overnight Fund Regular Plan - Fortnightly Reinvestment of Income Distribution cum Capital Withdrawal (IDCW),,,Open Ended Schemes,Debt Scheme - Overnight Fund
-146959,Sundaram Mutual Fund,Sundaram Overnight Fund - Regular Plan - GROWTH,INF903JA1GZ7,,Open Ended Schemes,Debt Scheme - Overnight Fund
-146960,Sundaram Mutual Fund,Sundaram Overnight Fund - Regular Plan - IDCW (Income Distribution CUM Capital Withdrawal),INF903JA1HA8,,Open Ended Schemes,Debt Scheme - Overnight Fund
+146959,Sundaram Mutual Fund,Sundaram Overnight Fund - Regular Plan - GROWTH,INF903JA1GZ7,,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund
+146960,Sundaram Mutual Fund,Sundaram Overnight Fund - Regular Plan - IDCW (Income Distribution CUM Capital Withdrawal),INF903JA1HA8,INF903JA1HF7,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund
 146961,Sundaram Mutual Fund,Sundaram Overnight Fund - Regular Plan - IDCW (Income Distribution CUM Capital Withdrawal),,INF903JA1HF7,Open Ended Schemes,Debt Scheme - Overnight Fund
-146962,Sundaram Mutual Fund,Sundaram Overnight Fund - Direct Plan - IDCW (Income Distribution CUM Capital Withdrawal),INF903JA1HH3,,Open Ended Schemes,Debt Scheme - Overnight Fund
-146963,Sundaram Mutual Fund,Sundaram Overnight Fund - Direct Plan - GROWTH,INF903JA1HG5,,Open Ended Schemes,Debt Scheme - Overnight Fund
+146962,Sundaram Mutual Fund,Sundaram Overnight Fund - Direct Plan - IDCW (Income Distribution CUM Capital Withdrawal),INF903JA1HH3,INF903JA1HM3,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund
+146963,Sundaram Mutual Fund,Sundaram Overnight Fund - Direct Plan - GROWTH,INF903JA1HG5,,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund
 146964,Sundaram Mutual Fund,Sundaram Overnight Fund Direct Plan - Daily Reinvestment of Income Distribution cum Capital Withdrawal (IDCW),,,Open Ended Schemes,Debt Scheme - Overnight Fund
 146973,SBI Mutual Fund,SBI Fixed Maturity Plan (FMP) - Series 1 (3668 Days) - Regular Plan - IDCW,INF200KA1C95,,Close Ended Schemes,Income
 146974,SBI Mutual Fund,SBI Fixed Maturity Plan (FMP) - Series 1 (3668 Days) - Direct Plan - Growth,INF200KA1D03,,Close Ended Schemes,Income
@@ -32974,11 +32974,11 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 148501,Mirae Asset Mutual Fund,Mirae Asset Diversified Equity Allocator Passive FOF - Direct Plan - IDCW,INF769K01GD1,INF769K01GF6,Open Ended Schemes,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic)
 148502,Mirae Asset Mutual Fund,Mirae Asset Diversified Equity Allocator Passive FOF - Regular Plan - Growth,INF769K01GB5,,Open Ended Schemes,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic)
 148503,Mirae Asset Mutual Fund,Mirae Asset Diversified Equity Allocator Passive FOF - Regular Plan - IDCW,INF769K01GA7,INF769K01GC3,Open Ended Schemes,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic)
-148504,Sundaram Mutual Fund,Sundaram Large Cap Fund ( Formerly Know as Sundaram Blue Chip Fund) - Regular Plan - GROWTH,INF903JA1IZ3,,Open Ended Schemes,Equity Scheme - Large Cap Fund
-148505,Sundaram Mutual Fund,Sundaram Large Cap Fund ( Formerly Know as Sundaram Blue Chip Fund) - Regular Plan - IDCW (Income Distribution CUM Capital Withdrawal),INF903JA1JA4,,Open Ended Schemes,Equity Scheme - Large Cap Fund
+148504,Sundaram Mutual Fund,Sundaram Large Cap Fund ( Formerly Know as Sundaram Blue Chip Fund) - Regular Plan - GROWTH,INF903JA1IZ3,,Open Ended Schemes,Equity Schemes - Large Cap Fund
+148505,Sundaram Mutual Fund,Sundaram Large Cap Fund ( Formerly Know as Sundaram Blue Chip Fund) - Regular Plan - IDCW (Income Distribution CUM Capital Withdrawal),INF903JA1JA4,INF903JA1JB2,Open Ended Schemes,Equity Schemes - Large Cap Fund
 148506,Sundaram Mutual Fund,Sundaram Large Cap Fund ( Formerly Know as Sundaram Blue Chip Fund) - Regular Plan - IDCW (Income Distribution CUM Capital Withdrawal),,INF903JA1JB2,Open Ended Schemes,Equity Scheme - Large Cap Fund
-148507,Sundaram Mutual Fund,Sundaram Large Cap Fund ( Formerly Know as Sundaram Blue Chip Fund) - Direct Plan - GROWTH,INF903JA1JC0,,Open Ended Schemes,Equity Scheme - Large Cap Fund
-148508,Sundaram Mutual Fund,Sundaram Large Cap Fund ( Formerly Know as Sundaram Blue Chip Fund) - Direct Plan - IDCW (Income Distribution CUM Capital Withdrawal),INF903JA1JD8,,Open Ended Schemes,Equity Scheme - Large Cap Fund
+148507,Sundaram Mutual Fund,Sundaram Large Cap Fund ( Formerly Know as Sundaram Blue Chip Fund) - Direct Plan - GROWTH,INF903JA1JC0,,Open Ended Schemes,Equity Schemes - Large Cap Fund
+148508,Sundaram Mutual Fund,Sundaram Large Cap Fund ( Formerly Know as Sundaram Blue Chip Fund) - Direct Plan - IDCW (Income Distribution CUM Capital Withdrawal),INF903JA1JD8,INF903JA1JE6,Open Ended Schemes,Equity Schemes - Large Cap Fund
 148509,Sundaram Mutual Fund,Sundaram Large Cap Fund ( Formerly Know as Sundaram Blue Chip Fund) - Direct Plan - IDCW (Income Distribution CUM Capital Withdrawal),,INF903JA1JE6,Open Ended Schemes,Equity Scheme - Large Cap Fund
 148510,quant Mutual Fund,quant Liquid Fund-Unclaimed Dividend-Growth Option,,,Open Ended Schemes,Debt Scheme - Liquid Fund
 148511,quant Mutual Fund,quant Liquid Fund-Unclaimed Redemption Investor Education Plan-Growth Option,,,Open Ended Schemes,Debt Scheme - Liquid Fund
@@ -34350,12 +34350,12 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 150565,Shriram Mutual Fund,Shriram Overnight Fund - Regular Growth,INF680P01232,,Open Ended Schemes,Debt Scheme - Overnight Fund
 150566,Shriram Mutual Fund,Shriram Overnight Fund -  Regular Fortnightly IDCW,,,Open Ended Schemes,Debt Scheme - Overnight Fund
 150567,Shriram Mutual Fund,Shriram Overnight Fund - Direct Monthly IDCW,INF680P01380,INF680P01398,Open Ended Schemes,Debt Scheme - Overnight Fund
-150568,Sundaram Mutual Fund,Sundaram Flexicap Fund - Regular Plan - GROWTH,INF903JA1LB8,,Open Ended Schemes,Equity Scheme - Flexi Cap Fund
-150569,Sundaram Mutual Fund,Sundaram Flexicap Fund - Regular Plan - IDCW (Income Distribution CUM Capital Withdrawal),INF903JA1LC6,,Open Ended Schemes,Equity Scheme - Flexi Cap Fund
-150570,Sundaram Mutual Fund,Sundaram Flexicap Fund - Regular Plan - IDCW (Income Distribution CUM Capital Withdrawal),,INF903JA1LD4,Open Ended Schemes,Equity Scheme - Flexi Cap Fund
-150571,Sundaram Mutual Fund,Sundaram Flexicap Fund - Direct Plan - GROWTH,INF903JA1LE2,,Open Ended Schemes,Equity Scheme - Flexi Cap Fund
+150568,Sundaram Mutual Fund,Sundaram Flexicap Fund - Regular Plan - GROWTH,INF903JA1LB8,,Open Ended Schemes,Equity Schemes - Flexi Cap Fund
+150569,Sundaram Mutual Fund,Sundaram Flexicap Fund - Regular Plan - IDCW (Income Distribution CUM Capital Withdrawal),INF903JA1LC6,INF903JA1LD4,Open Ended Schemes,Equity Schemes - Flexi Cap Fund
+150570,Sundaram Mutual Fund,Sundaram Flexicap Fund - Regular Plan - IDCW (Income Distribution CUM Capital Withdrawal),,INF903TT1LD4,Open Ended Schemes,Equity Schemes - Flexi Cap Fund
+150571,Sundaram Mutual Fund,Sundaram Flexicap Fund - Direct Plan - GROWTH,INF903JA1LE2,,Open Ended Schemes,Equity Schemes - Flexi Cap Fund
 150572,Sundaram Mutual Fund,Sundaram Flexicap Fund - Direct Plan - IDCW (Income Distribution CUM Capital Withdrawal),,INF903JA1LG7,Open Ended Schemes,Equity Scheme - Flexi Cap Fund
-150573,Sundaram Mutual Fund,Sundaram Flexicap Fund - Direct Plan - IDCW (Income Distribution CUM Capital Withdrawal),INF903JA1LF9,,Open Ended Schemes,Equity Scheme - Flexi Cap Fund
+150573,Sundaram Mutual Fund,Sundaram Flexicap Fund - Direct Plan - IDCW (Income Distribution CUM Capital Withdrawal),INF903JA1LF9,INF903JA1LG7,Open Ended Schemes,Equity Schemes - Flexi Cap Fund
 150574,SBI Mutual Fund,SBI Fixed Maturity Plan (FMP) - Series 63 (372 Days) - Regular Plan - Growth,,,IL&FS Mutual Fund,IDF
 150575,SBI Mutual Fund,SBI Fixed Maturity Plan (FMP) - Series 63 (372 Days) - Regular Plan - IDCW Payout,,,IL&FS Mutual Fund,IDF
 150576,SBI Mutual Fund,SBI Fixed Maturity Plan (FMP) - Series 63 (372 Days) - Direct Plan - Growth,,,IL&FS Mutual Fund,IDF
@@ -35343,26 +35343,26 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 151822,Canara Robeco Mutual Fund,Canara Robeco Multi Cap Fund - Direct Plan - IDCW Option,INF760K01KQ4,INF760K01KP6,Open Ended Schemes,Equity Schemes - Multi Cap Fund
 151823,Canara Robeco Mutual Fund,Canara Robeco Multi Cap Fund - Regular Plan - IDCW Option,INF760K01KT8,INF760K01KS0,Open Ended Schemes,Equity Schemes - Multi Cap Fund
 151824,Canara Robeco Mutual Fund,Canara Robeco Multi Cap Fund - Direct Plan - Growth Option,INF760K01KO9,,Open Ended Schemes,Equity Schemes - Multi Cap Fund
-151833,Bajaj Finserv Mutual Fund,Bajaj Finserv Liquid Fund - Direct Plan - Growth,INF0QA701011,,Open Ended Schemes,Debt Scheme - Liquid Fund
-151834,Bajaj Finserv Mutual Fund,Bajaj Finserv Liquid Fund - Direct Plan - Weekly - IDCW,INF0QA701060,INF0QA701037,Open Ended Schemes,Debt Scheme - Liquid Fund
-151835,Bajaj Finserv Mutual Fund,Bajaj Finserv Liquid Fund - Direct Plan - Daily - IDCW,,INF0QA701029,Open Ended Schemes,Debt Scheme - Liquid Fund
-151836,Bajaj Finserv Mutual Fund,Bajaj Finserv Liquid Fund - Direct Plan - Monthly - IDCW,INF0QA701086,INF0QA701052,Open Ended Schemes,Debt Scheme - Liquid Fund
-151837,Bajaj Finserv Mutual Fund,Bajaj Finserv Liquid Fund - Regular Plan - Growth,INF0QA701094,,Open Ended Schemes,Debt Scheme - Liquid Fund
-151838,Bajaj Finserv Mutual Fund,Bajaj Finserv Liquid Fund - Direct Plan - Fortnightly - IDCW,INF0QA701078,INF0QA701045,Open Ended Schemes,Debt Scheme - Liquid Fund
-151839,Bajaj Finserv Mutual Fund,Bajaj Finserv Liquid Fund - Regular Plan - Daily - IDCW,,INF0QA701136,Open Ended Schemes,Debt Scheme - Liquid Fund
-151840,Bajaj Finserv Mutual Fund,Bajaj Finserv Liquid Fund - Regular Plan - Weekly - IDCW,INF0QA701144,INF0QA701102,Open Ended Schemes,Debt Scheme - Liquid Fund
-151841,Bajaj Finserv Mutual Fund,Bajaj Finserv Liquid Fund - Regular Plan - Fortnightly - IDCW,INF0QA701151,INF0QA701110,Open Ended Schemes,Debt Scheme - Liquid Fund
-151842,Bajaj Finserv Mutual Fund,Bajaj Finserv Liquid Fund - Regular Plan - Monthly - IDCW,INF0QA701169,INF0QA701128,Open Ended Schemes,Debt Scheme - Liquid Fund
-151843,Bajaj Finserv Mutual Fund,Bajaj Finserv Overnight Fund - Direct Plan - Daily - IDCW,,INF0QA701185,Open Ended Schemes,Debt Scheme - Overnight Fund
-151844,Bajaj Finserv Mutual Fund,Bajaj Finserv Overnight Fund - Direct Plan - Weekly - IDCW,INF0QA701227,INF0QA701193,Open Ended Schemes,Debt Scheme - Overnight Fund
-151845,Bajaj Finserv Mutual Fund,Bajaj Finserv Overnight Fund - Direct Plan - Monthly - IDCW,INF0QA701243,INF0QA701219,Open Ended Schemes,Debt Scheme - Overnight Fund
-151846,Bajaj Finserv Mutual Fund,Bajaj Finserv Overnight Fund - Regular Plan - Weekly - IDCW,INF0QA701300,INF0QA701268,Open Ended Schemes,Debt Scheme - Overnight Fund
-151847,Bajaj Finserv Mutual Fund,Bajaj Finserv Overnight Fund - Regular Plan - Fortnightly - IDCW,INF0QA701318,INF0QA701276,Open Ended Schemes,Debt Scheme - Overnight Fund
-151848,Bajaj Finserv Mutual Fund,Bajaj Finserv Overnight Fund - Regular Plan - Monthly - IDCW,INF0QA701326,INF0QA701284,Open Ended Schemes,Debt Scheme - Overnight Fund
-151849,Bajaj Finserv Mutual Fund,Bajaj Finserv Overnight Fund - Direct Plan - Growth,INF0QA701177,,Open Ended Schemes,Debt Scheme - Overnight Fund
-151850,Bajaj Finserv Mutual Fund,Bajaj Finserv Overnight Fund - Direct Plan - Fortnightly - IDCW,INF0QA701235,INF0QA701201,Open Ended Schemes,Debt Scheme - Overnight Fund
-151851,Bajaj Finserv Mutual Fund,Bajaj Finserv Overnight Fund - Regular Plan - Growth,INF0QA701250,,Open Ended Schemes,Debt Scheme - Overnight Fund
-151852,Bajaj Finserv Mutual Fund,Bajaj Finserv Overnight Fund - Regular Plan - Daily - IDCW,,INF0QA701292,Open Ended Schemes,Debt Scheme - Overnight Fund
+151833,Bajaj Finserv Mutual Fund,Bajaj Finserv Liquid Fund - Direct Plan - Growth,INF0QA701011,,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund
+151834,Bajaj Finserv Mutual Fund,Bajaj Finserv Liquid Fund - Direct Plan - Weekly - IDCW,INF0QA701060,INF0QA701037,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund
+151835,Bajaj Finserv Mutual Fund,Bajaj Finserv Liquid Fund - Direct Plan - Daily - IDCW,,INF0QA701029,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund
+151836,Bajaj Finserv Mutual Fund,Bajaj Finserv Liquid Fund - Direct Plan - Monthly - IDCW,INF0QA701086,INF0QA701052,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund
+151837,Bajaj Finserv Mutual Fund,Bajaj Finserv Liquid Fund - Regular Plan - Growth,INF0QA701094,,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund
+151838,Bajaj Finserv Mutual Fund,Bajaj Finserv Liquid Fund - Direct Plan - Fortnightly - IDCW,INF0QA701078,INF0QA701045,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund
+151839,Bajaj Finserv Mutual Fund,Bajaj Finserv Liquid Fund - Regular Plan - Daily - IDCW,,INF0QA701136,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund
+151840,Bajaj Finserv Mutual Fund,Bajaj Finserv Liquid Fund - Regular Plan - Weekly - IDCW,INF0QA701144,INF0QA701102,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund
+151841,Bajaj Finserv Mutual Fund,Bajaj Finserv Liquid Fund - Regular Plan - Fortnightly - IDCW,INF0QA701151,INF0QA701110,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund
+151842,Bajaj Finserv Mutual Fund,Bajaj Finserv Liquid Fund - Regular Plan - Monthly - IDCW,INF0QA701169,INF0QA701128,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund
+151843,Bajaj Finserv Mutual Fund,Bajaj Finserv Overnight Fund - Direct Plan - Daily - IDCW,,INF0QA701185,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund
+151844,Bajaj Finserv Mutual Fund,Bajaj Finserv Overnight Fund - Direct Plan - Weekly - IDCW,INF0QA701227,INF0QA701193,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund
+151845,Bajaj Finserv Mutual Fund,Bajaj Finserv Overnight Fund - Direct Plan - Monthly - IDCW,INF0QA701243,INF0QA701219,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund
+151846,Bajaj Finserv Mutual Fund,Bajaj Finserv Overnight Fund - Regular Plan - Weekly - IDCW,INF0QA701300,INF0QA701268,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund
+151847,Bajaj Finserv Mutual Fund,Bajaj Finserv Overnight Fund - Regular Plan - Fortnightly - IDCW,INF0QA701318,INF0QA701276,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund
+151848,Bajaj Finserv Mutual Fund,Bajaj Finserv Overnight Fund - Regular Plan - Monthly - IDCW,INF0QA701326,INF0QA701284,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund
+151849,Bajaj Finserv Mutual Fund,Bajaj Finserv Overnight Fund - Direct Plan - Growth,INF0QA701177,,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund
+151850,Bajaj Finserv Mutual Fund,Bajaj Finserv Overnight Fund - Direct Plan - Fortnightly - IDCW,INF0QA701235,INF0QA701201,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund
+151851,Bajaj Finserv Mutual Fund,Bajaj Finserv Overnight Fund - Regular Plan - Growth,INF0QA701250,,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund
+151852,Bajaj Finserv Mutual Fund,Bajaj Finserv Overnight Fund - Regular Plan - Daily - IDCW,,INF0QA701292,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund
 151853,quant Mutual Fund,quant Healthcare Fund - Direct Plan - Growth Option,INF966L01CD0,,Open Ended Schemes,Equity Scheme - Sectoral/ Thematic
 151854,quant Mutual Fund,quant Healthcare Fund - Direct Plan - IDCW Option,INF966L01CE8,INF966L01CF5,Open Ended Schemes,Equity Scheme - Sectoral/ Thematic
 151855,quant Mutual Fund,quant Healthcare Fund - Regular Plan - Growth Option,INF966L01CG3,,Open Ended Schemes,Equity Scheme - Sectoral/ Thematic
@@ -35737,12 +35737,12 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 152308,DSP Mutual Fund,DSP Multi Cap Fund - Regular Plan - IDCW,INF740KA1UA5,INF740KA1UB3,Open Ended Schemes,Equity Schemes - Multi Cap Fund
 152309,DSP Mutual Fund,DSP Multi Cap Fund - Direct Plan - IDCW,INF740KA1UD9,INF740KA1UE7,Open Ended Schemes,Equity Schemes - Multi Cap Fund
 152310,DSP Mutual Fund,DSP Multi Cap Fund - Direct Plan - Growth,INF740KA1UC1,,Open Ended Schemes,Equity Schemes - Multi Cap Fund
-152311,Sundaram Mutual Fund,Sundaram Multi Asset Allocation Fund - Regular Plan - GROWTH,INF903JA1LH5,,Open Ended Schemes,Hybrid Scheme - Multi Asset Allocation
+152311,Sundaram Mutual Fund,Sundaram Multi Asset Allocation Fund - Regular Plan - GROWTH,INF903JA1LH5,,Open Ended Schemes,Hybrid Schemes - Multi Asset Allocation Fund
 152312,Sundaram Mutual Fund,Sundaram Multi Asset Allocation Fund - Direct Plan - IDCW (Income Distribution CUM Capital Withdrawal),,INF903JA1LM5,Open Ended Schemes,Hybrid Scheme - Multi Asset Allocation
 152313,Sundaram Mutual Fund,Sundaram Multi Asset Allocation Fund - Regular Plan - IDCW (Income Distribution CUM Capital Withdrawal),,INF903JA1LJ1,Open Ended Schemes,Hybrid Scheme - Multi Asset Allocation
-152314,Sundaram Mutual Fund,Sundaram Multi Asset Allocation Fund - Direct Plan - GROWTH,INF903JA1LK9,,Open Ended Schemes,Hybrid Scheme - Multi Asset Allocation
-152315,Sundaram Mutual Fund,Sundaram Multi Asset Allocation Fund - Regular Plan - IDCW (Income Distribution CUM Capital Withdrawal),INF903JA1LI3,,Open Ended Schemes,Hybrid Scheme - Multi Asset Allocation
-152316,Sundaram Mutual Fund,Sundaram Multi Asset Allocation Fund - Direct Plan - IDCW (Income Distribution CUM Capital Withdrawal),INF903JA1LL7,,Open Ended Schemes,Hybrid Scheme - Multi Asset Allocation
+152314,Sundaram Mutual Fund,Sundaram Multi Asset Allocation Fund - Direct Plan - GROWTH,INF903JA1LK9,,Open Ended Schemes,Hybrid Schemes - Multi Asset Allocation Fund
+152315,Sundaram Mutual Fund,Sundaram Multi Asset Allocation Fund - Regular Plan - IDCW (Income Distribution CUM Capital Withdrawal),INF903JA1LI3,INF903JA1LJ1,Open Ended Schemes,Hybrid Schemes - Multi Asset Allocation Fund
+152316,Sundaram Mutual Fund,Sundaram Multi Asset Allocation Fund - Direct Plan - IDCW (Income Distribution CUM Capital Withdrawal),INF903JA1LL7,INF903JA1LM5,Open Ended Schemes,Hybrid Schemes - Multi Asset Allocation Fund
 152321,WhiteOak Capital Mutual Fund,WhiteOak Capital Banking & Financial Services Fund - Direct Plan - Growth Option,INF03VN01860,,Open Ended Schemes,Equity Schemes - Sectoral Fund
 152322,WhiteOak Capital Mutual Fund,WhiteOak Capital Banking & Financial Services Fund - Regular Plan - Growth Option,INF03VN01852,,Open Ended Schemes,Equity Schemes - Sectoral Fund
 152323,Bandhan Mutual Fund,BANDHAN MULTI ASSET ALLOCATION FUND - Direct Plan - IDCW,INF194KB1HN5,INF194KB1HO3,Open Ended Schemes,Hybrid Scheme - Multi Asset Allocation
@@ -36009,10 +36009,10 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 152636,Groww Mutual Fund,Groww Nifty Non-Cyclical Consumer Index Fund - Direct Plan - Income Distribution cum capital withdrawal,INF666M01IF6,INF666M01IG4,Open Ended Schemes,Index Funds - Equity Funds
 152637,Groww Mutual Fund,Groww Nifty Non-Cyclical Consumer Index Fund - Direct Plan - Growth,INF666M01IE9,,Open Ended Schemes,Index Funds - Equity Funds
 152638,Bajaj Finserv Mutual Fund,Bajaj Finserv Nifty 1D Rate Liquid ETF - Growth,INF0QA701854,,Open Ended Schemes,Other Scheme - Other  ETFs
-152639,Bajaj Finserv Mutual Fund,Bajaj Finserv Multi Asset Allocation Fund - Direct Plan - Growth,INF0QA701821,,Open Ended Schemes,Hybrid Scheme - Multi Asset Allocation
-152640,Bajaj Finserv Mutual Fund,Bajaj Finserv Multi Asset Allocation Fund - Regular Plan - IDCW,INF0QA701805,INF0QA701813,Open Ended Schemes,Hybrid Scheme - Multi Asset Allocation
-152641,Bajaj Finserv Mutual Fund,Bajaj Finserv Multi Asset Allocation Fund - Direct Plan - IDCW,INF0QA701839,INF0QA701847,Open Ended Schemes,Hybrid Scheme - Multi Asset Allocation
-152642,Bajaj Finserv Mutual Fund,Bajaj Finserv Multi Asset Allocation Fund - Regular Plan - Growth,INF0QA701797,,Open Ended Schemes,Hybrid Scheme - Multi Asset Allocation
+152639,Bajaj Finserv Mutual Fund,Bajaj Finserv Multi Asset Allocation Fund - Direct Plan - Growth,INF0QA701821,,Open Ended Schemes,Hybrid Schemes - Multi Asset Allocation Fund
+152640,Bajaj Finserv Mutual Fund,Bajaj Finserv Multi Asset Allocation Fund - Regular Plan - IDCW,INF0QA701805,INF0QA701813,Open Ended Schemes,Hybrid Schemes - Multi Asset Allocation Fund
+152641,Bajaj Finserv Mutual Fund,Bajaj Finserv Multi Asset Allocation Fund - Direct Plan - IDCW,INF0QA701839,INF0QA701847,Open Ended Schemes,Hybrid Schemes - Multi Asset Allocation Fund
+152642,Bajaj Finserv Mutual Fund,Bajaj Finserv Multi Asset Allocation Fund - Regular Plan - Growth,INF0QA701797,,Open Ended Schemes,Hybrid Schemes - Multi Asset Allocation Fund
 152643,WhiteOak Capital Mutual Fund,WhiteOak Capital Special Opportunities Fund - Regular Plan - Growth Option,INF03VN01894,,Open Ended Schemes,Equity Schemes - Thematic Fund
 152644,WhiteOak Capital Mutual Fund,WhiteOak Capital Special Opportunities Fund - Direct Plan - Growth Option,INF03VN01902,,Open Ended Schemes,Equity Schemes - Thematic Fund
 152645,Mirae Asset Mutual Fund,Mirae Asset Nifty MidSmallcap400 Momentum Quality 100 ETF Fund of Fund - Direct Plan - Growth,INF769K01LN0,,Open Ended Schemes,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic)
@@ -36044,11 +36044,11 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 152671,Mahindra Manulife Mutual Fund,Mahindra Manulife Manufacturing Fund - Regular Plan - Growth,INF174V01BZ5,,Open Ended Schemes,Equity Schemes - Thematic Fund
 152672,Mahindra Manulife Mutual Fund,Mahindra Manulife Manufacturing Fund - Direct Plan - Growth,INF174V01CC2,,Open Ended Schemes,Equity Schemes - Thematic Fund
 152673,Sundaram Mutual Fund,Sundaram Business Cycle Fund - Direct Plan - IDCW (Income Distribution CUM Capital Withdrawal),,INF903JA1LS2,Open Ended Schemes,Equity Scheme - Sectoral/ Thematic
-152674,Sundaram Mutual Fund,Sundaram Business Cycle Fund - Regular Plan - IDCW (Income Distribution CUM Capital Withdrawal),INF903JA1LO1,,Open Ended Schemes,Equity Scheme - Sectoral/ Thematic
+152674,Sundaram Mutual Fund,Sundaram Business Cycle Fund - Regular Plan - IDCW (Income Distribution CUM Capital Withdrawal),INF903JA1LO1,INF903JA1LP8,Open Ended Schemes,Equity Schemes - Thematic Fund
 152675,Sundaram Mutual Fund,Sundaram Business Cycle Fund - Regular Plan - IDCW (Income Distribution CUM Capital Withdrawal),,INF903JA1LP8,Open Ended Schemes,Equity Scheme - Sectoral/ Thematic
-152676,Sundaram Mutual Fund,Sundaram Business Cycle Fund - Direct Plan - IDCW (Income Distribution CUM Capital Withdrawal),INF903JA1LR4,,Open Ended Schemes,Equity Scheme - Sectoral/ Thematic
-152677,Sundaram Mutual Fund,Sundaram Business Cycle Fund - Direct Plan - GROWTH,INF903JA1LQ6,,Open Ended Schemes,Equity Scheme - Sectoral/ Thematic
-152678,Sundaram Mutual Fund,Sundaram Business Cycle Fund - Regular Plan - GROWTH,INF903JA1LN3,,Open Ended Schemes,Equity Scheme - Sectoral/ Thematic
+152676,Sundaram Mutual Fund,Sundaram Business Cycle Fund - Direct Plan - IDCW (Income Distribution CUM Capital Withdrawal),INF903JA1LR4,INF903JA1LS2,Open Ended Schemes,Equity Schemes - Thematic Fund
+152677,Sundaram Mutual Fund,Sundaram Business Cycle Fund - Direct Plan - GROWTH,INF903JA1LQ6,,Open Ended Schemes,Equity Schemes - Thematic Fund
+152678,Sundaram Mutual Fund,Sundaram Business Cycle Fund - Regular Plan - GROWTH,INF903JA1LN3,,Open Ended Schemes,Equity Schemes - Thematic Fund
 152679,Helios Mutual Fund,Helios Financial Services Fund - Direct Plan - Growth,INF0R8701202,,Open Ended Schemes,Equity Schemes - Sectoral Fund
 152680,Helios Mutual Fund,Helios Financial Services Fund - Direct Plan - IDCW,INF0R8701210,INF0R8701228,Open Ended Schemes,Equity Schemes - Sectoral Fund
 152681,Helios Mutual Fund,Helios Financial Services Fund - Regular Plan - IDCW,INF0R8701186,INF0R8701194,Open Ended Schemes,Equity Schemes - Sectoral Fund
@@ -36425,10 +36425,10 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 153069,ICICI Prudential Mutual Fund,ICICI Prudential Equity Minimum Variance Fund - Regular Plan - Growth,INF109KC17X3,,Open Ended Schemes,Equity Scheme - Sectoral/ Thematic
 153070,ICICI Prudential Mutual Fund,ICICI Prudential Equity Minimum Variance Fund - Direct Plan - Growth,INF109KC10Y6,,Open Ended Schemes,Equity Scheme - Sectoral/ Thematic
 153071,ICICI Prudential Mutual Fund,ICICI Prudential Equity Minimum Variance Fund - Direct Plan - IDCW,INF109KC12Y2,INF109KC11Y4,Open Ended Schemes,Equity Scheme - Sectoral/ Thematic
-153072,Bajaj Finserv Mutual Fund,Bajaj Finserv Consumption Fund - Regular Plan - Growth,INF0QA701979,,Open Ended Schemes,Equity Scheme - Sectoral/ Thematic
-153073,Bajaj Finserv Mutual Fund,Bajaj Finserv Consumption Fund - Regular Plan - IDCW,INF0QA701920,INF0QA701938,Open Ended Schemes,Equity Scheme - Sectoral/ Thematic
-153074,Bajaj Finserv Mutual Fund,Bajaj Finserv Consumption Fund - Direct Plan - IDCW,INF0QA701953,INF0QA701961,Open Ended Schemes,Equity Scheme - Sectoral/ Thematic
-153075,Bajaj Finserv Mutual Fund,Bajaj Finserv Consumption Fund - Direct Plan - Growth,INF0QA701946,,Open Ended Schemes,Equity Scheme - Sectoral/ Thematic
+153072,Bajaj Finserv Mutual Fund,Bajaj Finserv Consumption Fund - Regular Plan - Growth,INF0QA701979,,Open Ended Schemes,Equity Schemes - Thematic Fund
+153073,Bajaj Finserv Mutual Fund,Bajaj Finserv Consumption Fund - Regular Plan - IDCW,INF0QA701920,INF0QA701938,Open Ended Schemes,Equity Schemes - Thematic Fund
+153074,Bajaj Finserv Mutual Fund,Bajaj Finserv Consumption Fund - Direct Plan - IDCW,INF0QA701953,INF0QA701961,Open Ended Schemes,Equity Schemes - Thematic Fund
+153075,Bajaj Finserv Mutual Fund,Bajaj Finserv Consumption Fund - Direct Plan - Growth,INF0QA701946,,Open Ended Schemes,Equity Schemes - Thematic Fund
 153076,Shriram Mutual Fund,Shriram Multi Sector Rotation Fund - Direct Plan - Growth,INF680P01455,,Open Ended Schemes,Equity Scheme - Sectoral/ Thematic
 153077,Shriram Mutual Fund,Shriram Multi Sector Rotation Fund - Regular Plan - Growth,INF680P01463,,Open Ended Schemes,Equity Scheme - Sectoral/ Thematic
 153078,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life BSE India Infrastructure Index Fund - Direct Plan - IDCW-Payout,INF209KC1340,,Open Ended Schemes,Index Funds - Equity Funds
@@ -36508,10 +36508,10 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 153152,SBI Mutual Fund,SBI Quant Fund - Regular Plan - IDCW,INF200KB1480,INF200KB1498,Open Ended Schemes,Equity Scheme - Sectoral/ Thematic
 153153,SBI Mutual Fund,SBI Quant Fund - Regular Plan - Growth,INF200KB1472,,Open Ended Schemes,Equity Scheme - Sectoral/ Thematic
 153154,SBI Mutual Fund,SBI Quant Fund - Direct Plan - Growth,INF200KB1506,,Open Ended Schemes,Equity Scheme - Sectoral/ Thematic
-153155,Bajaj Finserv Mutual Fund,Bajaj Finserv Healthcare Fund - Regular Plan - Growth,INF0QA701987,,Open Ended Schemes,Equity Scheme - Sectoral/ Thematic
-153156,Bajaj Finserv Mutual Fund,Bajaj Finserv Healthcare Fund - Direct Plan - IDCW,INF0QA701AC7,INF0QA701AD5,Open Ended Schemes,Equity Scheme - Sectoral/ Thematic
-153157,Bajaj Finserv Mutual Fund,Bajaj Finserv Healthcare Fund - Direct Plan - Growth,INF0QA701AB9,,Open Ended Schemes,Equity Scheme - Sectoral/ Thematic
-153158,Bajaj Finserv Mutual Fund,Bajaj Finserv Healthcare Fund - Regular Plan - IDCW,INF0QA701995,INF0QA701AA1,Open Ended Schemes,Equity Scheme - Sectoral/ Thematic
+153155,Bajaj Finserv Mutual Fund,Bajaj Finserv Healthcare Fund - Regular Plan - Growth,INF0QA701987,,Open Ended Schemes,Equity Schemes - Thematic Fund
+153156,Bajaj Finserv Mutual Fund,Bajaj Finserv Healthcare Fund - Direct Plan - IDCW,INF0QA701AC7,INF0QA701AD5,Open Ended Schemes,Equity Schemes - Thematic Fund
+153157,Bajaj Finserv Mutual Fund,Bajaj Finserv Healthcare Fund - Direct Plan - Growth,INF0QA701AB9,,Open Ended Schemes,Equity Schemes - Thematic Fund
+153158,Bajaj Finserv Mutual Fund,Bajaj Finserv Healthcare Fund - Regular Plan - IDCW,INF0QA701995,INF0QA701AA1,Open Ended Schemes,Equity Schemes - Thematic Fund
 153159,ICICI Prudential Mutual Fund,ICICI Prudential Nifty 500 Index Fund - Direct Plan - IDCW,INF109KC18Y9,INF109KC17Y1,Open Ended Schemes,Other Scheme - Index Funds
 153160,ICICI Prudential Mutual Fund,ICICI Prudential Nifty 500 Index Fund - Regular Plan - IDCW,INF109KC15Y5,INF109KC14Y8,Open Ended Schemes,Other Scheme - Index Funds
 153161,ICICI Prudential Mutual Fund,ICICI Prudential Nifty 500 Index Fund - Direct Plan - Growth,INF109KC16Y3,,Open Ended Schemes,Other Scheme - Index Funds
@@ -36557,10 +36557,10 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 153203,Bajaj Finserv Mutual Fund,Bajaj Finserv ELSS - Tax Saver Fund - Direct Plan - IDCW,INF0QA701AL8,,Open Ended Schemes,Equity Schemes - ELSS- Tax Saver Fund
 153204,UTI Mutual Fund,UTI Quant Fund - Direct Plan - Growth,INF789F1AA98,,Open Ended Schemes,Equity Schemes - Thematic Fund
 153205,UTI Mutual Fund,UTI Quant Fund - Regular Plan - Growth,INF789F1AA80,,Open Ended Schemes,Equity Schemes - Thematic Fund
-153206,Bajaj Finserv Mutual Fund,Bajaj Finserv Gilt Fund - Direct Plan - Growth,INF0QA701AP9,,Open Ended Schemes,Debt Scheme - Gilt Fund
-153207,Bajaj Finserv Mutual Fund,Bajaj Finserv Gilt Fund - Direct Plan - IDCW,INF0QA701AQ7,INF0QA701AR5,Open Ended Schemes,Debt Scheme - Gilt Fund
-153209,Bajaj Finserv Mutual Fund,Bajaj Finserv Gilt Fund - Regular Plan - IDCW,INF0QA701AN4,INF0QA701AO2,Open Ended Schemes,Debt Scheme - Gilt Fund
-153211,Bajaj Finserv Mutual Fund,Bajaj Finserv Gilt Fund - Regular Plan - Growth,INF0QA701AM6,,Open Ended Schemes,Debt Scheme - Gilt Fund
+153206,Bajaj Finserv Mutual Fund,Bajaj Finserv Gilt Fund - Direct Plan - Growth,INF0QA701AP9,,Open Ended Schemes,Income/Debt Oriented Schemes - Gilt Fund
+153207,Bajaj Finserv Mutual Fund,Bajaj Finserv Gilt Fund - Direct Plan - IDCW,INF0QA701AQ7,INF0QA701AR5,Open Ended Schemes,Income/Debt Oriented Schemes - Gilt Fund
+153209,Bajaj Finserv Mutual Fund,Bajaj Finserv Gilt Fund - Regular Plan - IDCW,INF0QA701AN4,INF0QA701AO2,Open Ended Schemes,Income/Debt Oriented Schemes - Gilt Fund
+153211,Bajaj Finserv Mutual Fund,Bajaj Finserv Gilt Fund - Regular Plan - Growth,INF0QA701AM6,,Open Ended Schemes,Income/Debt Oriented Schemes - Gilt Fund
 153212,Bandhan Mutual Fund,Bandhan Nifty Alpha Low Volatility 30 Index Fund - Regular Plan - Growth,INF194KB1JB6,,Open Ended Schemes,Other Scheme - Index Funds
 153213,Bandhan Mutual Fund,Bandhan Nifty Alpha Low Volatility 30 Index Fund - Direct Plan - Growth,INF194KB1JC4,,Open Ended Schemes,Other Scheme - Index Funds
 153214,Edelweiss Mutual Fund,Edelweiss Consumption Fund - Direct Plan - Growth,INF754K01TY2,,Open Ended Schemes,Equity Scheme - Sectoral/ Thematic
@@ -36777,8 +36777,8 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 153434,SBI Mutual Fund,SBI BSE PSU BANK INDEX FUND - Regular Plan - Growth,INF200KB1654,,Open Ended Schemes,Other Scheme - Index Funds
 153435,SBI Mutual Fund,SBI BSE PSU BANK ETF - Regular Plan - IDCW,INF200KB1712,,Open Ended Schemes,Other Scheme - Other  ETFs
 153436,Zerodha CASE Mutual Fund,Zerodha CASE Overnight Fund - Direct Plan - Growth Option,INF0R8F01075,,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund
-153437,Bajaj Finserv Mutual Fund,Bajaj Finserv Overnight Fund - Direct Plan - Unclaimed less than 3 years IDCW Plan,INF0QA701AE3,,Open Ended Schemes,Debt Scheme - Overnight Fund
-153438,Bajaj Finserv Mutual Fund,Bajaj Finserv Overnight Fund - Direct Plan - Unclaimed less than 3 years Redemption Plan,INF0QA701AF0,,Open Ended Schemes,Debt Scheme - Overnight Fund
+153437,Bajaj Finserv Mutual Fund,Bajaj Finserv Overnight Fund - Direct Plan - Unclaimed less than 3 years IDCW Plan,INF0QA701AE3,,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund
+153438,Bajaj Finserv Mutual Fund,Bajaj Finserv Overnight Fund - Direct Plan - Unclaimed less than 3 years Redemption Plan,INF0QA701AF0,,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund
 153441,UTI Mutual Fund,UTI Income Plus Arbitrage Active Fund of Fund - Regular Plan - Growth,INF789F1AB63,,Open Ended Schemes,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic)
 153442,UTI Mutual Fund,UTI Income Plus Arbitrage Active Fund of Fund - Direct Plan - Growth,INF789F1AB55,,Open Ended Schemes,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic)
 153443,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life Crisil-IBX Financial Services 9-12 Months Debt Index Fund - Direct Plan - GROWTH,INF209KC1498,,Open Ended Schemes,Other Scheme - Index Funds
@@ -36985,11 +36985,11 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 153664,SBI Mutual Fund,SBI Nifty200 Momentum 30 Index Fund - Regular Plan - IDCW,INF200KB1852,INF200KB1860,Open Ended Schemes,Other Scheme - Index Funds
 153665,SBI Mutual Fund,SBI Nifty200 Momentum 30 Index Fund - Direct Plan - IDCW,INF200KB1886,INF200KB1894,Open Ended Schemes,Other Scheme - Index Funds
 153666,Sundaram Mutual Fund,Sundaram Multi-Factor Fund - Direct Plan - IDCW (Income Distribution CUM Capital Withdrawal),,INF903JA1LT0,Open Ended Schemes,Equity Scheme - Sectoral/ Thematic
-153667,Sundaram Mutual Fund,Sundaram Multi-Factor Fund - Regular Plan - GROWTH,INF903JA1LY0,,Open Ended Schemes,Equity Scheme - Sectoral/ Thematic
+153667,Sundaram Mutual Fund,Sundaram Multi-Factor Fund - Regular Plan - GROWTH,INF903JA1LY0,,Open Ended Schemes,Equity Schemes - Thematic Fund
 153668,Sundaram Mutual Fund,Sundaram Multi-Factor Fund - Regular Plan - IDCW (Income Distribution CUM Capital Withdrawal),,INF903JA1LW4,Open Ended Schemes,Equity Scheme - Sectoral/ Thematic
-153669,Sundaram Mutual Fund,Sundaram Multi-Factor Fund - Direct Plan - GROWTH,INF903JA1LV6,,Open Ended Schemes,Equity Scheme - Sectoral/ Thematic
-153670,Sundaram Mutual Fund,Sundaram Multi-Factor Fund - Direct Plan - IDCW (Income Distribution CUM Capital Withdrawal),INF903JA1LU8,,Open Ended Schemes,Equity Scheme - Sectoral/ Thematic
-153671,Sundaram Mutual Fund,Sundaram Multi-Factor Fund - Regular Plan - IDCW (Income Distribution CUM Capital Withdrawal),INF903JA1LX2,,Open Ended Schemes,Equity Scheme - Sectoral/ Thematic
+153669,Sundaram Mutual Fund,Sundaram Multi-Factor Fund - Direct Plan - GROWTH,INF903JA1LV6,,Open Ended Schemes,Equity Schemes - Thematic Fund
+153670,Sundaram Mutual Fund,Sundaram Multi-Factor Fund - Direct Plan - IDCW (Income Distribution CUM Capital Withdrawal),INF903JA1LU8,INF903JA1LT0,Open Ended Schemes,Equity Schemes - Thematic Fund
+153671,Sundaram Mutual Fund,Sundaram Multi-Factor Fund - Regular Plan - IDCW (Income Distribution CUM Capital Withdrawal),INF903JA1LX2,INF903JA1LW4,Open Ended Schemes,Equity Schemes - Thematic Fund
 153672,Mahindra Manulife Mutual Fund,MahindraManulife Banking & Financial Services Fund - Direct Plan - IDCW,INF174V01CQ2,INF174V01CP4,Open Ended Schemes,Equity Schemes - Sectoral Fund
 153673,Mahindra Manulife Mutual Fund,MahindraManulife Banking & Financial Services Fund - Regular Plan - IDCW,INF174V01CN9,INF174V01CM1,Open Ended Schemes,Equity Schemes - Sectoral Fund
 153674,Mahindra Manulife Mutual Fund,MahindraManulife Banking & Financial Services Fund - Direct Plan - Growth,INF174V01CO7,,Open Ended Schemes,Equity Schemes - Sectoral Fund
@@ -37230,10 +37230,10 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 153932,Zerodha CASE Mutual Fund,Zerodha CASE BSE SENSEX Index Fund - Direct Plan - Growth Option,INF0R8F01174,,Open Ended Schemes,Index Funds - Equity Funds
 153933,Choice Mutual Fund,Choice Gold ETF - Direct Plan - Growth,INF2KCX01012,,Open Ended Schemes,Exchange Traded Funds (ETFs) - Gold ETF
 153934,Kotak Mahindra Mutual Fund,Kotak Nifty Chemicals ETF,INF174KA1XV0,,Open Ended Schemes,Other Scheme - Other  ETFs
-153935,Bajaj Finserv Mutual Fund,Bajaj Finserv Banking and Financial Services Fund - Regular Plan - Growth,INF0QA701BW3,,Open Ended Schemes,Equity Scheme - Sectoral/ Thematic
-153936,Bajaj Finserv Mutual Fund,Bajaj Finserv Banking and Financial Services Fund - Regular Plan - IDCW,INF0QA701BX1,INF0QA701BY9,Open Ended Schemes,Equity Scheme - Sectoral/ Thematic
-153937,Bajaj Finserv Mutual Fund,Bajaj Finserv Banking and Financial Services Fund - Direct Plan - Growth,INF0QA701BZ6,,Open Ended Schemes,Equity Scheme - Sectoral/ Thematic
-153938,Bajaj Finserv Mutual Fund,Bajaj Finserv Banking and Financial Services Fund - Direct Plan - IDCW,INF0QA701CA7,INF0QA701CB5,Open Ended Schemes,Equity Scheme - Sectoral/ Thematic
+153935,Bajaj Finserv Mutual Fund,Bajaj Finserv Banking and Financial Services Fund - Regular Plan - Growth,INF0QA701BW3,,Open Ended Schemes,Equity Schemes - Sectoral Fund
+153936,Bajaj Finserv Mutual Fund,Bajaj Finserv Banking and Financial Services Fund - Regular Plan - IDCW,INF0QA701BX1,INF0QA701BY9,Open Ended Schemes,Equity Schemes - Sectoral Fund
+153937,Bajaj Finserv Mutual Fund,Bajaj Finserv Banking and Financial Services Fund - Direct Plan - Growth,INF0QA701BZ6,,Open Ended Schemes,Equity Schemes - Sectoral Fund
+153938,Bajaj Finserv Mutual Fund,Bajaj Finserv Banking and Financial Services Fund - Direct Plan - IDCW,INF0QA701CA7,INF0QA701CB5,Open Ended Schemes,Equity Schemes - Sectoral Fund
 153939,Groww Mutual Fund,Groww Nifty Midcap 150 Index Fund - Direct Plan - Growth,INF666M01MP7,,Open Ended Schemes,Index Funds - Equity Funds
 153940,Groww Mutual Fund,Groww Nifty Midcap 150 ETF,INF666M01MV5,,Open Ended Schemes,Exchange Traded Funds (ETFs) - Other ETF
 153941,Franklin Templeton Mutual Fund,Franklin India Multi-Factor Fund - Regular Plan - IDCW,INF090I01YP3,INF090I01YO6,Open Ended Schemes,Equity Scheme - Sectoral/ Thematic
@@ -38002,6 +38002,10 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 154803,Jio BlackRock Mutual Fund,JioBlackRock Income Plus Arbitrage Omni FOF - Regular Plan - Growth Option,INF22M001390,,Open Ended Schemes,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic)
 154804,ICICI Prudential Mutual Fund,ICICI Prudential Nifty Pharma ETF,INF109K1A716,,Open Ended Schemes,Exchange Traded Funds (ETFs) - Other ETF
 154805,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life Financial Services Sectoral Debt Fund - Direct Plan - Growth,INF209KC1779,,Open Ended Schemes,Income/Debt Oriented Schemes - Sectoral Fund
+154806,Bajaj Finserv Mutual Fund,Bajaj Finserv Business Cycle Fund - Regular Plan - Growth,INF0QA701CL4,,Open Ended Schemes,Equity Schemes - Thematic Fund
+154807,Bajaj Finserv Mutual Fund,Bajaj Finserv Business Cycle Fund - Direct Plan - IDCW,INF0QA701CP5,INF0QA701CQ3,Open Ended Schemes,Equity Schemes - Thematic Fund
+154808,Bajaj Finserv Mutual Fund,Bajaj Finserv Business Cycle Fund - Direct Plan - Growth,INF0QA701CO8,,Open Ended Schemes,Equity Schemes - Thematic Fund
+154809,Bajaj Finserv Mutual Fund,Bajaj Finserv Business Cycle Fund - Regular Plan - IDCW,INF0QA701CM2,INF0QA701CN0,Open Ended Schemes,Equity Schemes - Thematic Fund
 154810,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life Financial Services Sectoral Debt Fund - Regular Plan - Growth,INF209KC1803,,Open Ended Schemes,Income/Debt Oriented Schemes - Sectoral Fund
 154811,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life Financial Services Sectoral Debt Fund - Direct Plan - IDCW,INF209KC1787,INF209KC1795,Open Ended Schemes,Income/Debt Oriented Schemes - Sectoral Fund
 154812,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life Financial Services Sectoral Debt Fund - Regular Plan - IDCW,INF209KC1811,INF209KC1829,Open Ended Schemes,Income/Debt Oriented Schemes - Sectoral Fund
@@ -38095,6 +38099,8 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 154914,Kotak Mahindra Mutual Fund,Kotak Nifty Pharma Index Fund - Direct Plan - IDCW,INF174KA1I39,INF174KA1I47,Open Ended Schemes,Index Funds - Equity Funds
 154915,Kotak Mahindra Mutual Fund,Kotak Nifty Pharma Index Fund - Regular Plan - Growth,INF174KA1I54,,Open Ended Schemes,Index Funds - Equity Funds
 154916,Kotak Mahindra Mutual Fund,Kotak Nifty Pharma Index Fund - Regular Plan - IDCW Option,INF174KA1I62,INF174KA1I70,Open Ended Schemes,Index Funds - Equity Funds
+154917,Bandhan Mutual Fund,Bandhan Nifty Commodities Index Fund - Direct Plan - Growth,INF194KB1LF3,,Open Ended Schemes,Index Funds - Equity Funds
+154918,Bandhan Mutual Fund,Bandhan Nifty Commodities Index Fund - Regular Plan - Growth,INF194KB1LE6,,Open Ended Schemes,Index Funds - Equity Funds
 154919,Nippon India Mutual Fund,Nippon India CRISIL-IBX SDL- June 2037 Index Fund - Direct Plan - Growth,INF204KC1IA7,,Open Ended Schemes,Index Funds - Debt Funds
 154920,Nippon India Mutual Fund,Nippon India CRISIL-IBX SDL- June 2037 Index Fund - Regular Plan - Growth,INF204KC1HZ6,,Open Ended Schemes,Index Funds - Debt Funds
 154925,Invesco Mutual Fund,Invesco India Financial Services Debt Fund - Regular Plan - Growth,INF205KA1DD3,,Open Ended Schemes,Income/Debt Oriented Schemes - Sectoral Fund
@@ -38133,3 +38139,4 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 154986,Kotak Mahindra Mutual Fund,Kotak Fixed Maturity Plan Series 337 - Regular Plan - Growth,INF174KA1J04,,Close Ended Schemes,Income/Debt Oriented Schemes - Fixed Term Plan
 154996,Mirae Asset Mutual Fund,Mirae Asset CRISIL-IBX Financial Services 3-6 Months Debt Index Fund - Direct Plan - Growth,INF769K01SI5,,Open Ended Schemes,Index Funds - Debt Funds
 154997,Mirae Asset Mutual Fund,Mirae Asset CRISIL-IBX Financial Services 3-6 Months Debt Index Fund - Regular Plan - Growth,INF769K01SH7,,Open Ended Schemes,Index Funds - Debt Funds
+154998,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life Crisil Liquid Overnight ETF-Growth - Growth,INF209KC1AB7,,Open Ended Schemes,Exchange Traded Funds (ETFs) - Debt ETF

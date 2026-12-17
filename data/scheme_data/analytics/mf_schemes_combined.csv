@@ -14479,10 +14479,10 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 154900,Invesco Mutual Fund,Invesco India Nifty Metal Index Fund,INF205KA1DB7,INF205KA1DC5,Open Ended Schemes,Index Funds - Equity Funds
 154901,DSP Mutual Fund,DSP Fixed Maturity Plan (FMP) - Series 280 - 90 Days,INF740KA1ZT4,,Close Ended Schemes,Income/Debt Oriented Schemes - Fixed Term Plan
 154902,DSP Mutual Fund,DSP Fixed Maturity Plan (FMP) - Series 280 - 90 Days,INF740KA1ZS6,,Close Ended Schemes,Income/Debt Oriented Schemes - Fixed Term Plan
-154903,SBI Mutual Fund,SBI BSE India Defence ETF FOF,,,Open Ended Schemes,Fund of Funds Scheme
-154908,SBI Mutual Fund,SBI BSE India Defence ETF FOF,,,Open Ended Schemes,Fund of Funds Scheme
-154909,SBI Mutual Fund,SBI BSE India Defence ETF FOF,,,Open Ended Schemes,Fund of Funds Scheme
-154910,SBI Mutual Fund,SBI BSE India Defence ETF FOF,,,Open Ended Schemes,Fund of Funds Scheme
+154903,SBI Mutual Fund,SBI BSE India Defence ETF FOF,INF200KB1CO6,INF200KB1CP3,Open Ended Schemes,Fund of Funds Scheme
+154908,SBI Mutual Fund,SBI BSE India Defence ETF FOF,INF200KB1CN8,,Open Ended Schemes,Fund of Funds Scheme
+154909,SBI Mutual Fund,SBI BSE India Defence ETF FOF,INF200KB1CK4,,Open Ended Schemes,Fund of Funds Scheme
+154910,SBI Mutual Fund,SBI BSE India Defence ETF FOF,INF200KB1CL2,INF200KB1CM0,Open Ended Schemes,Fund of Funds Scheme
 154913,Kotak Mahindra Mutual Fund,Kotak Nifty Pharma Index Fund,INF174KA1I21,,Open Ended Schemes,Index Funds - Equity Funds
 154914,Kotak Mahindra Mutual Fund,Kotak Nifty Pharma Index Fund,INF174KA1I39,INF174KA1I47,Open Ended Schemes,Index Funds - Equity Funds
 154915,Kotak Mahindra Mutual Fund,Kotak Nifty Pharma Index Fund,INF174KA1I54,,Open Ended Schemes,Index Funds - Equity Funds
@@ -36874,7 +36874,7 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 155036,Bandhan AMC Limited,Bandhan Fixed Maturity Plan (FMP) - Series 222 (77 days) - Direct Plan - IDCW,INF194KB1LJ5,,Close Ended,Income/Debt Oriented Schemes - Fixed Term Plan
 155042,Bandhan AMC Limited,Bandhan Fixed Maturity Plan (FMP) - Series 222 (77 days) - Regular Plan - Growth,INF194KB1LK3,,Close Ended,Income/Debt Oriented Schemes - Fixed Term Plan
 155043,Bandhan AMC Limited,Bandhan Fixed Maturity Plan (FMP) - Series 222 (77 days) - Regular Plan - IDCW,INF194KB1LL1,,Close Ended,Income/Debt Oriented Schemes - Fixed Term Plan
-155037,Mirae Asset Investment Managers (India) Pvt. Ltd,Mirae Asset Nifty NBFC ETF,,,Open Ended,Exchange Traded Funds (ETFs) - Equity ETF
+155037,Mirae Asset Investment Managers (India) Pvt. Ltd,Mirae Asset Nifty NBFC ETF,INF769K01SM,,Open Ended,Exchange Traded Funds (ETFs) - Equity ETF
 155038,quant Money Managers Limited,quant Money Market Fund - Growth Option - Direct Plan,INF966L01FZ6,,Open Ended,Income/Debt Oriented Schemes - Money Market Fund
 155039,quant Money Managers Limited,quant Money Market Fund- IDCW Option - Regular Plan,INF966L01GD1,INF966L01GE9,Open Ended,Income/Debt Oriented Schemes - Money Market Fund
 155040,quant Money Managers Limited,quant Money Market Fund - Growth Option - Regular Plan,INF966L01GC3,,Open Ended,Income/Debt Oriented Schemes - Money Market Fund
@@ -36894,3 +36894,7 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 155056,Carnelian Investment Managers Private Limited,Carnelian Flexi Cap Fund - Regular Plan - IDCW,INF30CN01186,INF30CN01194,Open Ended,Equity Schemes - Flexi Cap Fund
 155057,Carnelian Investment Managers Private Limited,Carnelian Flexi Cap Fund - Regular Plan - Growth,INF30CN01178,,Open Ended,Equity Schemes - Flexi Cap Fund
 155058,HDFC Asset Management Company Limited,HDFC BSE CAPITAL MARKETS ETF-GROWTH OPTION,,,Open Ended,Exchange Traded Funds (ETFs) - Equity ETF
+155059,Bank of India Investment Managers Private Limited,Bank of India Aggressive Hybrid Active FOF - Direct Plan - Growth,INF761K01HQ8,,Open Ended,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic)
+155060,Bank of India Investment Managers Private Limited,Bank of India Aggressive Hybrid Active FOF - Regular Plan - IDCW,INF761K01HU0,INF761K01HV8,Open Ended,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic)
+155061,Bank of India Investment Managers Private Limited,Bank of India Aggressive Hybrid Active FOF - Regular Plan - Growth,INF761K01HT2,,Open Ended,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic)
+155062,Bank of India Investment Managers Private Limited,Bank of India Aggressive Hybrid Active FOF - Direct Plan - IDCW,INF761K01HR6,INF761K01HS4,Open Ended,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic)
