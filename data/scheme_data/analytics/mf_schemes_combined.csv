@@ -5905,10 +5905,6 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 139702,ICICI Prudential Mutual Fund,ICICI Prudential Fixed Maturity Plan - Series 79 - 1118 Days Plan K,INF109KB1YU9,,Close Ended Schemes,Income
 139703,ICICI Prudential Mutual Fund,ICICI Prudential Fixed Maturity Plan - Series 79 - 1118 Days Plan K,INF109KB1YV7,,Close Ended Schemes,Income
 139704,ICICI Prudential Mutual Fund,ICICI Prudential Fixed Maturity Plan - Series 79 - 1118 Days Plan K,INF109KB1YS3,,Close Ended Schemes,Income
-139709,Sundaram Mutual Fund,SUNDARAM LONG TERM MICRO CAP TAX ADVANTAGE FUND SERIES III,INF903JA1427,,Close Ended Schemes,ELSS
-139710,Sundaram Mutual Fund,SUNDARAM LONG TERM MICRO CAP TAX ADVANTAGE FUND SERIES III,INF903JA1450,,Close Ended Schemes,ELSS
-139711,Sundaram Mutual Fund,SUNDARAM LONG TERM MICRO CAP TAX ADVANTAGE FUND SERIES III,INF903JA1443,,Close Ended Schemes,ELSS
-139712,Sundaram Mutual Fund,SUNDARAM LONG TERM MICRO CAP TAX ADVANTAGE FUND SERIES III,INF903JA1435,,Close Ended Schemes,ELSS
 139733,Nippon India Mutual Fund,Nippon India Fixed Horizon Fund XXXI Series 9,INF204KB1BT3,,Close Ended Schemes,Income
 139734,Nippon India Mutual Fund,Nippon India Fixed Horizon Fund XXXI Series 9,INF204KB1BW7,,Close Ended Schemes,Income
 139735,Nippon India Mutual Fund,Nippon India Fixed Horizon Fund XXXI Series 9,INF204KB1BV9,,Close Ended Schemes,Income
@@ -10990,7 +10986,6 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 150556,HDFC Mutual Fund,HDFC Silver ETF,INF179KC1DI2,,Open Ended Schemes,Other Scheme - Other  ETFs
 150568,Sundaram Mutual Fund,Sundaram Flexicap Fund,INF903JA1LB8,,Open Ended Schemes,Equity Schemes - Flexi Cap Fund
 150569,Sundaram Mutual Fund,Sundaram Flexicap Fund,INF903JA1LC6,INF903JA1LD4,Open Ended Schemes,Equity Schemes - Flexi Cap Fund
-150570,Sundaram Mutual Fund,Sundaram Flexicap Fund,,INF903TT1LD4,Open Ended Schemes,Equity Schemes - Flexi Cap Fund
 150571,Sundaram Mutual Fund,Sundaram Flexicap Fund,INF903JA1LE2,,Open Ended Schemes,Equity Schemes - Flexi Cap Fund
 150573,Sundaram Mutual Fund,Sundaram Flexicap Fund,INF903JA1LF9,INF903JA1LG7,Open Ended Schemes,Equity Schemes - Flexi Cap Fund
 150578,Edelweiss Mutual Fund,Edelweiss Gold and Silver ETF FOF,INF754K01OY3,INF754K01OZ0,Open Ended Schemes,Other Scheme - FoF Domestic
@@ -14517,6 +14512,10 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 154958,Canara Robeco Mutual Fund,Canara Robeco Arbitrage Fund,INF760K01LV2,INF760K01LX8,Open Ended Schemes,Hybrid Schemes - Arbitrage Fund
 154959,Canara Robeco Mutual Fund,Canara Robeco Arbitrage Fund,INF760K01LU4,INF760K01LW0,Open Ended Schemes,Hybrid Schemes - Arbitrage Fund
 154960,Canara Robeco Mutual Fund,Canara Robeco Arbitrage Fund,INF760K01LS8,,Open Ended Schemes,Hybrid Schemes - Arbitrage Fund
+154963,Jio BlackRock Mutual Fund,JioBlackRock CRISIL-IBX AAA NBFC Index - Jun 2027 Fund,INF22M001465,,Open Ended Schemes,Index Funds - Debt Funds
+154964,Jio BlackRock Mutual Fund,JioBlackRock CRISIL-IBX AAA NBFC Index - Jun 2027 Fund,INF22M001457,,Open Ended Schemes,Index Funds - Debt Funds
+154965,Jio BlackRock Mutual Fund,JioBlackRock CRISIL-IBX AAA Financial Services Index - Sep 2027 Fund,INF22M001440,,Open Ended Schemes,Index Funds - Debt Funds
+154966,Jio BlackRock Mutual Fund,JioBlackRock CRISIL-IBX AAA Financial Services Index - Sep 2027 Fund,INF22M001432,,Open Ended Schemes,Index Funds - Debt Funds
 154973,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life Fixed Maturity Plan -Series VD (93 Days),INF209KC1985,,Close Ended Schemes,Income/Debt Oriented Schemes - Fixed Term Plan
 154974,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life Fixed Maturity Plan -Series VD (93 Days),INF209KC1951,,Close Ended Schemes,Income/Debt Oriented Schemes - Fixed Term Plan
 154975,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life Fixed Maturity Plan -Series VD (93 Days),INF209KC1977,INF209KC1969,Close Ended Schemes,Income/Debt Oriented Schemes - Fixed Term Plan
@@ -14528,6 +14527,10 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 154996,Mirae Asset Mutual Fund,Mirae Asset CRISIL-IBX Financial Services 3-6 Months Debt Index Fund,INF769K01SI5,,Open Ended Schemes,Index Funds - Debt Funds
 154997,Mirae Asset Mutual Fund,Mirae Asset CRISIL-IBX Financial Services 3-6 Months Debt Index Fund,INF769K01SH7,,Open Ended Schemes,Index Funds - Debt Funds
 154998,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life Crisil Liquid Overnight ETF-Growth,INF209KC1AB7,,Open Ended Schemes,Exchange Traded Funds
+155021,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life Fixed Maturity Plan- Series VE (90 Days),INF209KC1AC5,,Close Ended Schemes,Income/Debt Oriented Schemes - Fixed Term Plan
+155022,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life Fixed Maturity Plan- Series VE (90 Days),INF209KC1AF8,,Close Ended Schemes,Income/Debt Oriented Schemes - Fixed Term Plan
+155023,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life Fixed Maturity Plan- Series VE (90 Days),INF209KC1AH4,INF209KC1AG6,Close Ended Schemes,Income/Debt Oriented Schemes - Fixed Term Plan
+155024,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life Fixed Maturity Plan- Series VE (90 Days),INF209KC1AE1,INF209KC1AD3,Close Ended Schemes,Income/Debt Oriented Schemes - Fixed Term Plan
 100027,Standard Chartered Mutual Fund,Grindlays Super Saver Income Fund-GSSIF-Half Yearly Dividend,,,Open Ended Schemes,Income
 100028,Standard Chartered Mutual Fund,Grindlays Super Saver Income Fund-GSSIF-Quaterly Dividend,,,Open Ended Schemes,Income
 100029,Standard Chartered Mutual Fund,Grindlays Super Saver Income Fund-GSSIF-Growth,,,Open Ended Schemes,Income
@@ -32930,6 +32933,10 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 139690,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life Fixed Term Plan - Series NR (1099 days) - Direct Plan-Normal Dividend,,,Close Ended Schemes,Income
 139691,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life Fixed Term Plan - Series NR (1099 days) - Regular Plan-Quarterly Dividend,,,Close Ended Schemes,Income
 139692,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life Fixed Term Plan - Series NR (1099 days) - Direct Plan-Quarterly Dividend,,,Close Ended Schemes,Income
+139709,Sundaram Mutual Fund,SUNDARAM LONG TERM MICRO CAP TAX ADVANTAGE FUND SERIES III,INF903JA1427,,Close Ended Schemes,ELSS
+139710,Sundaram Mutual Fund,SUNDARAM LONG TERM MICRO CAP TAX ADVANTAGE FUND SERIES III,INF903JA1450,,Close Ended Schemes,ELSS
+139711,Sundaram Mutual Fund,SUNDARAM LONG TERM MICRO CAP TAX ADVANTAGE FUND SERIES III,INF903JA1443,,Close Ended Schemes,ELSS
+139712,Sundaram Mutual Fund,SUNDARAM LONG TERM MICRO CAP TAX ADVANTAGE FUND SERIES III,INF903JA1435,,Close Ended Schemes,ELSS
 139713,Canara Robeco Mutual Fund,canara Robeco Capital protection Oriented Fund - Series  7 - Regular Plan - Dividend payout Option,,,Close Ended Schemes,Income
 139714,Canara Robeco Mutual Fund,canara Robeco Capital protection Oriented Fund - Series  7 - Direct Plan - Growth option,,,Close Ended Schemes,Income
 139715,Canara Robeco Mutual Fund,canara Robeco Capital protection Oriented Fund - Series  7 - Direct Plan - Dividend payout Option,,,Close Ended Schemes,Income
@@ -34805,6 +34812,7 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 150565,Shriram Mutual Fund,Shriram Overnight Fund - Regular Growth,INF680P01232,,Open Ended Schemes,Debt Scheme - Overnight Fund
 150566,Shriram Mutual Fund,Shriram Overnight Fund -  Regular Fortnightly IDCW,,,Open Ended Schemes,Debt Scheme - Overnight Fund
 150567,Shriram Mutual Fund,Shriram Overnight Fund - Direct Monthly IDCW,INF680P01380,INF680P01398,Open Ended Schemes,Debt Scheme - Overnight Fund
+150570,Sundaram Mutual Fund,Sundaram Flexicap Fund - Regular Plan - IDCW (Income Distribution CUM Capital Withdrawal),,INF903TT1LD4,Open Ended Schemes,Equity Schemes - Flexi Cap Fund
 150572,Sundaram Mutual Fund,Sundaram Flexicap Fund - Direct Plan - IDCW (Income Distribution CUM Capital Withdrawal),,INF903JA1LG7,Open Ended Schemes,Equity Scheme - Flexi Cap Fund
 150663,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life Nifty SDL Sep 2025 Index Fund-Direct Growth,INF209KB10M1,,Open Ended Schemes,Other Scheme - Index Funds
 150664,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life Nifty SDL Sep 2025 Index Fund-Direct IDCW,INF209KB11M9,,Open Ended Schemes,Other Scheme - Index Funds
@@ -36811,10 +36819,6 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 154952,Shriram Asset Management Co. Ltd.,Shriram Large & Mid Cap Fund-Direct-IDCW,INF680P01729,,Open Ended,Equity Schemes - Large & Mid Cap Fund
 154961,Jio BlackRock Asset Management Private Limited,JioBlackRock Life Cycle Fund 2056 - Regular Plan - Growth Option,INF22M001424,,Open Ended,Life Cycle Funds - Life Cycle Fund with Maturity of 30 Years
 154962,Jio BlackRock Asset Management Private Limited,JioBlackRock Life Cycle Fund 2056 - Direct Plan - Growth Option,INF22M001416,,Open Ended,Life Cycle Funds - Life Cycle Fund with Maturity of 30 Years
-154963,Jio BlackRock Asset Management Private Limited,JioBlackRock CRISIL-IBX AAA NBFC Index - Jun 2027 Fund - Regular Plan - Growth Option,INF22M001465,,Open Ended,Index Funds - Debt Funds
-154964,Jio BlackRock Asset Management Private Limited,JioBlackRock CRISIL-IBX AAA NBFC Index - Jun 2027 Fund - Direct Plan - Growth Option,INF22M001457,,Open Ended,Index Funds - Debt Funds
-154965,Jio BlackRock Asset Management Private Limited,JioBlackRock CRISIL-IBX AAA Financial Services Index - Sep 2027 Fund - Regular Plan - Growth Option,INF22M001440,,Open Ended,Index Funds - Debt Funds
-154966,Jio BlackRock Asset Management Private Limited,JioBlackRock CRISIL-IBX AAA Financial Services Index - Sep 2027 Fund - Direct Plan - Growth Option,INF22M001432,,Open Ended,Index Funds - Debt Funds
 154967,Axis Asset Management Co. Ltd.,Axis Nifty LargeMidcap 250 Index Fund,INF846KA1655,,Open Ended,Index Funds - Equity Funds
 154968,Axis Asset Management Co. Ltd.,Axis Nifty LargeMidcap 250 Index Fund -,INF846KA1648,,Open Ended,Index Funds - Equity Funds
 154969,quant Money Managers Limited,quant Diversified Equity All Cap Active FOF - Growth Option - Direct Plan,INF966L01FT9,,Open Ended,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic)
@@ -36856,10 +36860,6 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 155018,Mirae Asset Investment Managers (India) Pvt. Ltd,Mirae Asset MSCI India Capital Markets Select ETF,INF769K01SJ3,,Open Ended,Exchange Traded Funds (ETFs) - Equity ETF
 155019,Mirae Asset Investment Managers (India) Pvt. Ltd,Mirae Asset MSCI India Capital Markets Select India ETF FOF - Regular Plan - Growth,INF769K01SK1,,Open Ended,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic)
 155020,Mirae Asset Investment Managers (India) Pvt. Ltd,Mirae Asset MSCI India Capital Markets Select India ETF FOF- Direct Plan - Growth,INF769K01SL9,,Open Ended,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic)
-155021,Aditya Birla Sun Life AMC Limited,Aditya Birla Sun Life Fixed Maturity Plan- Series VE (90 Days)- Direct Plan Growth,INF209KC1AC5,,Close Ended,Income/Debt Oriented Schemes - Fixed Term Plan
-155022,Aditya Birla Sun Life AMC Limited,Aditya Birla Sun Life Fixed Maturity Plan- Series VE (90 Days)- Regular Plan- Growth,INF209KC1AF8,,Close Ended,Income/Debt Oriented Schemes - Fixed Term Plan
-155023,Aditya Birla Sun Life AMC Limited,Aditya Birla Sun Life Fixed Maturity Plan- Series VE (90 Days)- Regular Plan- IDCW,INF209KC1AH4,INF209KC1AG6,Close Ended,Income/Debt Oriented Schemes - Fixed Term Plan
-155024,Aditya Birla Sun Life AMC Limited,Aditya Birla Sun Life Fixed Maturity Plan- Series VE (90 Days)- Direct Plan- IDCW,INF209KC1AE1,INF209KC1AD3,Close Ended,Income/Debt Oriented Schemes - Fixed Term Plan
 155025,Bandhan AMC Limited,Bandhan Nifty India Defence Index Fund - Regular Plan - Growth,INF194KB1LG1,,Open Ended,Index Funds - Equity Funds
 155026,Bandhan AMC Limited,Bandhan Nifty India Defence Index Fund - Direct Plan - Growth,INF194KB1LH9,,Open Ended,Index Funds - Equity Funds
 155027,SBI Funds Management Limited,SBI MSCI India ETF,,,Open Ended,Exchange Traded Funds (ETFs) - Equity ETF
