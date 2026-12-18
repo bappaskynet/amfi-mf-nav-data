@@ -117,7 +117,7 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 100261,Kotak Mahindra Mutual Fund,Kotak Gilt-Savings-Monthly Dividend,,,Open Ended Schemes,Income
 100262,Kotak Mahindra Mutual Fund,Kotak Gilt-Savings-Growth,,,Open Ended Schemes,Income
 100263,Kotak Mahindra Mutual Fund,Kotak Gilt-Savings-Annual Dividend,,,Open Ended Schemes,Income
-100264,Kotak Mahindra Mutual Fund,Kotak Gilt Fund - Regular Plan - Investment Regular Income Distribution cum capital withdrawal option,INF174K01FK1,INF174K01FJ3,Open Ended Schemes,Income/Debt Oriented Schemes - Gilt Fund
+100264,Kotak Mahindra Mutual Fund,Kotak Gilt Fund - Regular Plan - Income Distribution cum capital withdrawal option,INF174K01FK1,INF174K01FJ3,Open Ended Schemes,Income/Debt Oriented Schemes - Gilt Fund
 100265,Kotak Mahindra Mutual Fund,Kotak Gilt Fund - Regular Plan - Growth,INF174K01FI5,,Open Ended Schemes,Income/Debt Oriented Schemes - Gilt Fund
 100278,Kotak Mahindra Mutual Fund,Kotak Gilt-Serial 2019-Dividend,,,Open Ended Schemes,Income
 100279,Kotak Mahindra Mutual Fund,Kotak Gilt-Serial 2019-Growth,,,Open Ended Schemes,Income
@@ -31544,10 +31544,10 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 154900,Invesco Mutual Fund,Invesco India Nifty Metal Index Fund - Direct Plan - IDCW,INF205KA1DB7,INF205KA1DC5,Open Ended Schemes,Index Funds - Equity Funds
 154901,DSP Mutual Fund,DSP Fixed Maturity Plan (FMP) - Series 280 - 90 Days - Direct Plan - Growth,INF740KA1ZT4,,Close Ended Schemes,Income/Debt Oriented Schemes - Fixed Term Plan
 154902,DSP Mutual Fund,DSP Fixed Maturity Plan (FMP) - Series 280 - 90 Days - Regular Plan - Growth,INF740KA1ZS6,,Close Ended Schemes,Income/Debt Oriented Schemes - Fixed Term Plan
-154903,SBI Mutual Fund,SBI BSE India Defence ETF FOF - Direct Plan - IDCW,,,Open Ended Schemes,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic)
-154908,SBI Mutual Fund,SBI BSE India Defence ETF FOF - Direct Plan - Growth,,,Open Ended Schemes,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic)
-154909,SBI Mutual Fund,SBI BSE India Defence ETF FOF - Regular Plan - Growth,,,Open Ended Schemes,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic)
-154910,SBI Mutual Fund,SBI BSE India Defence ETF FOF - Regular Plan - IDCW,,,Open Ended Schemes,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic)
+154903,SBI Mutual Fund,SBI BSE India Defence ETF FOF - Direct Plan - IDCW,INF200KB1CO6,INF200KB1CP3,Open Ended Schemes,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic)
+154908,SBI Mutual Fund,SBI BSE India Defence ETF FOF - Direct Plan - Growth,INF200KB1CN8,,Open Ended Schemes,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic)
+154909,SBI Mutual Fund,SBI BSE India Defence ETF FOF - Regular Plan - Growth,INF200KB1CK4,,Open Ended Schemes,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic)
+154910,SBI Mutual Fund,SBI BSE India Defence ETF FOF - Regular Plan - IDCW,INF200KB1CL2,INF200KB1CM0,Open Ended Schemes,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic)
 154913,Kotak Mahindra Mutual Fund,Kotak Nifty Pharma Index Fund - Direct Plan - Growth,INF174KA1I21,,Open Ended Schemes,Index Funds - Equity Funds
 154914,Kotak Mahindra Mutual Fund,Kotak Nifty Pharma Index Fund - Direct Plan - IDCW,INF174KA1I39,INF174KA1I47,Open Ended Schemes,Index Funds - Equity Funds
 154915,Kotak Mahindra Mutual Fund,Kotak Nifty Pharma Index Fund - Regular Plan - Growth,INF174KA1I54,,Open Ended Schemes,Index Funds - Equity Funds
