@@ -14475,6 +14475,10 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 154901,DSP Mutual Fund,DSP Fixed Maturity Plan (FMP) - Series 280 - 90 Days,INF740KA1ZT4,,Close Ended Schemes,Income/Debt Oriented Schemes - Fixed Term Plan
 154902,DSP Mutual Fund,DSP Fixed Maturity Plan (FMP) - Series 280 - 90 Days,INF740KA1ZS6,,Close Ended Schemes,Income/Debt Oriented Schemes - Fixed Term Plan
 154903,SBI Mutual Fund,SBI BSE India Defence ETF FOF,INF200KB1CO6,INF200KB1CP3,Open Ended Schemes,Fund of Funds Scheme
+154904,Baroda BNP Paribas Mutual Fund,Baroda BNP Paribas Balanced Hybrid Fund,INF251K01WD7,,Open Ended Schemes,Hybrid Schemes - Balanced Hybrid Fund
+154905,Baroda BNP Paribas Mutual Fund,Baroda BNP Paribas Balanced Hybrid Fund,INF251K01WE5,INF251K01WF2,Open Ended Schemes,Hybrid Schemes - Balanced Hybrid Fund
+154906,Baroda BNP Paribas Mutual Fund,Baroda BNP Paribas Balanced Hybrid Fund,INF251K01WA3,,Open Ended Schemes,Hybrid Schemes - Balanced Hybrid Fund
+154907,Baroda BNP Paribas Mutual Fund,Baroda BNP Paribas Balanced Hybrid Fund,INF251K01WB1,INF251K01WC9,Open Ended Schemes,Hybrid Schemes - Balanced Hybrid Fund
 154908,SBI Mutual Fund,SBI BSE India Defence ETF FOF,INF200KB1CN8,,Open Ended Schemes,Fund of Funds Scheme
 154909,SBI Mutual Fund,SBI BSE India Defence ETF FOF,INF200KB1CK4,,Open Ended Schemes,Fund of Funds Scheme
 154910,SBI Mutual Fund,SBI BSE India Defence ETF FOF,INF200KB1CL2,INF200KB1CM0,Open Ended Schemes,Fund of Funds Scheme
@@ -14516,6 +14520,10 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 154964,Jio BlackRock Mutual Fund,JioBlackRock CRISIL-IBX AAA NBFC Index - Jun 2027 Fund,INF22M001457,,Open Ended Schemes,Index Funds - Debt Funds
 154965,Jio BlackRock Mutual Fund,JioBlackRock CRISIL-IBX AAA Financial Services Index - Sep 2027 Fund,INF22M001440,,Open Ended Schemes,Index Funds - Debt Funds
 154966,Jio BlackRock Mutual Fund,JioBlackRock CRISIL-IBX AAA Financial Services Index - Sep 2027 Fund,INF22M001432,,Open Ended Schemes,Index Funds - Debt Funds
+154969,quant Mutual Fund,quant Diversified Equity All Cap Active FOF,INF966L01FT9,,Open Ended Schemes,Fund of Funds Scheme
+154970,quant Mutual Fund,quant Diversified Equity All Cap Active FOF,INF966L01FW3,,Open Ended Schemes,Fund of Funds Scheme
+154971,quant Mutual Fund,quant Diversified Equity All Cap Active FOF,INF966L01FU7,INF966L01FV5,Open Ended Schemes,Fund of Funds Scheme
+154972,quant Mutual Fund,quant Diversified Equity All Cap Active FOF,INF966L01FX1,INF966L01FY9,Open Ended Schemes,Fund of Funds Scheme
 154973,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life Fixed Maturity Plan -Series VD (93 Days),INF209KC1985,,Close Ended Schemes,Income/Debt Oriented Schemes - Fixed Term Plan
 154974,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life Fixed Maturity Plan -Series VD (93 Days),INF209KC1951,,Close Ended Schemes,Income/Debt Oriented Schemes - Fixed Term Plan
 154975,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life Fixed Maturity Plan -Series VD (93 Days),INF209KC1977,INF209KC1969,Close Ended Schemes,Income/Debt Oriented Schemes - Fixed Term Plan
@@ -36802,10 +36810,6 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 154779,Carnelian Investment Managers Private Limited,Carnelian Liquid Fund - Regular Plan - Weekly IDCW Reinvest,INF30CN01087,,Open Ended,Income/Debt Oriented Schemes - Liquid Fund
 154876,Abakkus Investment Managers Private Limited,Abakkus Dynamic Asset Allocation Fund - Direct Plan - Growth,INF2JJD01219,,Open Ended,Hybrid Schemes - Balanced Advantage Fund/ Dynamic Asset Allocation
 154877,Abakkus Investment Managers Private Limited,Abakkus Dynamic Asset Allocation Fund - Regular Plan - Growth,INF2JJD01227,,Open Ended,Hybrid Schemes - Balanced Advantage Fund/ Dynamic Asset Allocation
-154904,Baroda BNP Paribas Asset Management India Private Limited,Baroda BNP Paribas Balanced Hybrid Fund - Direct Plan - Growth Option,INF251K01WD7,,Open Ended,Hybrid Schemes - Balanced Hybrid Fund
-154905,Baroda BNP Paribas Asset Management India Private Limited,Baroda BNP Paribas Balanced Hybrid Fund - Direct Plan - IDCW Option,INF251K01WE5,INF251K01WF2,Open Ended,Hybrid Schemes - Balanced Hybrid Fund
-154906,Baroda BNP Paribas Asset Management India Private Limited,Baroda BNP Paribas Balanced Hybrid Fund - Regular Plan - Growth Option,INF251K01WA3,,Open Ended,Hybrid Schemes - Balanced Hybrid Fund
-154907,Baroda BNP Paribas Asset Management India Private Limited,Baroda BNP Paribas Balanced Hybrid Fund - Regular Plan - IDCW Option,INF251K01WB1,INF251K01WC9,Open Ended,Hybrid Schemes - Balanced Hybrid Fund
 154911,WhiteOak Capital Asset Management Limited,WhiteOak Capital Contra Fund Direct Plan Growth,INF03VN01BJ8,,Open Ended,Equity Schemes - Contra Fund
 154912,WhiteOak Capital Asset Management Limited,WhiteOak Capital Contra Fund Regular Plan Growth,INF03VN01BK6,,Open Ended,Equity Schemes - Contra Fund
 154921,Mirae Asset Investment Managers (India) Pvt. Ltd,Mirae Asset Contra Fund - Direct Plan - Growth,INF769K01SE4,,Open Ended,Equity Schemes - Contra Fund
@@ -36825,10 +36829,6 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 154962,Jio BlackRock Asset Management Private Limited,JioBlackRock Life Cycle Fund 2056 - Direct Plan - Growth Option,INF22M001416,,Open Ended,Life Cycle Funds - Life Cycle Fund with Maturity of 30 Years
 154967,Axis Asset Management Co. Ltd.,Axis Nifty LargeMidcap 250 Index Fund,INF846KA1655,,Open Ended,Index Funds - Equity Funds
 154968,Axis Asset Management Co. Ltd.,Axis Nifty LargeMidcap 250 Index Fund -,INF846KA1648,,Open Ended,Index Funds - Equity Funds
-154969,quant Money Managers Limited,quant Diversified Equity All Cap Active FOF - Growth Option - Direct Plan,INF966L01FT9,,Open Ended,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic)
-154970,quant Money Managers Limited,quant Diversified Equity All Cap Active FOF - Growth Option - Regular Plan,INF966L01FW3,,Open Ended,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic)
-154971,quant Money Managers Limited,quant Diversified Equity All Cap Active FOF - IDCW Option - Direct Plan,INF966L01FU7,INF966L01FV5,Open Ended,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic)
-154972,quant Money Managers Limited,quant Diversified Equity All Cap Active FOF - IDCW Option - Regular Plan,INF966L01FX1,INF966L01FY9,Open Ended,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic)
 154977,Nippon Life India Asset Management Limited,Nippon India Nifty India Defence ETF,,,Open Ended,Exchange Traded Funds (ETFs) - Equity ETF
 154978,Nippon Life India Asset Management Limited,Nippon India Nifty India Defence Index Fund,,,Open Ended,Index Funds - Equity Funds
 154979,Nippon Life India Asset Management Limited,Nippon India Nifty India Defence Index Fund-,,,Open Ended,Index Funds - Equity Funds
