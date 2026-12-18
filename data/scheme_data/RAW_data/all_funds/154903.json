@@ -5,10 +5,14 @@
         "scheme_category": "Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic)",
         "scheme_code": 154903,
         "scheme_name": "SBI BSE India Defence ETF FOF - Direct Plan - IDCW",
-        "isin_growth": null,
-        "isin_div_reinvestment": null
+        "isin_growth": "INF200KB1CO6",
+        "isin_div_reinvestment": "INF200KB1CP3"
     },
     "data": [
+        {
+            "date": "17-12-2026",
+            "nav": "9.94200"
+        },
         {
             "date": "16-12-2026",
             "nav": "9.96030"

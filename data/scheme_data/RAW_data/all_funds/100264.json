@@ -4,11 +4,15 @@
         "scheme_type": "Open Ended Schemes",
         "scheme_category": "Income/Debt Oriented Schemes - Gilt Fund",
         "scheme_code": 100264,
-        "scheme_name": "Kotak Gilt Fund - Regular Plan - Investment Regular Income Distribution cum capital withdrawal option",
+        "scheme_name": "Kotak Gilt Fund - Regular Plan - Income Distribution cum capital withdrawal option",
         "isin_growth": "INF174K01FK1",
         "isin_div_reinvestment": "INF174K01FJ3"
     },
     "data": [
+        {
+            "date": "17-12-2026",
+            "nav": "19.13940"
+        },
         {
             "date": "16-12-2026",
             "nav": "19.16990"

@@ -5,10 +5,14 @@
         "scheme_category": "Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic)",
         "scheme_code": 154908,
         "scheme_name": "SBI BSE India Defence ETF FOF - Direct Plan - Growth",
-        "isin_growth": null,
+        "isin_growth": "INF200KB1CN8",
         "isin_div_reinvestment": null
     },
     "data": [
+        {
+            "date": "17-12-2026",
+            "nav": "9.94200"
+        },
         {
             "date": "16-12-2026",
             "nav": "9.96030"
