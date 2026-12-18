@@ -1,0 +1,18 @@
+{
+    "meta": {
+        "fund_house": "Jio BlackRock Mutual Fund",
+        "scheme_type": "Open Ended Schemes",
+        "scheme_category": "Index Funds - Debt Funds",
+        "scheme_code": 154964,
+        "scheme_name": "JioBlackRock CRISIL-IBX AAA NBFC Index - Jun 2027 Fund - Direct Plan - Growth Option",
+        "isin_growth": "INF22M001457",
+        "isin_div_reinvestment": null
+    },
+    "data": [
+        {
+            "date": "17-12-2026",
+            "nav": "10.01200"
+        }
+    ],
+    "status": "SUCCESS"
+}

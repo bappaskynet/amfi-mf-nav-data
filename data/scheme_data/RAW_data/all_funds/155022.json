@@ -1,0 +1,18 @@
+{
+    "meta": {
+        "fund_house": "Aditya Birla Sun Life Mutual Fund",
+        "scheme_type": "Close Ended Schemes",
+        "scheme_category": "Income/Debt Oriented Schemes - Fixed Term Plan",
+        "scheme_code": 155022,
+        "scheme_name": "Aditya Birla Sun Life Fixed Maturity Plan- Series VE (90 Days) - Regular Plan - Growth",
+        "isin_growth": "INF209KC1AF8",
+        "isin_div_reinvestment": null
+    },
+    "data": [
+        {
+            "date": "17-12-2026",
+            "nav": "10.00380"
+        }
+    ],
+    "status": "SUCCESS"
+}

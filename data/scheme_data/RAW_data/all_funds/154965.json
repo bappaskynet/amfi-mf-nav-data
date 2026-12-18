@@ -1,0 +1,18 @@
+{
+    "meta": {
+        "fund_house": "Jio BlackRock Mutual Fund",
+        "scheme_type": "Open Ended Schemes",
+        "scheme_category": "Index Funds - Debt Funds",
+        "scheme_code": 154965,
+        "scheme_name": "JioBlackRock CRISIL-IBX AAA Financial Services Index - Sep 2027 Fund - Regular Plan - Growth Option",
+        "isin_growth": "INF22M001440",
+        "isin_div_reinvestment": null
+    },
+    "data": [
+        {
+            "date": "17-12-2026",
+            "nav": "10.00980"
+        }
+    ],
+    "status": "SUCCESS"
+}
