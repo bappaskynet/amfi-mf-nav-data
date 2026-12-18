@@ -31582,6 +31582,10 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 154958,Canara Robeco Mutual Fund,Canara Robeco Arbitrage Fund - Direct Plan - IDCW,INF760K01LV2,INF760K01LX8,Open Ended Schemes,Hybrid Schemes - Arbitrage Fund
 154959,Canara Robeco Mutual Fund,Canara Robeco Arbitrage Fund - Regular Plan - IDCW,INF760K01LU4,INF760K01LW0,Open Ended Schemes,Hybrid Schemes - Arbitrage Fund
 154960,Canara Robeco Mutual Fund,Canara Robeco Arbitrage Fund - Regular Plan - Growth,INF760K01LS8,,Open Ended Schemes,Hybrid Schemes - Arbitrage Fund
+154963,Jio BlackRock Mutual Fund,JioBlackRock CRISIL-IBX AAA NBFC Index - Jun 2027 Fund - Regular Plan - Growth Option,INF22M001465,,Open Ended Schemes,Index Funds - Debt Funds
+154964,Jio BlackRock Mutual Fund,JioBlackRock CRISIL-IBX AAA NBFC Index - Jun 2027 Fund - Direct Plan - Growth Option,INF22M001457,,Open Ended Schemes,Index Funds - Debt Funds
+154965,Jio BlackRock Mutual Fund,JioBlackRock CRISIL-IBX AAA Financial Services Index - Sep 2027 Fund - Regular Plan - Growth Option,INF22M001440,,Open Ended Schemes,Index Funds - Debt Funds
+154966,Jio BlackRock Mutual Fund,JioBlackRock CRISIL-IBX AAA Financial Services Index - Sep 2027 Fund - Direct Plan - Growth Option,INF22M001432,,Open Ended Schemes,Index Funds - Debt Funds
 154973,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life Fixed Maturity Plan -Series VD (93 Days) - Regular Plan - Growth,INF209KC1985,,Close Ended Schemes,Income/Debt Oriented Schemes - Fixed Term Plan
 154974,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life Fixed Maturity Plan -Series VD (93 Days) - Direct Plan - Growth,INF209KC1951,,Close Ended Schemes,Income/Debt Oriented Schemes - Fixed Term Plan
 154975,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life Fixed Maturity Plan -Series VD (93 Days) - Direct Plan - IDCW,INF209KC1977,INF209KC1969,Close Ended Schemes,Income/Debt Oriented Schemes - Fixed Term Plan
@@ -31593,3 +31597,7 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 154996,Mirae Asset Mutual Fund,Mirae Asset CRISIL-IBX Financial Services 3-6 Months Debt Index Fund - Direct Plan - Growth,INF769K01SI5,,Open Ended Schemes,Index Funds - Debt Funds
 154997,Mirae Asset Mutual Fund,Mirae Asset CRISIL-IBX Financial Services 3-6 Months Debt Index Fund - Regular Plan - Growth,INF769K01SH7,,Open Ended Schemes,Index Funds - Debt Funds
 154998,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life Crisil Liquid Overnight ETF-Growth - Growth,INF209KC1AB7,,Open Ended Schemes,Exchange Traded Funds (ETFs) - Debt ETF
+155021,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life Fixed Maturity Plan- Series VE (90 Days) - Direct Plan - Growth,INF209KC1AC5,,Close Ended Schemes,Income/Debt Oriented Schemes - Fixed Term Plan
+155022,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life Fixed Maturity Plan- Series VE (90 Days) - Regular Plan - Growth,INF209KC1AF8,,Close Ended Schemes,Income/Debt Oriented Schemes - Fixed Term Plan
+155023,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life Fixed Maturity Plan- Series VE (90 Days) - Regular Plan - IDCW,INF209KC1AH4,INF209KC1AG6,Close Ended Schemes,Income/Debt Oriented Schemes - Fixed Term Plan
+155024,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life Fixed Maturity Plan- Series VE (90 Days) - Direct Plan - IDCW,INF209KC1AE1,INF209KC1AD3,Close Ended Schemes,Income/Debt Oriented Schemes - Fixed Term Plan
