@@ -361,7 +361,7 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category,NAV,NAV d
 101703,Tata Mutual Fund,Tata Medium Term Fund,INF277K01717,,Open Ended Schemes,Debt Scheme - Medium Duration Fund,29.7872,23-Sep-2022
 101705,ICICI Prudential Mutual Fund,ICICI Prudential BSE Sensex ETF,INF346A01034,,Open Ended Schemes,Other Scheme - Other  ETFs,963.6350,18-Dec-2026
 101706,ICICI Prudential Mutual Fund,ICICI Prudential Multi Cap Fund,INF109K01FK7,INF109K01621,Open Ended Schemes,Equity Schemes - Multi Cap Fund,30.83,18-Dec-2026
-101714,Tata Mutual Fund,Tata Liquid Fund,,INF277K011D4,Open Ended Schemes,Debt Scheme - Liquid Fund,1001.5157,18-Dec-2026
+101714,Tata Mutual Fund,Tata Liquid Fund,,INF277K011D4,Open Ended Schemes,Debt Scheme - Liquid Fund,1001.5157,19-Dec-2026
 101737,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life Dividend Yield Fund,INF209K01397,INF209K01CP1,Open Ended Schemes,Equity Scheme - Dividend Yield Fund,24.43,18-Dec-2026
 101738,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life Dividend Yield Fund,INF209K01405,,Open Ended Schemes,Equity Scheme - Dividend Yield Fund,445.09,18-Dec-2026
 101746,Tata Mutual Fund,Tata BSE Sensex Index Fund,INF277K01758,,Open Ended Schemes,Other Scheme - Index Funds,211.0050,18-Dec-2026
@@ -550,7 +550,7 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category,NAV,NAV d
 102592,Kotak Mahindra Mutual Fund,Kotak Ultra Short Term Fund,INF174K01FH7,,Open Ended Schemes,Income/Debt Oriented Schemes - Ultra Short Term Fund,10.7178,18-Dec-2026
 102594,ICICI Prudential Mutual Fund,ICICI Prudential Value Fund (erstwhile Value Discovery Fund),INF109K01AF8,,Open Ended Schemes,Equity Scheme - Value Fund,486.28,18-Dec-2026
 102595,ICICI Prudential Mutual Fund,ICICI Prudential Value Fund (erstwhile Value Discovery Fund),INF109K01EC7,INF109K01AD3,Open Ended Schemes,Equity Scheme - Value Fund,36.78,18-Dec-2026
-102672,Tata Mutual Fund,Tata Liquid Fund,INF277K01YD8,,Open Ended Schemes,Debt Scheme - Liquid Fund,4497.2543,18-Dec-2026
+102672,Tata Mutual Fund,Tata Liquid Fund,INF277K01YD8,,Open Ended Schemes,Debt Scheme - Liquid Fund,4498.1185,19-Dec-2026
 102673,Nippon India Mutual Fund,Nippon India Floating Interest Rates Fund,INF204K01CG1,,Open Ended Schemes,Income/Debt Oriented Schemes - Floating Interest Rates Fund,48.5549,18-Dec-2026
 102675,Nippon India Mutual Fund,Nippon India Floating Interest Rates Fund,INF204K01CH9,INF204K01CK3,Open Ended Schemes,Income/Debt Oriented Schemes - Floating Interest Rates Fund,11.1322,18-Dec-2026
 102676,Nippon India Mutual Fund,Nippon India Floating Interest Rates Fund,,INF204K01CI7,Open Ended Schemes,Income/Debt Oriented Schemes - Floating Interest Rates Fund,10.2473,18-Dec-2026
@@ -2381,8 +2381,8 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category,NAV,NAV d
 119841,SBI Mutual Fund,SBI MULTI ASSET ALLOCATION FUND,INF200K01UA4,INF200K01UB2,Open Ended Schemes,Hybrid Scheme - Multi Asset Allocation,33.2924,18-Dec-2026
 119842,SBI Mutual Fund,SBI MULTI ASSET ALLOCATION FUND,INF200K01UC0,INF200K01UD8,Open Ended Schemes,Hybrid Scheme - Multi Asset Allocation,35.2183,18-Dec-2026
 119843,SBI Mutual Fund,SBI MULTI ASSET ALLOCATION FUND,INF200K01TZ3,,Open Ended Schemes,Hybrid Scheme - Multi Asset Allocation,74.1454,18-Dec-2026
-119861,Tata Mutual Fund,Tata Liquid Fund,INF277K01YE6,,Open Ended Schemes,Debt Scheme - Liquid Fund,4559.4451,18-Dec-2026
-119862,Tata Mutual Fund,Tata Liquid Fund,,INF277K012D2,Open Ended Schemes,Debt Scheme - Liquid Fund,1001.5187,18-Dec-2026
+119861,Tata Mutual Fund,Tata Liquid Fund,INF277K01YE6,,Open Ended Schemes,Debt Scheme - Liquid Fund,4560.3412,19-Dec-2026
+119862,Tata Mutual Fund,Tata Liquid Fund,,INF277K012D2,Open Ended Schemes,Debt Scheme - Liquid Fund,1001.5187,19-Dec-2026
 119863,Tata Mutual Fund,Tata Ultra Short to Short Term Fund,INF277K01OK4,,Open Ended Schemes,Income/Debt Oriented Schemes - Ultra Short to Short Term Fund,4420.3137,18-Dec-2026
 119864,Tata Mutual Fund,Tata Ultra Short to Short Term Fund,,INF277K018B3,Open Ended Schemes,Income/Debt Oriented Schemes - Ultra Short to Short Term Fund,1003.5316,18-Dec-2026
 119865,Tata Mutual Fund,Tata Ultra Short to Short Term Fund,INF277K019B1,INF277K010C8,Open Ended Schemes,Income/Debt Oriented Schemes - Ultra Short to Short Term Fund,1008.5117,18-Dec-2026
@@ -8913,10 +8913,10 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category,NAV,NAV d
 146974,SBI Mutual Fund,SBI Fixed Maturity Plan (FMP) - Series 1 (3668 Days),INF200KA1D03,,Close Ended Schemes,Income,17.9404,18-Dec-2026
 146975,SBI Mutual Fund,SBI Fixed Maturity Plan (FMP) - Series 1 (3668 Days),INF200KA1D11,,Close Ended Schemes,Income,17.9598,18-Dec-2026
 146976,SBI Mutual Fund,SBI Fixed Maturity Plan (FMP) - Series 1 (3668 Days),INF200KA1C87,,Close Ended Schemes,Income,17.7075,18-Dec-2026
-146977,Tata Mutual Fund,Tata Overnight Fund,INF277K016T9,,Open Ended Schemes,Debt Scheme - Overnight Fund,1463.3531,18-Dec-2026
-146978,Tata Mutual Fund,Tata Overnight Fund,,INF277K019T3,Open Ended Schemes,Debt Scheme - Overnight Fund,1000.0005,18-Dec-2026
-146979,Tata Mutual Fund,Tata Overnight Fund,,INF277K017T7,Open Ended Schemes,Debt Scheme - Overnight Fund,1000.0006,18-Dec-2026
-146980,Tata Mutual Fund,Tata Overnight Fund,INF277K018T5,,Open Ended Schemes,Debt Scheme - Overnight Fund,1476.3624,18-Dec-2026
+146977,Tata Mutual Fund,Tata Overnight Fund,INF277K016T9,,Open Ended Schemes,Debt Scheme - Overnight Fund,1463.5891,19-Dec-2026
+146978,Tata Mutual Fund,Tata Overnight Fund,,INF277K019T3,Open Ended Schemes,Debt Scheme - Overnight Fund,1000.0006,19-Dec-2026
+146979,Tata Mutual Fund,Tata Overnight Fund,,INF277K017T7,Open Ended Schemes,Debt Scheme - Overnight Fund,1000.0006,19-Dec-2026
+146980,Tata Mutual Fund,Tata Overnight Fund,INF277K018T5,,Open Ended Schemes,Debt Scheme - Overnight Fund,1476.6057,19-Dec-2026
 146981,ICICI Prudential Mutual Fund,ICICI Prudential Fixed Maturity Plan - Series 85 - 1140 Days Plan R,INF109KC1XU0,,Close Ended Schemes,Income,12.6078,10-May-2022
 146982,ICICI Prudential Mutual Fund,ICICI Prudential Fixed Maturity Plan - Series 85 - 1140 Days Plan R,INF109KC1XX4,,Close Ended Schemes,Income,12.6843,10-May-2022
 146983,ICICI Prudential Mutual Fund,ICICI Prudential Fixed Maturity Plan - Series 85 - 1140 Days Plan R,INF109KC1XV8,,Close Ended Schemes,Income,12.6078,10-May-2022
@@ -13393,8 +13393,8 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category,NAV,NAV d
 153683,Kotak Mahindra Mutual Fund,Kotak Nifty AAA Bond Financial Services Mar 2028 Index Fund,INF174KA1WV2,,Open Ended Schemes,Other Scheme - Index Funds,10.7606,18-Dec-2026
 153684,ICICI Prudential Mutual Fund,ICICI Prudential Active Momentum Fund,INF109K1A385,,Open Ended Schemes,Equity Scheme - Sectoral/ Thematic,10.80,18-Dec-2026
 153685,ICICI Prudential Mutual Fund,ICICI Prudential Active Momentum Fund,INF109K1A377,,Open Ended Schemes,Equity Scheme - Sectoral/ Thematic,10.63,18-Dec-2026
-153688,Tata Mutual Fund,Tata Liquid Fund,,INF277KA1EF9,Open Ended Schemes,Debt Scheme - Liquid Fund,1066.0463,18-Dec-2026
-153689,Tata Mutual Fund,Tata Liquid Fund,,INF277KA1EE2,Open Ended Schemes,Debt Scheme - Liquid Fund,1071.1605,18-Dec-2026
+153688,Tata Mutual Fund,Tata Liquid Fund,,INF277KA1EF9,Open Ended Schemes,Debt Scheme - Liquid Fund,1066.2511,19-Dec-2026
+153689,Tata Mutual Fund,Tata Liquid Fund,,INF277KA1EE2,Open Ended Schemes,Debt Scheme - Liquid Fund,1071.3710,19-Dec-2026
 153690,Nippon India Mutual Fund,Nippon India MNC Fund,INF204KC1FS5,INF204KC1FT3,Open Ended Schemes,Equity Schemes - Thematic Fund,10.5516,18-Dec-2026
 153691,Nippon India Mutual Fund,Nippon India MNC Fund,INF204KC1FO4,,Open Ended Schemes,Equity Schemes - Thematic Fund,10.3668,18-Dec-2026
 153692,Nippon India Mutual Fund,Nippon India MNC Fund,INF204KC1FP1,INF204KC1FQ9,Open Ended Schemes,Equity Schemes - Thematic Fund,10.3668,18-Dec-2026
