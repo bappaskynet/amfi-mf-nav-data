@@ -3,9 +3,9 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category,NAV,NAV d
 100034,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life Large & Mid Cap Fund,INF209K01157,INF209K01CE5,Open Ended Schemes,Equity Scheme - Large & Mid Cap Fund,132.82,18-Dec-2026
 100037,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life Medium to Long Term Fund,INF209K01587,INF209K01CY3,Open Ended Schemes,Income/Debt Oriented Schemes - Medium to Long Term Fund,12.7833,18-Dec-2026
 100038,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life Medium to Long Term Fund,INF209K01579,,Open Ended Schemes,Income/Debt Oriented Schemes - Medium to Long Term Fund,130.0096,18-Dec-2026
-100046,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life Liquid Fund,INF209K01KQ2,INF209K01SQ5,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,100.1950,18-Dec-2026
-100047,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life Liquid Fund,INF209K01RU9,,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,460.3761,18-Dec-2026
-100051,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life Liquid Fund,INF209K01KU4,INF209KA1LJ9,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,100.2250,18-Dec-2026
+100046,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life Liquid Fund,INF209K01KQ2,INF209K01SQ5,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,100.1950,20-Dec-2026
+100047,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life Liquid Fund,INF209K01RU9,,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,460.5576,20-Dec-2026
+100051,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life Liquid Fund,INF209K01KU4,INF209KA1LJ9,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,100.2645,20-Dec-2026
 100057,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life Gilt Fund,INF209K01AF6,INF209K01DP9,Open Ended Schemes,Income/Debt Oriented Schemes - Gilt Fund,10.5575,18-Dec-2026
 100058,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life Gilt Fund,INF209K01AC3,INF209K01AD1,Open Ended Schemes,Income/Debt Oriented Schemes - Gilt Fund,81.9448,18-Dec-2026
 100063,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life MNC Fund,INF209K01314,INF209K01CL0,Open Ended Schemes,Equity Scheme - Sectoral/ Thematic,205.20,18-Dec-2026
@@ -131,12 +131,12 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category,NAV,NAV d
 100532,Franklin Templeton Mutual Fund,Franklin India Corporate Bond Fund,INF090I01DC5,,Open Ended Schemes,Income/Debt Oriented Schemes - Corporate Bond Fund,0.0000,08-Jun-2015
 100535,Franklin Templeton Mutual Fund,Franklin India Retirement Fund,INF090I01528,INF090I01536,Open Ended Schemes,Solution Oriented Scheme - Retirement Fund,16.8722,18-Dec-2026
 100536,Franklin Templeton Mutual Fund,Franklin India Retirement Fund,INF090I01510,,Open Ended Schemes,Solution Oriented Scheme - Retirement Fund,222.2162,18-Dec-2026
-100537,Franklin Templeton Mutual Fund,Franklin India Liquid Fund,INF090I01BL0,INF090I01BI6,Open Ended Schemes,Debt Scheme - Liquid Fund,1245.5545,18-Dec-2026
-100538,Franklin Templeton Mutual Fund,Franklin India Liquid Fund,INF090I01BB1,,Open Ended Schemes,Debt Scheme - Liquid Fund,6412.6405,18-Dec-2026
-100541,Franklin Templeton Mutual Fund,Franklin India Liquid Fund,,INF090I01BA3,Open Ended Schemes,Debt Scheme - Liquid Fund,1508.8499,18-Dec-2026
-100546,Franklin Templeton Mutual Fund,Franklin India Liquid Fund,INF090I01BG0,,Open Ended Schemes,Debt Scheme - Liquid Fund,4305.2746,18-Dec-2026
-100547,Franklin Templeton Mutual Fund,Franklin India Liquid Fund,,INF090I01BF2,Open Ended Schemes,Debt Scheme - Liquid Fund,1000.0000,18-Dec-2026
-100548,Franklin Templeton Mutual Fund,Franklin India Liquid Fund,INF090I01BM8,INF090I01BH8,Open Ended Schemes,Debt Scheme - Liquid Fund,1040.3113,18-Dec-2026
+100537,Franklin Templeton Mutual Fund,Franklin India Liquid Fund,INF090I01BL0,INF090I01BI6,Open Ended Schemes,Debt Scheme - Liquid Fund,1244.2967,20-Dec-2026
+100538,Franklin Templeton Mutual Fund,Franklin India Liquid Fund,INF090I01BB1,,Open Ended Schemes,Debt Scheme - Liquid Fund,6415.0032,20-Dec-2026
+100541,Franklin Templeton Mutual Fund,Franklin India Liquid Fund,,INF090I01BA3,Open Ended Schemes,Debt Scheme - Liquid Fund,1508.8499,20-Dec-2026
+100546,Franklin Templeton Mutual Fund,Franklin India Liquid Fund,INF090I01BG0,,Open Ended Schemes,Debt Scheme - Liquid Fund,4307.0181,20-Dec-2026
+100547,Franklin Templeton Mutual Fund,Franklin India Liquid Fund,,INF090I01BF2,Open Ended Schemes,Debt Scheme - Liquid Fund,1000.0000,20-Dec-2026
+100548,Franklin Templeton Mutual Fund,Franklin India Liquid Fund,INF090I01BM8,INF090I01BH8,Open Ended Schemes,Debt Scheme - Liquid Fund,1039.3760,20-Dec-2026
 100549,Franklin Templeton Mutual Fund,Franklin India Aggressive Hybrid Fund,INF090I01825,INF090I01833,Open Ended Schemes,Hybrid Scheme - Aggressive Hybrid Fund,28.2147,18-Dec-2026
 100550,Franklin Templeton Mutual Fund,Franklin India Aggressive Hybrid Fund,INF090I01817,,Open Ended Schemes,Hybrid Scheme - Aggressive Hybrid Fund,274.4712,18-Dec-2026
 100593,Canara Robeco Mutual Fund,Canara Robeco ELSS - Tax Saver Fund,INF760K01084,INF760K01092,Open Ended Schemes,Equity Schemes - ELSS- Tax Saver Fund,49.3300,18-Dec-2026
@@ -199,8 +199,8 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category,NAV,NAV d
 100821,UTI Mutual Fund,UTI ELSS Tax Saver Fund,INF789F01547,,Open Ended Schemes,Equity Scheme - ELSS,208.0826,18-Dec-2026
 100822,UTI Mutual Fund,UTI Nifty 50 Index Fund,INF789F01JN2,,Open Ended Schemes,Other Scheme - Index Funds,178.4378,18-Dec-2026
 100823,UTI Mutual Fund,UTI Nifty 50 Index Fund,INF789F01JL6,INF789F01JM4,Open Ended Schemes,Other Scheme - Index Funds,89.8967,18-Dec-2026
-100833,Kotak Mahindra Mutual Fund,Kotak Liquid Fund,,INF174K01NL3,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,1285.7427,18-Dec-2026
-100835,Kotak Mahindra Mutual Fund,Kotak Liquid Fund,INF174K01NI9,,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,5769.4313,18-Dec-2026
+100833,Kotak Mahindra Mutual Fund,Kotak Liquid Fund,,INF174K01NL3,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,1286.2444,20-Dec-2026
+100835,Kotak Mahindra Mutual Fund,Kotak Liquid Fund,INF174K01NI9,,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,5771.6828,20-Dec-2026
 100837,Nippon India Mutual Fund,Nippon India Liquid Fund,INF204K01UL3,,Open Ended Schemes,Debt Scheme - Liquid Fund,6176.3817,20-Dec-2026
 100838,Nippon India Mutual Fund,Nippon India Liquid Fund,,INF204K01UK5,Open Ended Schemes,Debt Scheme - Liquid Fund,1035.0409,20-Dec-2026
 100842,Nippon India Mutual Fund,Nippon India Liquid Fund,,INF204K01UJ7,Open Ended Schemes,Debt Scheme - Liquid Fund,1524.2800,20-Dec-2026
@@ -219,11 +219,11 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category,NAV,NAV d
 100859,Nippon India Mutual Fund,Nippon India Corporate Bond Fund,INF204KA12N8,,Open Ended Schemes,Debt Scheme - Corporate Bond Fund,45.7756,18-Dec-2026
 100864,LIC Mutual Fund,LIC MF ELSS Tax Saver Fund,INF767K01931,INF767K01949,Open Ended Schemes,Equity Schemes - ELSS- Tax Saver Fund,33.2005,18-Dec-2026
 100865,LIC Mutual Fund,LIC MF ELSS Tax Saver Fund,INF767K01956,,Open Ended Schemes,Equity Schemes - ELSS- Tax Saver Fund,158.5939,18-Dec-2026
-100868,HDFC Mutual Fund,HDFC Liquid Fund,INF179KB1HK0,,Open Ended Schemes,Debt Scheme - Liquid Fund,5603.3892,19-Dec-2026
+100868,HDFC Mutual Fund,HDFC Liquid Fund,INF179KB1HK0,,Open Ended Schemes,Debt Scheme - Liquid Fund,5604.4541,20-Dec-2026
 100872,HDFC Mutual Fund,HDFC Liquid Fund,INF179K01KQ7,,Open Ended Schemes,Debt Scheme - Liquid Fund,10.0000,17-Dec-2012
-100874,HDFC Mutual Fund,HDFC Liquid Fund,INF179KB1ID3,,Open Ended Schemes,Debt Scheme - Liquid Fund,1031.9462,18-Dec-2026
-100875,HDFC Mutual Fund,HDFC Liquid Fund,,INF179KB1IC5,Open Ended Schemes,Debt Scheme - Liquid Fund,1019.82,18-Dec-2026
-100876,HDFC Mutual Fund,HDFC Liquid Fund,INF179KB1HM6,INF179KB1HL8,Open Ended Schemes,Debt Scheme - Liquid Fund,1029.9086,18-Dec-2026
+100874,HDFC Mutual Fund,HDFC Liquid Fund,INF179KB1ID3,,Open Ended Schemes,Debt Scheme - Liquid Fund,1032.3383,20-Dec-2026
+100875,HDFC Mutual Fund,HDFC Liquid Fund,,INF179KB1IC5,Open Ended Schemes,Debt Scheme - Liquid Fund,1019.82,20-Dec-2026
+100876,HDFC Mutual Fund,HDFC Liquid Fund,INF179KB1HM6,INF179KB1HL8,Open Ended Schemes,Debt Scheme - Liquid Fund,1030.3,20-Dec-2026
 100878,HDFC Mutual Fund,HDFC Liquid Fund,INF179K01KP9,,Open Ended Schemes,Debt Scheme - Liquid Fund,10,14-Apr-2015
 100881,HDFC Mutual Fund,HDFC Liquid Fund,INF179K01KS3,,Open Ended Schemes,Debt Scheme - Liquid Fund,10,14-May-2012
 100899,HDFC Mutual Fund,HDFC Children's Fund,,,Open Ended Schemes,Solution Oriented Scheme - Childrenâs Fund,44.0722,18-Oct-2017
@@ -278,7 +278,7 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category,NAV,NAV d
 101199,LIC Mutual Fund,LIC MF BSE Sensex Index Fund,INF767K01139,,Open Ended Schemes,Other Scheme - Index Funds,156.4581,18-Dec-2026
 101200,LIC Mutual Fund,LIC MF Nifty 50 Index Fund,INF767K01154,INF767K01147,Open Ended Schemes,Other Scheme - Index Funds,52.3907,18-Dec-2026
 101201,LIC Mutual Fund,LIC MF Nifty 50 Index Fund,INF767K01162,,Open Ended Schemes,Other Scheme - Index Funds,142.0198,18-Dec-2026
-101206,SBI Mutual Fund,SBI OVERNIGHT FUND,INF200K01LQ9,,Open Ended Schemes,Debt Scheme - Overnight Fund,4483.3707,18-Dec-2026
+101206,SBI Mutual Fund,SBI OVERNIGHT FUND,INF200K01LQ9,,Open Ended Schemes,Debt Scheme - Overnight Fund,4484.8142,20-Dec-2026
 101209,Taurus Mutual Fund,Taurus Large Cap Fund,INF044D01773,,Open Ended Schemes,Equity Scheme - Large Cap Fund,185.96,18-Dec-2026
 101221,ICICI Prudential Mutual Fund,ICICI Prudential Money Market Fund,INF109K01TW3,,Open Ended Schemes,Debt Scheme - Money Market Fund,306.6704,24-Apr-2020
 101222,Tata Mutual Fund,Tata Aggressive Hybrid Fund,INF277K01DB6,INF277K01295,Open Ended Schemes,Hybrid Scheme - Aggressive Hybrid Fund,79.7029,18-Dec-2026
@@ -446,8 +446,8 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category,NAV,NAV d
 101993,HDFC Mutual Fund,HDFC Money Market Fund,INF179KB1HR5,,Open Ended Schemes,Debt Scheme - Money Market Fund,6261.0512,18-Dec-2026
 101994,HDFC Mutual Fund,HDFC Money Market Fund,,INF179KB1IG6,Open Ended Schemes,Debt Scheme - Money Market Fund,1063.64,18-Dec-2026
 101995,HDFC Mutual Fund,HDFC Money Market Fund,INF179KB1IH4,INF179KB1II2,Open Ended Schemes,Debt Scheme - Money Market Fund,1063.4477,18-Dec-2026
-101996,HDFC Mutual Fund,HDFC Overnight Fund,INF179KB1HS3,,Open Ended Schemes,Debt Scheme - Overnight Fund,4099.3311,19-Dec-2026
-101997,HDFC Mutual Fund,HDFC Overnight Fund,,INF179KB1IF8,Open Ended Schemes,Debt Scheme - Overnight Fund,1042.66,18-Dec-2026
+101996,HDFC Mutual Fund,HDFC Overnight Fund,INF179KB1HS3,,Open Ended Schemes,Debt Scheme - Overnight Fund,4099.9969,20-Dec-2026
+101997,HDFC Mutual Fund,HDFC Overnight Fund,,INF179KB1IF8,Open Ended Schemes,Debt Scheme - Overnight Fund,1042.66,20-Dec-2026
 102000,HDFC Mutual Fund,HDFC Large Cap Fund,INF179K01BE2,,Open Ended Schemes,Equity Scheme - Large Cap Fund,1191.123,18-Dec-2026
 102001,HDFC Mutual Fund,HDFC Large Cap Fund,INF179K01BC6,INF179K01BD4,Open Ended Schemes,Equity Scheme - Large Cap Fund,54.549,18-Dec-2026
 102007,UTI Mutual Fund,UTI - Liquid Fund,INF789F1AE86,INF789F1AE94,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,115.3011,20-Dec-2026
@@ -514,8 +514,8 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category,NAV,NAV d
 102434,DSP Mutual Fund,DSP India T.I.G.E.R. Fund,INF740K01151,,Open Ended Schemes,Equity Schemes - Thematic Fund,356.2670,18-Dec-2026
 102435,DSP Mutual Fund,DSP India T.I.G.E.R. Fund,INF740K01136,INF740K01144,Open Ended Schemes,Equity Schemes - Thematic Fund,30.8780,18-Dec-2026
 102441,Franklin Templeton Mutual Fund,Franklin India Liquid Fund- Institution,INF090I01BD7,,Open Ended Schemes,Debt Scheme - Liquid Fund,0.0000,08-Jul-2020
-102442,Franklin Templeton Mutual Fund,Franklin India Liquid Fund- Institution,INF090I01BJ4,INF090I01BE5,Open Ended Schemes,Debt Scheme - Liquid Fund,1055.8245,18-Dec-2026
-102443,Franklin Templeton Mutual Fund,Franklin India Liquid Fund- Institution,,INF090I01BC9,Open Ended Schemes,Debt Scheme - Liquid Fund,1000.0000,18-Dec-2026
+102442,Franklin Templeton Mutual Fund,Franklin India Liquid Fund- Institution,INF090I01BJ4,INF090I01BE5,Open Ended Schemes,Debt Scheme - Liquid Fund,1054.7184,20-Dec-2026
+102443,Franklin Templeton Mutual Fund,Franklin India Liquid Fund- Institution,,INF090I01BC9,Open Ended Schemes,Debt Scheme - Liquid Fund,1000.0000,20-Dec-2026
 102448,DSP Mutual Fund,DSP Conservative Hybrid Fund,INF740K01441,,Open Ended Schemes,Hybrid Schemes - Conservative Hybrid Fund,62.3648,18-Dec-2026
 102450,DSP Mutual Fund,DSP Conservative Hybrid Fund,INF740K01458,INF740K01466,Open Ended Schemes,Hybrid Schemes - Conservative Hybrid Fund,10.9101,18-Dec-2026
 102451,DSP Mutual Fund,DSP Conservative Hybrid Fund,INF740K01474,INF740K01482,Open Ended Schemes,Hybrid Schemes - Conservative Hybrid Fund,11.3086,18-Dec-2026
@@ -611,7 +611,7 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category,NAV,NAV d
 103114,SBI Mutual Fund,SBI MNC FUND,INF200K01255,INF200K01263,Open Ended Schemes,Equity Scheme - Sectoral/ Thematic,133.5136,18-Dec-2026
 103130,HDFC Mutual Fund,HDFC Multi Asset Allocation Fund,INF179K01AN5,INF179K01AO3,Open Ended Schemes,Hybrid Schemes - Multi Asset Allocation Fund,17.429,18-Dec-2026
 103131,HDFC Mutual Fund,HDFC Multi Asset Allocation Fund,INF179K01AP0,,Open Ended Schemes,Hybrid Schemes - Multi Asset Allocation Fund,76.584,18-Dec-2026
-103140,SBI Mutual Fund,SBI OVERNIGHT FUND,INF200K01LO4,INF200K01LP1,Open Ended Schemes,Debt Scheme - Overnight Fund,1433.7662,18-Dec-2026
+103140,SBI Mutual Fund,SBI OVERNIGHT FUND,INF200K01LO4,INF200K01LP1,Open Ended Schemes,Debt Scheme - Overnight Fund,1434.2278,20-Dec-2026
 103145,SBI Mutual Fund,SBI COMMA FUND,INF200K01339,,Open Ended Schemes,Equity Scheme - Sectoral/ Thematic,115.4745,18-Dec-2026
 103146,SBI Mutual Fund,SBI COMMA FUND,INF200K01313,INF200K01321,Open Ended Schemes,Equity Scheme - Sectoral/ Thematic,65.5444,18-Dec-2026
 103149,ICICI Prudential Mutual Fund,ICICI Prudential Infrastructure Fund,INF109K01AV5,,Open Ended Schemes,Equity Scheme - Sectoral/ Thematic,194.30,18-Dec-2026
@@ -637,10 +637,10 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category,NAV,NAV d
 103197,Nippon India Mutual Fund,Nippon India ELSS Tax Saver Fund,INF204K01GL2,INF204K01GM0,Open Ended Schemes,Equity Schemes - ELSS- Tax Saver Fund,35.6766,18-Dec-2026
 103215,SBI Mutual Fund,SBI FLEXICAP FUND,INF200K01222,,Open Ended Schemes,Equity Scheme - Flexi Cap Fund,115.5741,18-Dec-2026
 103216,SBI Mutual Fund,SBI FLEXICAP FUND,INF200K01230,INF200K01248,Open Ended Schemes,Equity Scheme - Flexi Cap Fund,51.7515,18-Dec-2026
-103225,quant Mutual Fund,Quant Liquid Fund,INF966L01317,,Open Ended Schemes,Debt Scheme - Liquid Fund,44.8368,18-Dec-2026
-103226,quant Mutual Fund,Quant Liquid Fund,,INF966L01275,Open Ended Schemes,Debt Scheme - Liquid Fund,12.5647,18-Dec-2026
-103227,quant Mutual Fund,Quant Liquid Fund,INF966L01499,INF966L01283,Open Ended Schemes,Debt Scheme - Liquid Fund,14.5292,18-Dec-2026
-103228,quant Mutual Fund,Quant Liquid Fund,INF966L01291,INF966L01309,Open Ended Schemes,Debt Scheme - Liquid Fund,15.2052,18-Dec-2026
+103225,quant Mutual Fund,Quant Liquid Fund,INF966L01317,,Open Ended Schemes,Debt Scheme - Liquid Fund,44.8533,20-Dec-2026
+103226,quant Mutual Fund,Quant Liquid Fund,,INF966L01275,Open Ended Schemes,Debt Scheme - Liquid Fund,12.5693,20-Dec-2026
+103227,quant Mutual Fund,Quant Liquid Fund,INF966L01499,INF966L01283,Open Ended Schemes,Debt Scheme - Liquid Fund,14.5345,20-Dec-2026
+103228,quant Mutual Fund,Quant Liquid Fund,INF966L01291,INF966L01309,Open Ended Schemes,Debt Scheme - Liquid Fund,15.2108,20-Dec-2026
 103233,Kotak Mahindra Mutual Fund,Kotak Large & Mid Cap Fund,INF174K01203,INF174K01195,Open Ended Schemes,Equity Schemes - Large & Mid Cap Fund,64.169,18-Dec-2026
 103234,Kotak Mahindra Mutual Fund,Kotak Large & Mid Cap Fund,INF174K01187,,Open Ended Schemes,Equity Schemes - Large & Mid Cap Fund,367.812,18-Dec-2026
 103308,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life Focused Fund,INF209K01454,INF209K01CS5,Open Ended Schemes,Equity Scheme - Focused Fund,24.9164,18-Dec-2026
@@ -649,14 +649,14 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category,NAV,NAV d
 103313,ICICI Prudential Mutual Fund,ICICI Prudential Exports & Services Fund,INF109K01FL5,INF109K01BA7,Open Ended Schemes,Equity Scheme - Sectoral/ Thematic,37.38,18-Dec-2026
 103338,Kotak Mahindra Mutual Fund,Kotak ELSS Tax Saver Fund,INF174K01385,,Open Ended Schemes,Equity Scheme - ELSS,46.891,18-Dec-2026
 103339,Kotak Mahindra Mutual Fund,Kotak ELSS Tax Saver Fund,INF174K01369,,Open Ended Schemes,Equity Scheme - ELSS,125.295,18-Dec-2026
-103340,ICICI Prudential Mutual Fund,ICICI Prudential Liquid Fund -,INF109K01VQ1,,Open Ended Schemes,Debt Scheme - Liquid Fund,422.5989,18-Dec-2026
+103340,ICICI Prudential Mutual Fund,ICICI Prudential Liquid Fund -,INF109K01VQ1,,Open Ended Schemes,Debt Scheme - Liquid Fund,422.7630,20-Dec-2026
 103341,ICICI Prudential Mutual Fund,ICICI Prudential Liquid Fund -,INF109K01VR9,,Open Ended Schemes,Debt Scheme - Liquid Fund,100.3202,16-Sep-2022
-103342,ICICI Prudential Mutual Fund,ICICI Prudential Liquid Fund -,INF109K01VS7,,Open Ended Schemes,Debt Scheme - Liquid Fund,100.2485,18-Dec-2026
-103343,ICICI Prudential Mutual Fund,ICICI Prudential Liquid Fund -,INF109K01VP3,,Open Ended Schemes,Debt Scheme - Liquid Fund,100.1482,18-Dec-2026
+103342,ICICI Prudential Mutual Fund,ICICI Prudential Liquid Fund -,INF109K01VS7,,Open Ended Schemes,Debt Scheme - Liquid Fund,100.2874,20-Dec-2026
+103343,ICICI Prudential Mutual Fund,ICICI Prudential Liquid Fund -,INF109K01VP3,,Open Ended Schemes,Debt Scheme - Liquid Fund,100.1482,20-Dec-2026
 103344,ICICI Prudential Mutual Fund,ICICI Prudential Liquid Fund -,INF109K01VH0,,Open Ended Schemes,Debt Scheme - Liquid Fund,275.6151,24-Apr-2020
-103347,DSP Mutual Fund,DSP Liquid Fund,INF740K01FK9,,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,4080.5051,19-Dec-2026
-103348,DSP Mutual Fund,DSP Liquid Fund,INF740K01FM5,INF740K01FL7,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,1001.8489,19-Dec-2026
-103349,DSP Mutual Fund,DSP Liquid Fund,,INF740KA1OE0,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,1001.6625,19-Dec-2026
+103347,DSP Mutual Fund,DSP Liquid Fund,INF740K01FK9,,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,4081.3045,20-Dec-2026
+103348,DSP Mutual Fund,DSP Liquid Fund,INF740K01FM5,INF740K01FL7,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,1002.0452,20-Dec-2026
+103349,DSP Mutual Fund,DSP Liquid Fund,,INF740KA1OE0,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,1001.4663,20-Dec-2026
 103360,Franklin Templeton Mutual Fund,Franklin India Small Cap Fund,INF090I01569,,Open Ended Schemes,Equity Scheme - Small Cap Fund,175.3980,18-Dec-2026
 103361,Franklin Templeton Mutual Fund,Franklin India Small Cap Fund,INF090I01544,INF090I01551,Open Ended Schemes,Equity Scheme - Small Cap Fund,43.8452,18-Dec-2026
 103389,Canara Robeco Mutual Fund,Canara Robeco Infrastructure Fund,INF760K01258,INF760K01266,Open Ended Schemes,Equity Schemes - Thematic Fund,58.9300,18-Dec-2026
@@ -688,7 +688,7 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category,NAV,NAV d
 103820,DSP Mutual Fund,DSP Large & Mid Cap Fund,INF740K01078,INF740K01086,Open Ended Schemes,Equity Scheme - Large & Mid Cap Fund,37.4930,18-Dec-2026
 103883,SBI Mutual Fund,SBI ELSS Tax Saver Fund,INF200K01479,,Open Ended Schemes,Equity Scheme - ELSS,90.4161,18-Dec-2026
 103884,SBI Mutual Fund,SBI ULTRA SHORT TERM FUND,INF200K01LM8,INF200K01LL0,Open Ended Schemes,Income/Debt Oriented Schemes - Ultra Short Term Fund,1264.6353,18-Dec-2026
-103885,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life Liquid Fund,INF209KA1LI1,,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,106.7305,18-Dec-2026
+103885,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life Liquid Fund,INF209KA1LI1,,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,106.7726,20-Dec-2026
 104074,UTI Mutual Fund,UTI - Arbitrage Fund,INF789FB1RH4,INF789FB1RI2,Open Ended Schemes,Hybrid Schemes - Arbitrage Fund,21.5139,18-Dec-2026
 104075,UTI Mutual Fund,UTI - Arbitrage Fund,INF789FB1RJ0,,Open Ended Schemes,Hybrid Schemes - Arbitrage Fund,38.0827,18-Dec-2026
 104138,DSP Mutual Fund,DSP Ultra Short Term Fund,INF740K01QQ3,,Open Ended Schemes,Income/Debt Oriented Schemes - Ultra Short Term Fund,3697.8716,18-Dec-2026
@@ -703,12 +703,12 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category,NAV,NAV d
 104458,SBI Mutual Fund,SBI Arbitrage Fund,INF200K01131,INF200K01149,Open Ended Schemes,Hybrid Schemes - Arbitrage Fund,19.3248,18-Dec-2026
 104481,DSP Mutual Fund,DSP Midcap Fund,INF740K01128,,Open Ended Schemes,Equity Scheme - Mid Cap Fund,153.5480,18-Dec-2026
 104482,DSP Mutual Fund,DSP Midcap Fund,INF740K01102,INF740K01110,Open Ended Schemes,Equity Scheme - Mid Cap Fund,29.2470,18-Dec-2026
-104484,Invesco Mutual Fund,Invesco India Liquid Fund,,INF205K01HN3,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,1002.7594,19-Dec-2026
-104485,Invesco Mutual Fund,Invesco India Liquid Fund,INF205KA1BD7,INF205K01HO1,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,1019.696,19-Dec-2026
-104486,Invesco Mutual Fund,Invesco India Liquid Fund,INF205K01HM5,,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,3928.1684,19-Dec-2026
-104488,Invesco Mutual Fund,Invesco India Liquid Fund,INF205K01HG7,,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,3453.4784,19-Dec-2026
-104489,Invesco Mutual Fund,Invesco India Liquid Fund,,INF205K01HH5,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,1005.1281,19-Dec-2026
-104492,Invesco Mutual Fund,Invesco India Liquid Fund,INF205K01HQ6,INF205K01HP8,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,1007.4506,19-Dec-2026
+104484,Invesco Mutual Fund,Invesco India Liquid Fund,,INF205K01HN3,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,1002.7594,20-Dec-2026
+104485,Invesco Mutual Fund,Invesco India Liquid Fund,INF205KA1BD7,INF205K01HO1,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,1019.8971,20-Dec-2026
+104486,Invesco Mutual Fund,Invesco India Liquid Fund,INF205K01HM5,,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,3928.9429,20-Dec-2026
+104488,Invesco Mutual Fund,Invesco India Liquid Fund,INF205K01HG7,,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,3454.1166,20-Dec-2026
+104489,Invesco Mutual Fund,Invesco India Liquid Fund,,INF205K01HH5,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,1005.3139,20-Dec-2026
+104492,Invesco Mutual Fund,Invesco India Liquid Fund,INF205K01HQ6,INF205K01HP8,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,1007.6492,20-Dec-2026
 104513,quant Mutual Fund,Quant Large & Mid Cap Fund,INF966L01341,,Open Ended Schemes,Equity Scheme - Large & Mid Cap Fund,124.3651,18-Dec-2026
 104514,quant Mutual Fund,Quant Large & Mid Cap Fund,INF966L01325,INF966L01333,Open Ended Schemes,Equity Scheme - Large & Mid Cap Fund,75.9115,18-Dec-2026
 104523,SBI Mutual Fund,SBI ESG Exclusionary Strategy Fund,INF200K01214,,Open Ended Schemes,Equity Scheme - Sectoral/ Thematic,254.6335,18-Dec-2026
@@ -745,12 +745,12 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category,NAV,NAV d
 105190,Invesco Mutual Fund,Invesco India Short Term Fund,,INF205K01UV9,Open Ended Schemes,Income/Debt Oriented Schemes - Short Term Fund,1018.241,18-Dec-2026
 105191,Invesco Mutual Fund,Invesco India Short Term Fund,INF205K01UO4,INF205K01UP1,Open Ended Schemes,Income/Debt Oriented Schemes - Short Term Fund,1049.3426,18-Dec-2026
 105192,Invesco Mutual Fund,Invesco India Short Term Fund,,INF205K01UU1,Open Ended Schemes,Income/Debt Oriented Schemes - Short Term Fund,1014.6329,18-Dec-2026
-105274,SBI Mutual Fund,SBI LIQUID FUND,INF200K01LU1,,Open Ended Schemes,Debt Scheme - Liquid Fund,4504.6743,18-Dec-2026
-105275,SBI Mutual Fund,SBI LIQUID FUND,,INF200K01LR7,Open Ended Schemes,Debt Scheme - Liquid Fund,1447.1909,18-Dec-2026
-105280,SBI Mutual Fund,SBI LIQUID FUND,INF200K01MA1,,Open Ended Schemes,Debt Scheme - Liquid Fund,4462.4783,18-Dec-2026
-105281,SBI Mutual Fund,SBI LIQUID FUND,,INF200K01LX5,Open Ended Schemes,Debt Scheme - Liquid Fund,1140.7391,18-Dec-2026
-105282,SBI Mutual Fund,SBI LIQUID FUND,INF200K01MB9,INF200K01MC7,Open Ended Schemes,Debt Scheme - Liquid Fund,1378.6058,18-Dec-2026
-105283,SBI Mutual Fund,SBI LIQUID FUND,INF200K01LY3,INF200K01LZ0,Open Ended Schemes,Debt Scheme - Liquid Fund,1464.5023,18-Dec-2026
+105274,SBI Mutual Fund,SBI LIQUID FUND,INF200K01LU1,,Open Ended Schemes,Debt Scheme - Liquid Fund,4506.4031,20-Dec-2026
+105275,SBI Mutual Fund,SBI LIQUID FUND,,INF200K01LR7,Open Ended Schemes,Debt Scheme - Liquid Fund,1447.7462,20-Dec-2026
+105280,SBI Mutual Fund,SBI LIQUID FUND,INF200K01MA1,,Open Ended Schemes,Debt Scheme - Liquid Fund,4464.1905,20-Dec-2026
+105281,SBI Mutual Fund,SBI LIQUID FUND,,INF200K01LX5,Open Ended Schemes,Debt Scheme - Liquid Fund,1140.7391,20-Dec-2026
+105282,SBI Mutual Fund,SBI LIQUID FUND,INF200K01MB9,INF200K01MC7,Open Ended Schemes,Debt Scheme - Liquid Fund,1379.1349,20-Dec-2026
+105283,SBI Mutual Fund,SBI LIQUID FUND,INF200K01LY3,INF200K01LZ0,Open Ended Schemes,Debt Scheme - Liquid Fund,1465.0642,20-Dec-2026
 105417,Taurus Mutual Fund,Taurus Infrastructure Fund,INF044D01906,,Open Ended Schemes,Equity Scheme - Sectoral/ Thematic,60.62,18-Dec-2026
 105418,Taurus Mutual Fund,Taurus Infrastructure Fund,INF044D01872,INF044D01880,Open Ended Schemes,Equity Scheme - Sectoral/ Thematic,56.94,18-Dec-2026
 105459,Invesco Mutual Fund,Invesco India Contra Fund,INF205K01205,INF205K01197,Open Ended Schemes,Equity Schemes - Contra Fund,53.07,18-Dec-2026
@@ -1005,10 +1005,10 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category,NAV,NAV d
 108646,Bandhan Mutual Fund,Bandhan    10 year Constant Maturity Gilt Fund,INF194K01FF9,INF194K01FE2,Open Ended Schemes,Income/Debt Oriented Schemes - 10-year Constant Maturity Gilt Fund,11.6101,18-Dec-2026
 108650,Bandhan Mutual Fund,Bandhan Money Market   Fund,INF194K01LL5,INF194K01LK7,Open Ended Schemes,Debt Scheme - Money Market Fund,10.0994,18-Dec-2026
 108675,Bandhan Mutual Fund,BANDHAN Dynamic Term  Fund,INF194K01QL4,INF194K01QK6,Open Ended Schemes,Income/Debt Oriented Schemes - Dynamic Term Fund,11.6930,18-Dec-2026
-108690,Bandhan Mutual Fund,BANDHAN LIQUID Fund,INF194K01VX9,,Open Ended Schemes,Debt Scheme - Liquid Fund,3446.0341,18-Dec-2026
-108691,Bandhan Mutual Fund,BANDHAN LIQUID Fund,INF194K01WI8,INF194K01WH0,Open Ended Schemes,Debt Scheme - Liquid Fund,1002.8951,18-Dec-2026
-108692,Bandhan Mutual Fund,BANDHAN LIQUID Fund,INF194K01VZ4,INF194K01VY7,Open Ended Schemes,Debt Scheme - Liquid Fund,1001.4161,18-Dec-2026
-108693,Bandhan Mutual Fund,BANDHAN LIQUID Fund,INF194K01WF4,INF194K01WE7,Open Ended Schemes,Debt Scheme - Liquid Fund,1003.7004,18-Dec-2026
+108690,Bandhan Mutual Fund,BANDHAN LIQUID Fund,INF194K01VX9,,Open Ended Schemes,Debt Scheme - Liquid Fund,3447.3585,20-Dec-2026
+108691,Bandhan Mutual Fund,BANDHAN LIQUID Fund,INF194K01WI8,INF194K01WH0,Open Ended Schemes,Debt Scheme - Liquid Fund,1001.7628,20-Dec-2026
+108692,Bandhan Mutual Fund,BANDHAN LIQUID Fund,INF194K01VZ4,INF194K01VY7,Open Ended Schemes,Debt Scheme - Liquid Fund,1001.4161,20-Dec-2026
+108693,Bandhan Mutual Fund,BANDHAN LIQUID Fund,INF194K01WF4,INF194K01WE7,Open Ended Schemes,Debt Scheme - Liquid Fund,1004.0862,20-Dec-2026
 108694,Bandhan Mutual Fund,BANDHAN LIQUID Fund,INF194K01VP5,INF194K01VO8,Open Ended Schemes,Debt Scheme - Liquid Fund,0,02-Oct-2008
 108701,Bandhan Mutual Fund,Bandhan Money  Market Fund,INF194K01LR2,INF194K01LQ4,Open Ended Schemes,Debt Scheme - Money Market Fund,10.1362,18-Dec-2026
 108713,Bandhan Mutual Fund,Bandhan Short Term Fund,INF194K01HK5,INF194K01HJ7,Open Ended Schemes,Income/Debt Oriented Schemes - Short Term Fund,10.4169,18-Dec-2026
@@ -1050,8 +1050,8 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category,NAV,NAV d
 109059,Sundaram Mutual Fund,Sundaram Financial Services Opportunities Fund,INF903J01629,,Open Ended Schemes,Equity Scheme - Sectoral/ Thematic,110.9169,18-Dec-2026
 109060,Sundaram Mutual Fund,Sundaram Financial Services Opportunities Fund,INF903J01637,INF903J01645,Open Ended Schemes,Equity Scheme - Sectoral/ Thematic,33.8495,06-Jan-2025
 109061,Sundaram Mutual Fund,Sundaram Financial Services Opportunities Fund,INF903J01652,,Open Ended Schemes,Equity Scheme - Sectoral/ Thematic,104.9194,22-Jan-2025
-109254,Bank of India Mutual Fund,BANK OF INDIA LIQUID FUND,INF761K01306,,Open Ended Schemes,Debt Scheme - Liquid Fund,3293.0963,19-Dec-2026
-109255,Bank of India Mutual Fund,BANK OF INDIA LIQUID FUND,,INF761K01CP1,Open Ended Schemes,Debt Scheme - Liquid Fund,1006.0982,19-Dec-2026
+109254,Bank of India Mutual Fund,BANK OF INDIA LIQUID FUND,INF761K01306,,Open Ended Schemes,Debt Scheme - Liquid Fund,3293.7476,20-Dec-2026
+109255,Bank of India Mutual Fund,BANK OF INDIA LIQUID FUND,,INF761K01CP1,Open Ended Schemes,Debt Scheme - Liquid Fund,1006.2972,20-Dec-2026
 109264,Bank of India Mutual Fund,BANK OF INDIA ULTRA SHORT TERM FUND,,INF761K01CX5,Open Ended Schemes,Income/Debt Oriented Schemes - Ultra Short Term Fund,1005.8463,18-Dec-2026
 109269,Bank of India Mutual Fund,BANK OF INDIA ULTRA SHORT TERM FUND,INF761K01298,,Open Ended Schemes,Income/Debt Oriented Schemes - Ultra Short Term Fund,3435.1124,18-Dec-2026
 109274,quant Mutual Fund,Quant Focused Fund,INF966L01358,INF966L01366,Open Ended Schemes,Equity Scheme - Focused Fund,67.4747,18-Dec-2026
@@ -1157,10 +1157,10 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category,NAV,NAV d
 111639,Edelweiss Mutual Fund,Edelweiss ELSS Tax Saver Fund,INF754K01525,INF754K01541,Open Ended Schemes,Equity Schemes - ELSS- Tax Saver Fund,32.22,18-Dec-2026
 111640,Taurus Mutual Fund,Taurus Flexi Cap Fund,INF044D01955,INF044D01963,Open Ended Schemes,Equity Scheme - Flexi Cap Fund,122.94,18-Dec-2026
 111642,Taurus Mutual Fund,Taurus Mid Cap Fund,INF044D01781,INF044D01799,Open Ended Schemes,Equity Scheme - Mid Cap Fund,105.06,18-Dec-2026
-111644,Mirae Asset Mutual Fund,Mirae Asset Liquid Fund,INF769K01PC4,INF769K01812,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,1153.0397,18-Dec-2026
-111645,Mirae Asset Mutual Fund,Mirae Asset Liquid Fund,INF769K01838,INF769K01820,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,1157.2757,18-Dec-2026
-111646,Mirae Asset Mutual Fund,Mirae Asset Liquid Fund,INF769K01788,,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,2992.5702,18-Dec-2026
-111647,Mirae Asset Mutual Fund,Mirae Asset Liquid Fund,,INF769K01804,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,1066.4347,18-Dec-2026
+111644,Mirae Asset Mutual Fund,Mirae Asset Liquid Fund,INF769K01PC4,INF769K01812,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,1153.4906,20-Dec-2026
+111645,Mirae Asset Mutual Fund,Mirae Asset Liquid Fund,INF769K01838,INF769K01820,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,1157.7283,20-Dec-2026
+111646,Mirae Asset Mutual Fund,Mirae Asset Liquid Fund,INF769K01788,,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,2993.7405,20-Dec-2026
+111647,Mirae Asset Mutual Fund,Mirae Asset Liquid Fund,,INF769K01804,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,1066.4347,20-Dec-2026
 111675,LIC Mutual Fund,LIC MF Ultra Short to Short Term fund,INF767K01AP2,INF767K01AQ0,Open Ended Schemes,Income/Debt Oriented Schemes - Ultra Short to Short Term Fund,14.7411,18-Dec-2026
 111676,LIC Mutual Fund,LIC MF Ultra Short to Short Term fund,INF767K01AK3,INF767K01AL1,Open Ended Schemes,Income/Debt Oriented Schemes - Ultra Short to Short Term Fund,11.347,18-Dec-2026
 111704,Baroda BNP Paribas Mutual Fund,BARODA BNP PARIBAS LIQUID FUND,INF955L01484,,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,3283.5813,20-Dec-2026
@@ -1213,7 +1213,7 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category,NAV,NAV d
 111962,Canara Robeco Mutual Fund,Canara Robeco Dynamic Term Fund,INF760K01449,,Open Ended Schemes,Income/Debt Oriented Schemes - Dynamic Term Fund,29.8347,18-Dec-2026
 111963,Canara Robeco Mutual Fund,Canara Robeco Dynamic Term Fund,INF760K01423,INF760K01431,Open Ended Schemes,Income/Debt Oriented Schemes - Dynamic Term Fund,13.3119,18-Dec-2026
 111970,Bank of India Mutual Fund,BANK OF INDIA ULTRA SHORT TERM FUND,,INF761K01CW7,Open Ended Schemes,Income/Debt Oriented Schemes - Ultra Short Term Fund,1005.0000,18-Dec-2026
-111971,Bank of India Mutual Fund,BANK OF INDIA LIQUID FUND,,INF761K01CO4,Open Ended Schemes,Debt Scheme - Liquid Fund,1005.0000,19-Dec-2026
+111971,Bank of India Mutual Fund,BANK OF INDIA LIQUID FUND,,INF761K01CO4,Open Ended Schemes,Debt Scheme - Liquid Fund,1005.0000,20-Dec-2026
 111972,ICICI Prudential Mutual Fund,ICICI Prudential Corporate Bond Fund,INF109K01CE7,,Open Ended Schemes,Debt Scheme - Corporate Bond Fund,22.7853,24-Apr-2020
 111976,ICICI Prudential Mutual Fund,ICICI Prudential Corporate Bond Fund,INF109K01CF4,,Open Ended Schemes,Debt Scheme - Corporate Bond Fund,10.0275,24-Apr-2020
 111977,ICICI Prudential Mutual Fund,ICICI Prudential Corporate Bond Fund,INF109K01SE3,INF109K01CG2,Open Ended Schemes,Debt Scheme - Corporate Bond Fund,10.2202,24-Apr-2020
@@ -1269,10 +1269,10 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category,NAV,NAV d
 112153,Canara Robeco Mutual Fund,Canara Robeco Consumption Fund,INF760K01225,INF760K01233,Open Ended Schemes,Equity Schemes - Thematic Fund,46.4700,18-Dec-2026
 112171,Invesco Mutual Fund,Invesco India PSU Equity Fund,INF205K01338,,Open Ended Schemes,Equity Schemes - Thematic Fund,63.92,18-Dec-2026
 112173,Invesco Mutual Fund,Invesco India PSU Equity Fund,INF205K01353,INF205K01346,Open Ended Schemes,Equity Schemes - Thematic Fund,39.16,18-Dec-2026
-112210,Axis Mutual Fund,Axis Liquid Fund,INF846K01412,,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,3182.9747,18-Dec-2026
-112211,Axis Mutual Fund,Axis Liquid Fund,,INF846K01420,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,1001.3998,18-Dec-2026
-112212,Axis Mutual Fund,Axis Liquid Fund,INF846K01438,INF846K01446,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,1002.9847,18-Dec-2026
-112213,Axis Mutual Fund,Axis Liquid Fund,INF846K01453,INF846K01461,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,1005.6065,18-Dec-2026
+112210,Axis Mutual Fund,Axis Liquid Fund,INF846K01412,,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,3184.2220,20-Dec-2026
+112211,Axis Mutual Fund,Axis Liquid Fund,,INF846K01420,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,1001.3998,20-Dec-2026
+112212,Axis Mutual Fund,Axis Liquid Fund,INF846K01438,INF846K01446,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,1003.3777,20-Dec-2026
+112213,Axis Mutual Fund,Axis Liquid Fund,INF846K01453,INF846K01461,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,1006.0006,20-Dec-2026
 112214,Axis Mutual Fund,Axis Ultra Short to Short Term Fund,INF846K01537,,Open Ended Schemes,Income/Debt Oriented Schemes - Ultra Short to Short Term Fund,3367.6318,18-Dec-2026
 112215,Axis Mutual Fund,Axis Ultra Short to Short Term Fund,,INF846K01545,Open Ended Schemes,Income/Debt Oriented Schemes - Ultra Short to Short Term Fund,1013.2016,18-Dec-2026
 112216,Axis Mutual Fund,Axis Ultra Short to Short Term Fund,INF846K01552,INF846K01560,Open Ended Schemes,Income/Debt Oriented Schemes - Ultra Short to Short Term Fund,1011.9957,18-Dec-2026
@@ -1310,14 +1310,14 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category,NAV,NAV d
 112369,Axis Mutual Fund,Axis Short Term Fund,INF846K01677,INF846K01685,Open Ended Schemes,Income/Debt Oriented Schemes - Short Term Fund,10.3987,18-Dec-2026
 112378,Canara Robeco Mutual Fund,Canara Robeco Conservative Hybrid Fund,INF760K01AP7,INF760K01AQ5,Open Ended Schemes,Hybrid Schemes - Conservative Hybrid Fund,13.4912,18-Dec-2026
 112635,UTI Mutual Fund,UTI - Money Market Fund,INF789F01PY6,INF789F01PZ3,Open Ended Schemes,Debt Scheme - Money Market Fund,1108.4565,18-Dec-2026
-112636,Navi Mutual Fund,Navi Liquid Fund,INF959L01GL9,,Open Ended Schemes,Debt Scheme - Liquid Fund,30.8036,19-Dec-2026
-112645,Navi Mutual Fund,Navi Liquid Fund,,INF959L01GM7,Open Ended Schemes,Debt Scheme - Liquid Fund,10.0147,19-Dec-2026
-112646,Navi Mutual Fund,Navi Liquid Fund,INF959L01GP0,INF959L01GQ8,Open Ended Schemes,Debt Scheme - Liquid Fund,10.0133,19-Dec-2026
-112647,Navi Mutual Fund,Navi Liquid Fund,INF959L01GN5,INF959L01GO3,Open Ended Schemes,Debt Scheme - Liquid Fund,10.0501,19-Dec-2026
-112712,Axis Mutual Fund,Axis Liquid Fund,,INF846K01362,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,1000.9559,18-Dec-2026
-112713,Axis Mutual Fund,Axis Liquid Fund,INF846K01354,,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,2893.7077,18-Dec-2026
-112714,Axis Mutual Fund,Axis Liquid Fund,INF846K01396,INF846K01404,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,1004.7631,18-Dec-2026
-112715,Axis Mutual Fund,Axis Liquid Fund,INF846K01370,INF846K01388,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,1001.3725,18-Dec-2026
+112636,Navi Mutual Fund,Navi Liquid Fund,INF959L01GL9,,Open Ended Schemes,Debt Scheme - Liquid Fund,30.809,20-Dec-2026
+112645,Navi Mutual Fund,Navi Liquid Fund,,INF959L01GM7,Open Ended Schemes,Debt Scheme - Liquid Fund,10.0129,20-Dec-2026
+112646,Navi Mutual Fund,Navi Liquid Fund,INF959L01GP0,INF959L01GQ8,Open Ended Schemes,Debt Scheme - Liquid Fund,10.015,20-Dec-2026
+112647,Navi Mutual Fund,Navi Liquid Fund,INF959L01GN5,INF959L01GO3,Open Ended Schemes,Debt Scheme - Liquid Fund,10.0519,20-Dec-2026
+112712,Axis Mutual Fund,Axis Liquid Fund,,INF846K01362,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,1000.9559,20-Dec-2026
+112713,Axis Mutual Fund,Axis Liquid Fund,INF846K01354,,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,2894.7651,20-Dec-2026
+112714,Axis Mutual Fund,Axis Liquid Fund,INF846K01396,INF846K01404,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,1005.1327,20-Dec-2026
+112715,Axis Mutual Fund,Axis Liquid Fund,INF846K01370,INF846K01388,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,1001.7647,20-Dec-2026
 112717,Axis Mutual Fund,Axis Ultra Short to Short Term Fund,INF846K01479,,Open Ended Schemes,Income/Debt Oriented Schemes - Ultra Short to Short Term Fund,3157.3433,18-Dec-2026
 112718,Axis Mutual Fund,Axis Ultra Short to Short Term Fund,INF846K01511,INF846K01529,Open Ended Schemes,Income/Debt Oriented Schemes - Ultra Short to Short Term Fund,1012.5555,18-Dec-2026
 112719,Axis Mutual Fund,Axis Ultra Short to Short Term Fund,INF846K01495,INF846K01503,Open Ended Schemes,Income/Debt Oriented Schemes - Ultra Short to Short Term Fund,1011.9967,18-Dec-2026
@@ -1410,7 +1410,7 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category,NAV,NAV d
 114241,ICICI Prudential Mutual Fund,ICICI Prudential Credit Risk Fund,INF109K01GX8,INF109K01GY6,Open Ended Schemes,Debt Scheme - Credit Risk Fund,10.5892,16-Sep-2022
 114251,Nippon India Mutual Fund,Nippon India Liquid Fund,,,Open Ended Schemes,Debt Scheme - Liquid Fund,1004.4865,20-May-2018
 114252,Nippon India Mutual Fund,Nippon India Liquid Fund,,,Open Ended Schemes,Debt Scheme - Liquid Fund,1013.8310,20-May-2018
-114297,SBI Mutual Fund,SBI OVERNIGHT FUND,,INF200K01LN6,Open Ended Schemes,Debt Scheme - Overnight Fund,1404.1830,18-Dec-2026
+114297,SBI Mutual Fund,SBI OVERNIGHT FUND,,INF200K01LN6,Open Ended Schemes,Debt Scheme - Overnight Fund,1404.6351,20-Dec-2026
 114348,SBI Mutual Fund,SBI Money Market Fund,,INF200KA1K20,Open Ended Schemes,Income/Debt Oriented Schemes - Money Market Fund,14.7341,18-Dec-2026
 114359,Invesco Mutual Fund,Invesco India Ultra Short Term Fund,INF205K01TM0,,Open Ended Schemes,Income/Debt Oriented Schemes - Ultra Short Term Fund,2941.5191,18-Dec-2026
 114360,Invesco Mutual Fund,Invesco India Ultra Short Term Fund,INF205K01TP3,INF205K01TQ1,Open Ended Schemes,Income/Debt Oriented Schemes - Ultra Short Term Fund,1107.9062,18-Dec-2026
@@ -1465,8 +1465,8 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category,NAV,NAV d
 115458,Invesco Mutual Fund,Invesco India Ultra Short to Short Term Fund,INF205K01IG5,INF205K01IF7,Open Ended Schemes,Income/Debt Oriented Schemes - Ultra Short to Short Term Fund,4198.6541,18-Dec-2026
 115464,Tata Mutual Fund,Tata Ultra Short to Short Term Fund,INF277K01MC5,INF277K01ME1,Open Ended Schemes,Income/Debt Oriented Schemes - Ultra Short to Short Term Fund,2710.9680,18-Dec-2026
 115483,UTI Mutual Fund,UTI Ultra Short to Short Term Fund,INF789F01OW3,INF789F01OX1,Open Ended Schemes,Income/Debt Oriented Schemes - Ultra Short to Short Term Fund,1471.9472,18-Dec-2026
-115489,Bandhan Mutual Fund,BANDHAN LIQUID Fund,INF194K01WC1,INF194K01WB3,Open Ended Schemes,Debt Scheme - Liquid Fund,1487.7902,18-Dec-2026
-115505,ICICI Prudential Mutual Fund,ICICI Prudential Liquid Fund -,INF109K01VU3,INF109K01VT5,Open Ended Schemes,Debt Scheme - Liquid Fund,196.4019,18-Dec-2026
+115489,Bandhan Mutual Fund,BANDHAN LIQUID Fund,INF194K01WC1,INF194K01WB3,Open Ended Schemes,Debt Scheme - Liquid Fund,1488.3620,20-Dec-2026
+115505,ICICI Prudential Mutual Fund,ICICI Prudential Liquid Fund -,INF109K01VU3,INF109K01VT5,Open Ended Schemes,Debt Scheme - Liquid Fund,196.4782,20-Dec-2026
 115510,ICICI Prudential Mutual Fund,ICICI Prudential Floating Interest Rates Fund,INF109K01WQ9,INF109K01WP1,Open Ended Schemes,Income/Debt Oriented Schemes - Floating Interest Rates Fund,202.8091,18-Dec-2026
 115511,ICICI Prudential Mutual Fund,ICICI Prudential Ultra Short to Short Term Fund,INF109K01WO4,INF109K01WN6,Open Ended Schemes,Income/Debt Oriented Schemes - Ultra Short to Short Term Fund,198.8174,18-Dec-2026
 115512,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life Nifty 50 ETF,INF209KB19D1,,Open Ended Schemes,Exchange Traded Funds,30.2159,18-Dec-2026
@@ -1660,11 +1660,11 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category,NAV,NAV d
 118321,Canara Robeco Mutual Fund,Canara Robeco Short Term Fund,INF760K01DV9,INF760K01DW7,Open Ended Schemes,Income/Debt Oriented Schemes - Short Term Fund,18.4860,18-Dec-2026
 118322,Canara Robeco Mutual Fund,Canara Robeco Short Term Fund,INF760K01DY3,INF760K01DZ0,Open Ended Schemes,Income/Debt Oriented Schemes - Short Term Fund,17.3092,18-Dec-2026
 118326,Sundaram Mutual Fund,Sundaram Banking and PSU Debt Fund (Formerly Known as Sundaram Banking and PSU Fund),INF903J01LY4,,Open Ended Schemes,Income/Debt Oriented Schemes - Banking and PSU Debt Fund,21.7644,27-Jun-2025
-118363,Bandhan Mutual Fund,BANDHAN LIQUID Fund,INF194K01J02,INF194K01I94,Open Ended Schemes,Debt Scheme - Liquid Fund,1404.8749,18-Dec-2026
-118364,Bandhan Mutual Fund,BANDHAN LIQUID Fund,INF194K01I60,,Open Ended Schemes,Debt Scheme - Liquid Fund,3487.1992,18-Dec-2026
-118365,Bandhan Mutual Fund,BANDHAN LIQUID Fund,INF194K01J36,INF194K01J28,Open Ended Schemes,Debt Scheme - Liquid Fund,1011.2385,18-Dec-2026
-118366,Bandhan Mutual Fund,BANDHAN LIQUID Fund,,INF194K01I78,Open Ended Schemes,Debt Scheme - Liquid Fund,1001.6663,18-Dec-2026
-118367,Bandhan Mutual Fund,BANDHAN LIQUID Fund,INF194KB1JT8,INF194K01J51,Open Ended Schemes,Debt Scheme - Liquid Fund,1008.6836,18-Dec-2026
+118363,Bandhan Mutual Fund,BANDHAN LIQUID Fund,INF194K01J02,INF194K01I94,Open Ended Schemes,Debt Scheme - Liquid Fund,1405.4271,20-Dec-2026
+118364,Bandhan Mutual Fund,BANDHAN LIQUID Fund,INF194K01I60,,Open Ended Schemes,Debt Scheme - Liquid Fund,3488.5700,20-Dec-2026
+118365,Bandhan Mutual Fund,BANDHAN LIQUID Fund,INF194K01J36,INF194K01J28,Open Ended Schemes,Debt Scheme - Liquid Fund,1011.6360,20-Dec-2026
+118366,Bandhan Mutual Fund,BANDHAN LIQUID Fund,,INF194K01I78,Open Ended Schemes,Debt Scheme - Liquid Fund,1001.6663,20-Dec-2026
+118367,Bandhan Mutual Fund,BANDHAN LIQUID Fund,INF194KB1JT8,INF194K01J51,Open Ended Schemes,Debt Scheme - Liquid Fund,1007.5087,20-Dec-2026
 118368,Bandhan Mutual Fund,BANDHAN ULTRA SHORT TO SHORT TERM FUND,,INF194K01J85,Open Ended Schemes,Income/Debt Oriented Schemes - Ultra Short to Short Term Fund,10.1111,18-Dec-2026
 118369,Bandhan Mutual Fund,BANDHAN ULTRA SHORT TO SHORT TERM FUND,INF194K01K58,INF194K01K66,Open Ended Schemes,Income/Debt Oriented Schemes - Ultra Short to Short Term Fund,11.2504,18-Dec-2026
 118370,Bandhan Mutual Fund,BANDHAN ULTRA SHORT TO SHORT TERM FUND,INF194K01K82,INF194K01K90,Open Ended Schemes,Income/Debt Oriented Schemes - Ultra Short to Short Term Fund,14.1196,18-Dec-2026
@@ -1801,9 +1801,9 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category,NAV,NAV d
 118574,Franklin Templeton Mutual Fund,Franklin India Conservative Hybrid Fund,INF090I01GF1,,Open Ended Schemes,Hybrid Scheme - Conservative Hybrid Fund,104.8976,18-Dec-2026
 118575,Franklin Templeton Mutual Fund,Franklin India Conservative Hybrid Fund,INF090I01GG9,INF090I01GH7,Open Ended Schemes,Hybrid Scheme - Conservative Hybrid Fund,14.2734,18-Dec-2026
 118576,Franklin Templeton Mutual Fund,Franklin India Conservative Hybrid Fund,INF090I01GI5,INF090I01GJ3,Open Ended Schemes,Hybrid Scheme - Conservative Hybrid Fund,13.6093,18-Dec-2026
-118577,Franklin Templeton Mutual Fund,Franklin India Liquid Fund,INF090I01JV2,,Open Ended Schemes,Debt Scheme - Liquid Fund,4344.8135,18-Dec-2026
-118578,Franklin Templeton Mutual Fund,Franklin India Liquid Fund,INF090I01JW0,,Open Ended Schemes,Debt Scheme - Liquid Fund,1002.7792,18-Dec-2026
-118579,Franklin Templeton Mutual Fund,Franklin India Liquid Fund,INF090I01JX8,INF090I01JY6,Open Ended Schemes,Debt Scheme - Liquid Fund,1023.1043,18-Dec-2026
+118577,Franklin Templeton Mutual Fund,Franklin India Liquid Fund,INF090I01JV2,,Open Ended Schemes,Debt Scheme - Liquid Fund,4346.5867,20-Dec-2026
+118578,Franklin Templeton Mutual Fund,Franklin India Liquid Fund,INF090I01JW0,,Open Ended Schemes,Debt Scheme - Liquid Fund,1002.7792,20-Dec-2026
+118579,Franklin Templeton Mutual Fund,Franklin India Liquid Fund,INF090I01JX8,INF090I01JY6,Open Ended Schemes,Debt Scheme - Liquid Fund,1021.9698,20-Dec-2026
 118580,Franklin Templeton Mutual Fund,Franklin India NSE Nifty 50 Index Fund,INF090I01GQ8,INF090I01GR6,Open Ended Schemes,Other Scheme - Index Funds,191.9472,18-Dec-2026
 118581,Franklin Templeton Mutual Fund,Franklin India NSE Nifty 50 Index Fund,INF090I01GS4,,Open Ended Schemes,Other Scheme - Index Funds,220.3432,18-Dec-2026
 118585,Nippon India Mutual Fund,Nippon India Arbitrage Fund,INF204K01XZ7,,Open Ended Schemes,Hybrid Scheme - Arbitrage Fund,31.4443,18-Dec-2026
@@ -1933,10 +1933,10 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category,NAV,NAV d
 118842,Mirae Asset Mutual Fund,Mirae Asset Ultra Short to Short Term Fund,INF769K01BQ4,INF769K01BU6,Open Ended Schemes,Income/Debt Oriented Schemes - Ultra Short to Short Term Fund,1010.2129,18-Dec-2026
 118843,Mirae Asset Mutual Fund,Mirae Asset Ultra Short to Short Term Fund,,INF769K01BR2,Open Ended Schemes,Income/Debt Oriented Schemes - Ultra Short to Short Term Fund,1208.9337,18-Dec-2026
 118844,Mirae Asset Mutual Fund,Mirae Asset Ultra Short to Short Term Fund,,INF769K01BS0,Open Ended Schemes,Income/Debt Oriented Schemes - Ultra Short to Short Term Fund,1454.9096,18-Dec-2026
-118859,Mirae Asset Mutual Fund,Mirae Asset Liquid Fund,INF769K01CM1,,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,3048.9312,18-Dec-2026
-118860,Mirae Asset Mutual Fund,Mirae Asset Liquid Fund,INF769K01CN9,INF769K01CQ2,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,1139.6172,18-Dec-2026
-118861,Mirae Asset Mutual Fund,Mirae Asset Liquid Fund,,INF769K01CO7,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,1075.8332,18-Dec-2026
-118862,Mirae Asset Mutual Fund,Mirae Asset Liquid Fund,INF769K01PD2,INF769K01CP4,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,1216.7320,18-Dec-2026
+118859,Mirae Asset Mutual Fund,Mirae Asset Liquid Fund,INF769K01CM1,,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,3050.1401,20-Dec-2026
+118860,Mirae Asset Mutual Fund,Mirae Asset Liquid Fund,INF769K01CN9,INF769K01CQ2,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,1140.0690,20-Dec-2026
+118861,Mirae Asset Mutual Fund,Mirae Asset Liquid Fund,,INF769K01CO7,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,1075.8332,20-Dec-2026
+118862,Mirae Asset Mutual Fund,Mirae Asset Liquid Fund,INF769K01PD2,INF769K01CP4,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,1217.2144,20-Dec-2026
 118866,Taurus Mutual Fund,Taurus ELSS Tax Saver Fund,INF044D01CG6,INF044D01AA3,Open Ended Schemes,Equity Scheme - ELSS,217.90,18-Dec-2026
 118867,Taurus Mutual Fund,Taurus ELSS Tax Saver Fund,INF044D01CH4,INF044D01CI2,Open Ended Schemes,Equity Scheme - ELSS,100.43,18-Dec-2026
 118868,Taurus Mutual Fund,Taurus Banking & Financial Services Fund,INF044D01CN2,,Open Ended Schemes,Equity Scheme - Sectoral/ Thematic,64.24,18-Dec-2026
@@ -2033,10 +2033,10 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category,NAV,NAV d
 119085,DSP Mutual Fund,DSP Credit Risk Fund,INF740K01OX4,INF740K01OY2,Open Ended Schemes,Debt Scheme - Credit Risk Fund,11.6596,18-Dec-2026
 119086,DSP Mutual Fund,DSP Credit Risk Fund,INF740KA1NY0,INF740KA1NZ7,Open Ended Schemes,Debt Scheme - Credit Risk Fund,11.1235,18-Dec-2026
 119087,DSP Mutual Fund,DSP Credit Risk Fund,,INF740KA1NX2,Open Ended Schemes,Debt Scheme - Credit Risk Fund,11.1197,18-Dec-2026
-119088,HDFC Mutual Fund,HDFC Liquid Fund,,,Open Ended Schemes,Debt Scheme - Liquid Fund,1031.9569,18-Dec-2026
-119089,HDFC Mutual Fund,HDFC Liquid Fund,,INF179KB1HV7,Open Ended Schemes,Debt Scheme - Liquid Fund,1019.82,18-Dec-2026
-119090,HDFC Mutual Fund,HDFC Liquid Fund,INF179KB1HO2,INF179KB1HQ7,Open Ended Schemes,Debt Scheme - Liquid Fund,1029.9569,18-Dec-2026
-119091,HDFC Mutual Fund,HDFC Liquid Fund,INF179KB1HP9,,Open Ended Schemes,Debt Scheme - Liquid Fund,5671.6888,19-Dec-2026
+119088,HDFC Mutual Fund,HDFC Liquid Fund,,,Open Ended Schemes,Debt Scheme - Liquid Fund,1032.3545,20-Dec-2026
+119089,HDFC Mutual Fund,HDFC Liquid Fund,,INF179KB1HV7,Open Ended Schemes,Debt Scheme - Liquid Fund,1019.82,20-Dec-2026
+119090,HDFC Mutual Fund,HDFC Liquid Fund,INF179KB1HO2,INF179KB1HQ7,Open Ended Schemes,Debt Scheme - Liquid Fund,1030.3536,20-Dec-2026
+119091,HDFC Mutual Fund,HDFC Liquid Fund,INF179KB1HP9,,Open Ended Schemes,Debt Scheme - Liquid Fund,5672.7814,20-Dec-2026
 119092,HDFC Mutual Fund,HDFC Money Market Fund,INF179KB1HU9,,Open Ended Schemes,Debt Scheme - Money Market Fund,6402.4197,18-Dec-2026
 119093,HDFC Mutual Fund,HDFC Money Market Fund,,INF179KB1HZ8,Open Ended Schemes,Debt Scheme - Money Market Fund,1063.64,18-Dec-2026
 119094,HDFC Mutual Fund,HDFC Money Market Fund,INF179KB1IA9,INF179KB1IB7,Open Ended Schemes,Debt Scheme - Money Market Fund,1063.4657,18-Dec-2026
@@ -2050,16 +2050,16 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category,NAV,NAV d
 119106,DSP Mutual Fund,DSP Money Market Fund,INF740K01NU2,,Open Ended Schemes,Income/Debt Oriented Schemes - Money Market Fund,59.5579,18-Dec-2026
 119107,DSP Mutual Fund,DSP Money Market Fund,INF740K01NT4,INF740K01NW8,Open Ended Schemes,Income/Debt Oriented Schemes - Money Market Fund,11.0971,18-Dec-2026
 119108,DSP Mutual Fund,DSP Money Market Fund,INF740K01NV0,INF740K01NX6,Open Ended Schemes,Income/Debt Oriented Schemes - Money Market Fund,12.4312,18-Dec-2026
-119109,HDFC Mutual Fund,HDFC Overnight Fund,,INF179KB1HY1,Open Ended Schemes,Debt Scheme - Overnight Fund,1042.66,18-Dec-2026
-119110,HDFC Mutual Fund,HDFC Overnight Fund,INF179KB1HT1,,Open Ended Schemes,Debt Scheme - Overnight Fund,4144.6884,19-Dec-2026
+119109,HDFC Mutual Fund,HDFC Overnight Fund,,INF179KB1HY1,Open Ended Schemes,Debt Scheme - Overnight Fund,1042.66,20-Dec-2026
+119110,HDFC Mutual Fund,HDFC Overnight Fund,INF179KB1HT1,,Open Ended Schemes,Debt Scheme - Overnight Fund,4145.3722,20-Dec-2026
 119115,HDFC Mutual Fund,HDFC Gilt Fund,INF179K01VR2,INF179K01VT8,Open Ended Schemes,Debt Scheme - Gilt Fund,13.0442,18-Dec-2026
 119116,HDFC Mutual Fund,HDFC Gilt Fund,INF179K01VS0,,Open Ended Schemes,Debt Scheme - Gilt Fund,60.7279,18-Dec-2026
 119118,HDFC Mutual Fund,HDFC Conservative Hybrid Fund,INF179K01XE6,,Open Ended Schemes,Hybrid Schemes - Conservative Hybrid Fund,91.329,18-Dec-2026
 119119,HDFC Mutual Fund,HDFC Conservative Hybrid Fund,INF179K01XF3,INF179K01XG1,Open Ended Schemes,Hybrid Schemes - Conservative Hybrid Fund,14.9764,18-Dec-2026
 119120,HDFC Mutual Fund,HDFC Conservative Hybrid Fund,INF179K01XH9,INF179K01XI7,Open Ended Schemes,Hybrid Schemes - Conservative Hybrid Fund,15.9869,18-Dec-2026
-119123,DSP Mutual Fund,DSP Liquid Fund,INF740KA1OC4,INF740KA1OD2,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,1001.8540,19-Dec-2026
-119124,DSP Mutual Fund,DSP Liquid Fund,,INF740KA1OB6,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,1001.6649,19-Dec-2026
-119125,DSP Mutual Fund,DSP Liquid Fund,INF740K01QL4,,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,4132.9038,19-Dec-2026
+119123,DSP Mutual Fund,DSP Liquid Fund,INF740KA1OC4,INF740KA1OD2,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,1002.0528,20-Dec-2026
+119124,DSP Mutual Fund,DSP Liquid Fund,,INF740KA1OB6,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,1001.4663,20-Dec-2026
+119125,DSP Mutual Fund,DSP Liquid Fund,INF740K01QL4,,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,4133.7239,20-Dec-2026
 119126,Tata Mutual Fund,Tata Medium Term Fund,INF277K01PG9,INF277K01PH7,Open Ended Schemes,Debt Scheme - Medium Duration Fund,15.2302,23-Sep-2022
 119127,Tata Mutual Fund,Tata Medium Term Fund,INF277K01PI5,,Open Ended Schemes,Debt Scheme - Medium Duration Fund,32.7645,23-Sep-2022
 119128,HDFC Mutual Fund,HDFC Equity Savings Fund,INF179K01XT4,,Open Ended Schemes,Hybrid Scheme - Equity Savings,79.737,18-Dec-2026
@@ -2076,10 +2076,10 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category,NAV,NAV d
 119139,Groww Mutual Fund,Groww Liquid Fund,INF666M01519,INF666M01493,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,1033.2666,20-Dec-2026
 119159,Tata Mutual Fund,Tata Large Cap Fund,INF277K01QX2,INF277K01QY0,Open Ended Schemes,Equity Scheme - Large Cap Fund,132.5170,18-Dec-2026
 119160,Tata Mutual Fund,Tata Large Cap Fund,INF277K01QZ7,,Open Ended Schemes,Equity Scheme - Large Cap Fund,624.7251,18-Dec-2026
-119161,Navi Mutual Fund,Navi Liquid Fund,INF959L01GG9,INF959L01GH7,Open Ended Schemes,Debt Scheme - Liquid Fund,10.0506,19-Dec-2026
-119162,Navi Mutual Fund,Navi Liquid Fund,INF959L01GI5,INF959L01GJ3,Open Ended Schemes,Debt Scheme - Liquid Fund,10.0129,19-Dec-2026
-119163,Navi Mutual Fund,Navi Liquid Fund,,INF959L01GK1,Open Ended Schemes,Debt Scheme - Liquid Fund,10.0147,19-Dec-2026
-119164,Navi Mutual Fund,Navi Liquid Fund,INF959L01GF1,,Open Ended Schemes,Debt Scheme - Liquid Fund,31.1026,19-Dec-2026
+119161,Navi Mutual Fund,Navi Liquid Fund,INF959L01GG9,INF959L01GH7,Open Ended Schemes,Debt Scheme - Liquid Fund,10.0524,20-Dec-2026
+119162,Navi Mutual Fund,Navi Liquid Fund,INF959L01GI5,INF959L01GJ3,Open Ended Schemes,Debt Scheme - Liquid Fund,10.0147,20-Dec-2026
+119163,Navi Mutual Fund,Navi Liquid Fund,,INF959L01GK1,Open Ended Schemes,Debt Scheme - Liquid Fund,10.0129,20-Dec-2026
+119164,Navi Mutual Fund,Navi Liquid Fund,INF959L01GF1,,Open Ended Schemes,Debt Scheme - Liquid Fund,31.1082,20-Dec-2026
 119171,Tata Mutual Fund,Tata Ethical Fund,INF277K01NE9,INF277K01NF6,Open Ended Schemes,Equity Scheme - Sectoral/ Thematic,230.7687,18-Dec-2026
 119172,Tata Mutual Fund,Tata Ethical Fund,INF277K01NG4,,Open Ended Schemes,Equity Scheme - Sectoral/ Thematic,431.5952,18-Dec-2026
 119177,Tata Mutual Fund,Tata Mid Cap Fund,INF277K01PW6,INF277K01PX4,Open Ended Schemes,Equity Scheme - Mid Cap Fund,175.2386,18-Dec-2026
@@ -2157,9 +2157,9 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category,NAV,NAV d
 119363,Bank of India Mutual Fund,BANK OF INDIA MANUFACTURING & INFRASTRUCTURE FUND,INF761K01694,INF761K01686,Open Ended Schemes,Equity Scheme - Sectoral/ Thematic,76.66,18-Dec-2026
 119364,Bank of India Mutual Fund,BANK OF INDIA MANUFACTURING & INFRASTRUCTURE FUND,INF761K01702,,Open Ended Schemes,Equity Scheme - Sectoral/ Thematic,81.25,18-Dec-2026
 119365,Bank of India Mutual Fund,BANK OF INDIA MANUFACTURING & INFRASTRUCTURE FUND,INF761K01728,INF761K01710,Open Ended Schemes,Equity Scheme - Sectoral/ Thematic,79.86,18-Dec-2026
-119368,Bank of India Mutual Fund,BANK OF INDIA LIQUID FUND,,INF761K01CL0,Open Ended Schemes,Debt Scheme - Liquid Fund,1005.0000,19-Dec-2026
-119369,Bank of India Mutual Fund,BANK OF INDIA LIQUID FUND,INF761K01785,,Open Ended Schemes,Debt Scheme - Liquid Fund,3327.9957,19-Dec-2026
-119370,Bank of India Mutual Fund,BANK OF INDIA LIQUID FUND,,INF761K01CM8,Open Ended Schemes,Debt Scheme - Liquid Fund,1006.1063,19-Dec-2026
+119368,Bank of India Mutual Fund,BANK OF INDIA LIQUID FUND,,INF761K01CL0,Open Ended Schemes,Debt Scheme - Liquid Fund,1005.0000,20-Dec-2026
+119369,Bank of India Mutual Fund,BANK OF INDIA LIQUID FUND,INF761K01785,,Open Ended Schemes,Debt Scheme - Liquid Fund,3328.6593,20-Dec-2026
+119370,Bank of India Mutual Fund,BANK OF INDIA LIQUID FUND,,INF761K01CM8,Open Ended Schemes,Debt Scheme - Liquid Fund,1006.3070,20-Dec-2026
 119379,Bank of India Mutual Fund,BANK OF INDIA ULTRA SHORT TERM FUND,INF761K01892,,Open Ended Schemes,Income/Debt Oriented Schemes - Ultra Short Term Fund,3581.1718,18-Dec-2026
 119380,Bank of India Mutual Fund,BANK OF INDIA ULTRA SHORT TERM FUND,,INF761K01CT3,Open Ended Schemes,Income/Debt Oriented Schemes - Ultra Short Term Fund,1005.0000,18-Dec-2026
 119381,Bank of India Mutual Fund,BANK OF INDIA ULTRA SHORT TERM FUND,,INF761K01CU1,Open Ended Schemes,Income/Debt Oriented Schemes - Ultra Short Term Fund,1005.9645,18-Dec-2026
@@ -2225,10 +2225,10 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category,NAV,NAV d
 119565,Sundaram Mutual Fund,Sundaram Large and Midcap Fund,INF903J01PP3,INF903J01PQ1,Open Ended Schemes,Equity Scheme - Large & Mid Cap Fund,33.3239,18-Dec-2026
 119566,Sundaram Mutual Fund,Sundaram Large and Midcap Fund,INF903J01PR9,,Open Ended Schemes,Equity Scheme - Large & Mid Cap Fund,103.7375,18-Dec-2026
 119567,SBI Mutual Fund,SBI Arbitrage Fund,INF200K01QS4,INF200K01QT2,Open Ended Schemes,Hybrid Schemes - Arbitrage Fund,21.2652,18-Dec-2026
-119568,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life Liquid Fund,INF209K01VA3,,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,466.8591,18-Dec-2026
-119569,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life Liquid Fund,INF209K01UZ2,,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,100.1950,18-Dec-2026
-119570,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life Liquid Fund,INF209K01VC9,,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,100.2250,18-Dec-2026
-119571,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life Liquid Fund,INF209K01VD7,,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,140.4050,18-Dec-2026
+119568,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life Liquid Fund,INF209K01VA3,,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,467.0467,20-Dec-2026
+119569,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life Liquid Fund,INF209K01UZ2,,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,100.1950,20-Dec-2026
+119570,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life Liquid Fund,INF209K01VC9,,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,100.2653,20-Dec-2026
+119571,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life Liquid Fund,INF209K01VD7,,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,140.4615,20-Dec-2026
 119574,SBI Mutual Fund,SBI Arbitrage Fund,INF200K01QU0,,Open Ended Schemes,Hybrid Schemes - Arbitrage Fund,39.3572,18-Dec-2026
 119581,Sundaram Mutual Fund,Sundaram Mid Cap Fund,INF903J01MJ3,,Open Ended Schemes,Equity Scheme - Mid Cap Fund,1641.2081,18-Dec-2026
 119582,Sundaram Mutual Fund,Sundaram Mid Cap Fund,INF903J01MH7,INF903J01MI5,Open Ended Schemes,Equity Scheme - Mid Cap Fund,71.8747,18-Dec-2026
@@ -2320,8 +2320,8 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category,NAV,NAV d
 119757,Kotak Mahindra Mutual Fund,Kotak Gilt Fund,INF174K01KM7,,Open Ended Schemes,Income/Debt Oriented Schemes - Gilt Fund,115.5687,18-Dec-2026
 119758,Kotak Mahindra Mutual Fund,Kotak Gilt Fund,INF174K01KF1,,Open Ended Schemes,Income/Debt Oriented Schemes - Gilt Fund,24.8294,18-Dec-2026
 119759,Kotak Mahindra Mutual Fund,Kotak Gilt Fund,INF174K01KE4,,Open Ended Schemes,Income/Debt Oriented Schemes - Gilt Fund,112.8344,18-Dec-2026
-119764,Kotak Mahindra Mutual Fund,Kotak Liquid Fund,,INF174K01NH1,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,1222.81,18-Dec-2026
-119766,Kotak Mahindra Mutual Fund,Kotak Liquid Fund,INF174K01NE8,,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,5835.489,18-Dec-2026
+119764,Kotak Mahindra Mutual Fund,Kotak Liquid Fund,,INF174K01NH1,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,1222.81,20-Dec-2026
+119766,Kotak Mahindra Mutual Fund,Kotak Liquid Fund,INF174K01NE8,,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,5837.8206,20-Dec-2026
 119767,Kotak Mahindra Mutual Fund,Kotak Aggressive Hybrid Fund,INF174K01LL7,INF174K01LM5,Open Ended Schemes,Hybrid Scheme - Aggressive Hybrid Fund,48.953,18-Dec-2026
 119768,Kotak Mahindra Mutual Fund,Kotak Contra Fund,INF174K01LA0,INF174K01LB8,Open Ended Schemes,Equity Scheme - Contra Fund,67.125,18-Dec-2026
 119769,Kotak Mahindra Mutual Fund,Kotak Contra Fund,INF174K01KZ9,,Open Ended Schemes,Equity Scheme - Contra Fund,188.635,18-Dec-2026
@@ -2345,10 +2345,10 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category,NAV,NAV d
 119792,SBI Mutual Fund,SBI CREDIT RISK FUND,,INF200K01SS0,Open Ended Schemes,Debt Scheme - Credit Risk Fund,17.3721,18-Dec-2026
 119793,SBI Mutual Fund,SBI CREDIT RISK FUND,INF200K01ST8,INF200K01SU6,Open Ended Schemes,Debt Scheme - Credit Risk Fund,25.4771,18-Dec-2026
 119798,SBI Mutual Fund,SBI CREDIT RISK FUND,INF200K01SV4,,Open Ended Schemes,Debt Scheme - Credit Risk Fund,54.7473,18-Dec-2026
-119799,SBI Mutual Fund,SBI LIQUID FUND,INF200K01UU2,INF200K01UV0,Open Ended Schemes,Debt Scheme - Liquid Fund,1385.4972,18-Dec-2026
-119800,SBI Mutual Fund,SBI LIQUID FUND,INF200K01UT4,,Open Ended Schemes,Debt Scheme - Liquid Fund,4514.8492,18-Dec-2026
-119804,SBI Mutual Fund,SBI LIQUID FUND,INF200K01UR8,INF200K01US6,Open Ended Schemes,Debt Scheme - Liquid Fund,1474.3255,18-Dec-2026
-119805,SBI Mutual Fund,SBI LIQUID FUND,,INF200K01UQ0,Open Ended Schemes,Debt Scheme - Liquid Fund,1144.0484,18-Dec-2026
+119799,SBI Mutual Fund,SBI LIQUID FUND,INF200K01UU2,INF200K01UV0,Open Ended Schemes,Debt Scheme - Liquid Fund,1386.0361,20-Dec-2026
+119800,SBI Mutual Fund,SBI LIQUID FUND,INF200K01UT4,,Open Ended Schemes,Debt Scheme - Liquid Fund,4516.6049,20-Dec-2026
+119804,SBI Mutual Fund,SBI LIQUID FUND,INF200K01UR8,INF200K01US6,Open Ended Schemes,Debt Scheme - Liquid Fund,1474.8988,20-Dec-2026
+119805,SBI Mutual Fund,SBI LIQUID FUND,,INF200K01UQ0,Open Ended Schemes,Debt Scheme - Liquid Fund,1144.0484,20-Dec-2026
 119810,SBI Mutual Fund,SBI Ultra Short to Short Term Fund,,INF200K01VJ3,Open Ended Schemes,Income/Debt Oriented Schemes - Ultra Short to Short Term Fund,1526.2055,18-Dec-2026
 119811,SBI Mutual Fund,SBI Ultra Short to Short Term Fund,INF200K01VK1,INF200K01VL9,Open Ended Schemes,Income/Debt Oriented Schemes - Ultra Short to Short Term Fund,1552.8862,18-Dec-2026
 119812,SBI Mutual Fund,SBI Ultra Short to Short Term Fund,INF200K01VM7,,Open Ended Schemes,Income/Debt Oriented Schemes - Ultra Short to Short Term Fund,3959.1489,18-Dec-2026
@@ -2368,9 +2368,9 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category,NAV,NAV d
 119827,SBI Mutual Fund,SBI NIFTY INDEX FUND,INF200K01TE8,,Open Ended Schemes,Other Scheme - Index Funds,240.7792,18-Dec-2026
 119828,SBI Mutual Fund,SBI ULTRA SHORT TERM FUND,INF200K01TF5,,Open Ended Schemes,Income/Debt Oriented Schemes - Ultra Short Term Fund,6663.3347,18-Dec-2026
 119829,SBI Mutual Fund,SBI ULTRA SHORT TERM FUND,INF200K01TH1,INF200K01TI9,Open Ended Schemes,Income/Debt Oriented Schemes - Ultra Short Term Fund,1272.5903,18-Dec-2026
-119831,SBI Mutual Fund,SBI OVERNIGHT FUND,,INF200K01TJ7,Open Ended Schemes,Debt Scheme - Overnight Fund,1410.9818,18-Dec-2026
-119832,SBI Mutual Fund,SBI OVERNIGHT FUND,INF200K01TL3,INF200K01TM1,Open Ended Schemes,Debt Scheme - Overnight Fund,1440.8148,18-Dec-2026
-119833,SBI Mutual Fund,SBI OVERNIGHT FUND,INF200K01TK5,,Open Ended Schemes,Debt Scheme - Overnight Fund,4545.8705,18-Dec-2026
+119831,SBI Mutual Fund,SBI OVERNIGHT FUND,,INF200K01TJ7,Open Ended Schemes,Debt Scheme - Overnight Fund,1411.4406,20-Dec-2026
+119832,SBI Mutual Fund,SBI OVERNIGHT FUND,INF200K01TL3,INF200K01TM1,Open Ended Schemes,Debt Scheme - Overnight Fund,1441.2834,20-Dec-2026
+119833,SBI Mutual Fund,SBI OVERNIGHT FUND,INF200K01TK5,,Open Ended Schemes,Debt Scheme - Overnight Fund,4547.3488,20-Dec-2026
 119834,SBI Mutual Fund,SBI FOCUSED FUND,INF200K01RH5,INF200K01RI3,Open Ended Schemes,Equity Scheme - Focused Fund,112.8934,18-Dec-2026
 119835,SBI Mutual Fund,SBI CONTRA FUND,INF200K01RA0,,Open Ended Schemes,Equity Scheme - Contra Fund,425.6073,18-Dec-2026
 119836,SBI Mutual Fund,SBI CONSERVATIVE HYBRID FUND,INF200K01TV2,INF200K01TW0,Open Ended Schemes,Hybrid Scheme - Conservative Hybrid Fund,25.9653,18-Dec-2026
@@ -2432,12 +2432,12 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category,NAV,NAV d
 120185,ICICI Prudential Mutual Fund,ICICI Prudential US Bluechip Equity Fund,INF109K01Z55,INF109K01Z63,Open Ended Schemes,Equity Scheme - Sectoral/ Thematic,89.43,18-Dec-2026
 120186,ICICI Prudential Mutual Fund,ICICI Prudential US Bluechip Equity Fund,INF109K01Z71,,Open Ended Schemes,Equity Scheme - Sectoral/ Thematic,89.43,18-Dec-2026
 120187,ICICI Prudential Mutual Fund,ICICI Prudential Liquid Fund -,INF109K01Q56,INF109K01Q64,Open Ended Schemes,Debt Scheme - Liquid Fund,106.7325,16-Sep-2022
-120188,ICICI Prudential Mutual Fund,ICICI Prudential Liquid Fund -,,INF109K01Q15,Open Ended Schemes,Debt Scheme - Liquid Fund,100.1082,18-Dec-2026
+120188,ICICI Prudential Mutual Fund,ICICI Prudential Liquid Fund -,,INF109K01Q15,Open Ended Schemes,Debt Scheme - Liquid Fund,100.1082,20-Dec-2026
 120189,ICICI Prudential Mutual Fund,ICICI Prudential Liquid Fund -,INF109K01R06,,Open Ended Schemes,Debt Scheme - Liquid Fund,100.4287,16-Sep-2022
-120190,ICICI Prudential Mutual Fund,ICICI Prudential Liquid Fund -,INF109K01Q98,,Open Ended Schemes,Debt Scheme - Liquid Fund,100.2747,18-Dec-2026
-120191,ICICI Prudential Mutual Fund,ICICI Prudential Liquid Fund -,INF109K01Q31,INF109K01Q23,Open Ended Schemes,Debt Scheme - Liquid Fund,198.1994,18-Dec-2026
+120190,ICICI Prudential Mutual Fund,ICICI Prudential Liquid Fund -,INF109K01Q98,,Open Ended Schemes,Debt Scheme - Liquid Fund,100.3141,20-Dec-2026
+120191,ICICI Prudential Mutual Fund,ICICI Prudential Liquid Fund -,INF109K01Q31,INF109K01Q23,Open Ended Schemes,Debt Scheme - Liquid Fund,198.2774,20-Dec-2026
 120196,ICICI Prudential Mutual Fund,ICICI Prudential Liquid Fund -,INF109K01Q72,INF109K01Q80,Open Ended Schemes,Debt Scheme - Liquid Fund,102.2043,16-Sep-2022
-120197,ICICI Prudential Mutual Fund,ICICI Prudential Liquid Fund -,INF109K01Q49,,Open Ended Schemes,Debt Scheme - Liquid Fund,427.3396,18-Dec-2026
+120197,ICICI Prudential Mutual Fund,ICICI Prudential Liquid Fund -,INF109K01Q49,,Open Ended Schemes,Debt Scheme - Liquid Fund,427.5079,20-Dec-2026
 120198,ICICI Prudential Mutual Fund,ICICI Prudential Liquid Fund -,INF109K01P99,INF109K01Q07,Open Ended Schemes,Debt Scheme - Liquid Fund,103.9850,16-Sep-2022
 120209,ICICI Prudential Mutual Fund,ICICI Prudential Money Market Fund,,INF109K01R22,Open Ended Schemes,Debt Scheme - Money Market Fund,100.1435,18-Dec-2026
 120210,ICICI Prudential Mutual Fund,ICICI Prudential Money Market Fund,INF109K01R55,,Open Ended Schemes,Debt Scheme - Money Market Fund,101.3351,16-Sep-2022
@@ -2517,10 +2517,10 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category,NAV,NAV d
 120381,ICICI Prudential Mutual Fund,ICICI Prudential Mid Cap Fund,INF109K011N7,,Open Ended Schemes,Equity Schemes - Mid Cap Fund,383.72,18-Dec-2026
 120384,Invesco Mutual Fund,Invesco India Financial Services Fund,INF205K01KW8,INF205K01KX6,Open Ended Schemes,Equity Schemes - Sectoral Fund,95.81,18-Dec-2026
 120385,Invesco Mutual Fund,Invesco India Financial Services Fund,INF205K01KY4,,Open Ended Schemes,Equity Schemes - Sectoral Fund,186.15,18-Dec-2026
-120388,Axis Mutual Fund,Axis Liquid Fund,,INF846K01DA0,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,1000.9560,18-Dec-2026
-120389,Axis Mutual Fund,Axis Liquid Fund,INF846K01CX4,,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,3214.8161,18-Dec-2026
-120390,Axis Mutual Fund,Axis Liquid Fund,INF846K01DB8,INF846K01DC6,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,1002.9964,18-Dec-2026
-120391,Axis Mutual Fund,Axis Liquid Fund,INF846K01CY2,INF846K01CZ9,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,1005.0807,18-Dec-2026
+120388,Axis Mutual Fund,Axis Liquid Fund,,INF846K01DA0,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,1000.9560,20-Dec-2026
+120389,Axis Mutual Fund,Axis Liquid Fund,INF846K01CX4,,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,3216.0946,20-Dec-2026
+120390,Axis Mutual Fund,Axis Liquid Fund,INF846K01DB8,INF846K01DC6,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,1003.3952,20-Dec-2026
+120391,Axis Mutual Fund,Axis Liquid Fund,INF846K01CY2,INF846K01CZ9,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,1005.4804,20-Dec-2026
 120392,Invesco Mutual Fund,Invesco India Large Cap Fund,INF205K01LB0,,Open Ended Schemes,Equity Schemes - Large Cap Fund,95.12,18-Dec-2026
 120393,Invesco Mutual Fund,Invesco India Large Cap Fund,INF205K01KZ1,INF205K01LA2,Open Ended Schemes,Equity Schemes - Large Cap Fund,38.6,18-Dec-2026
 120394,Invesco Mutual Fund,Invesco India PSU Equity Fund,INF205K01NE0,INF205K01NF7,Open Ended Schemes,Equity Schemes - Thematic Fund,48.89,18-Dec-2026
@@ -2633,10 +2633,10 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category,NAV,NAV d
 120524,Axis Mutual Fund,Axis Multi Asset Allocation Fund,INF846K01EV4,,Open Ended Schemes,Hybrid Schemes - Multi Asset Allocation Fund,53.9659,18-Dec-2026
 120530,Invesco Mutual Fund,Invesco India Gold ETF Fund of Fund,INF205K01NH3,INF205K01NI1,Open Ended Schemes,Fund of Funds Scheme,36.1818,18-Dec-2026
 120531,Invesco Mutual Fund,Invesco India Gold ETF Fund of Fund,INF205K01NJ9,,Open Ended Schemes,Fund of Funds Scheme,36.2373,18-Dec-2026
-120534,Invesco Mutual Fund,Invesco India Liquid Fund,,INF205K01ME2,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,1005.8604,19-Dec-2026
-120535,Invesco Mutual Fund,Invesco India Liquid Fund,INF205KA1BE5,INF205K01MI3,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,1073.5575,19-Dec-2026
-120536,Invesco Mutual Fund,Invesco India Liquid Fund,INF205K01MG7,INF205K01MH5,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,1086.8064,19-Dec-2026
-120537,Invesco Mutual Fund,Invesco India Liquid Fund,INF205K01MF9,,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,3965.4383,19-Dec-2026
+120534,Invesco Mutual Fund,Invesco India Liquid Fund,,INF205K01ME2,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,1005.8604,20-Dec-2026
+120535,Invesco Mutual Fund,Invesco India Liquid Fund,INF205KA1BE5,INF205K01MI3,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,1073.7712,20-Dec-2026
+120536,Invesco Mutual Fund,Invesco India Liquid Fund,INF205K01MG7,INF205K01MH5,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,1087.0228,20-Dec-2026
+120537,Invesco Mutual Fund,Invesco India Liquid Fund,INF205K01MF9,,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,3966.2278,20-Dec-2026
 120538,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life Digital India Fund,INF209K01P49,INF209K01VE5,Open Ended Schemes,Equity Scheme - Sectoral/ Thematic,52.20,18-Dec-2026
 120539,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life Digital India Fund,INF209K01VF2,,Open Ended Schemes,Equity Scheme - Sectoral/ Thematic,187.16,18-Dec-2026
 120541,Invesco Mutual Fund,Invesco India Ultra Short Term Fund,INF205K01TH0,,Open Ended Schemes,Income/Debt Oriented Schemes - Ultra Short Term Fund,3163.4701,18-Dec-2026
@@ -2866,10 +2866,10 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category,NAV,NAV d
 120833,quant Mutual Fund,Quant Infrastructure Fund,INF966L01721,,Open Ended Schemes,Equity Scheme - Sectoral/ Thematic,42.2477,18-Dec-2026
 120834,quant Mutual Fund,Quant Focused Fund,INF966L01853,,Open Ended Schemes,Equity Scheme - Focused Fund,102.7662,18-Dec-2026
 120835,quant Mutual Fund,Quant Focused Fund,INF966L01838,INF966L01846,Open Ended Schemes,Equity Scheme - Focused Fund,60.0728,18-Dec-2026
-120836,quant Mutual Fund,Quant Liquid Fund,,INF966L01770,Open Ended Schemes,Debt Scheme - Liquid Fund,13.1255,18-Dec-2026
-120837,quant Mutual Fund,Quant Liquid Fund,INF966L01820,,Open Ended Schemes,Debt Scheme - Liquid Fund,46.205,18-Dec-2026
-120838,quant Mutual Fund,Quant Liquid Fund,INF966L01796,INF966L01812,Open Ended Schemes,Debt Scheme - Liquid Fund,15.8374,18-Dec-2026
-120839,quant Mutual Fund,Quant Liquid Fund,INF966L01788,INF966L01804,Open Ended Schemes,Debt Scheme - Liquid Fund,14.7338,18-Dec-2026
+120836,quant Mutual Fund,Quant Liquid Fund,,INF966L01770,Open Ended Schemes,Debt Scheme - Liquid Fund,13.1305,20-Dec-2026
+120837,quant Mutual Fund,Quant Liquid Fund,INF966L01820,,Open Ended Schemes,Debt Scheme - Liquid Fund,46.2227,20-Dec-2026
+120838,quant Mutual Fund,Quant Liquid Fund,INF966L01796,INF966L01812,Open Ended Schemes,Debt Scheme - Liquid Fund,15.8434,20-Dec-2026
+120839,quant Mutual Fund,Quant Liquid Fund,INF966L01788,INF966L01804,Open Ended Schemes,Debt Scheme - Liquid Fund,14.7394,20-Dec-2026
 120840,quant Mutual Fund,Quant Mid Cap Fund,INF966L01861,INF966L01879,Open Ended Schemes,Equity Scheme - Mid Cap Fund,85.5676,18-Dec-2026
 120841,quant Mutual Fund,Quant Mid Cap Fund,INF966L01887,,Open Ended Schemes,Equity Scheme - Mid Cap Fund,243.6177,18-Dec-2026
 120842,quant Mutual Fund,Quant Flexi Cap Fund,INF966L01895,INF966L01903,Open Ended Schemes,Equity Scheme - Flexi Cap Fund,81.3557,18-Dec-2026
@@ -3409,7 +3409,7 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category,NAV,NAV d
 125256,Nippon India Mutual Fund,Reliance Fixed Horizon Fund - XXV - Series 1,INF204KA17H9,,Close Ended Schemes,Income,10.0000,02-Jul-2015
 125257,Nippon India Mutual Fund,Reliance Fixed Horizon Fund - XXV - Series 1,INF204KA18H7,,Close Ended Schemes,Income,13.6162,24-Jul-2017
 125258,Nippon India Mutual Fund,Reliance Fixed Horizon Fund - XXV - Series 1,INF204KA19H5,,Close Ended Schemes,Income,10.0000,02-Jul-2015
-125259,360 ONE Mutual Fund,360 ONE Liquid Fund,INF579M01506,,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,2191.5065,18-Dec-2026
+125259,360 ONE Mutual Fund,360 ONE Liquid Fund,INF579M01506,,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,2192.3421,20-Dec-2026
 125260,ICICI Prudential Mutual Fund,ICICI Prudential Multiple Yield Fund - Series 5 - 1100 Days - Plan B,INF109KA1HC3,,Close Ended Schemes,Income,12.5216,07-Dec-2016
 125261,ICICI Prudential Mutual Fund,ICICI Prudential Multiple Yield Fund - Series 5 - 1100 Days - Plan B,INF109KA1HD1,,Close Ended Schemes,Income,13.2516,07-Dec-2016
 125262,ICICI Prudential Mutual Fund,ICICI Prudential Multiple Yield Fund - Series 5 - 1100 Days - Plan B,INF109KA1HE9,,Close Ended Schemes,Income,12.1846,07-Dec-2016
@@ -3439,11 +3439,11 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category,NAV,NAV d
 125318,ICICI Prudential Mutual Fund,ICICI Prudential Fixed Maturity Plan - Series 71 - 366 Days Plan C,INF109KA10H5,,Close Ended Schemes,Income,12.8508,29-Nov-2016
 125319,ICICI Prudential Mutual Fund,ICICI Prudential Fixed Maturity Plan - Series 71 - 366 Days Plan C,INF109KA11H3,,Close Ended Schemes,Income,11.8762,29-Nov-2016
 125320,ICICI Prudential Mutual Fund,ICICI Prudential Fixed Maturity Plan - Series 71 - 366 Days Plan C,INF109KA18G0,,Close Ended Schemes,Income,12.8817,29-Nov-2016
-125337,360 ONE Mutual Fund,360 ONE Liquid Fund,INF579M01514,INF579M01571,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,1005.6520,18-Dec-2026
-125342,360 ONE Mutual Fund,360 ONE Liquid Fund,,INF579M01563,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,1000.3186,18-Dec-2026
-125343,360 ONE Mutual Fund,360 ONE Liquid Fund,INF579M01639,INF579M01696,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,1005.6773,18-Dec-2026
-125345,360 ONE Mutual Fund,360 ONE Liquid Fund,INF579M01621,,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,2208.6914,18-Dec-2026
-125349,360 ONE Mutual Fund,360 ONE Liquid Fund,,INF579M01688,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,1000.3186,18-Dec-2026
+125337,360 ONE Mutual Fund,360 ONE Liquid Fund,INF579M01514,INF579M01571,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,1006.0354,20-Dec-2026
+125342,360 ONE Mutual Fund,360 ONE Liquid Fund,,INF579M01563,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,1000.3255,20-Dec-2026
+125343,360 ONE Mutual Fund,360 ONE Liquid Fund,INF579M01639,INF579M01696,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,1006.0673,20-Dec-2026
+125345,360 ONE Mutual Fund,360 ONE Liquid Fund,INF579M01621,,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,2209.5482,20-Dec-2026
+125349,360 ONE Mutual Fund,360 ONE Liquid Fund,,INF579M01688,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,1000.3255,20-Dec-2026
 125350,Axis Mutual Fund,Axis Small Cap Fund,INF846K01K01,,Open Ended Schemes,Equity Schemes - Small Cap Fund,119.55,18-Dec-2026
 125351,Axis Mutual Fund,Axis Small Cap Fund,INF846K01K43,INF846K01K50,Open Ended Schemes,Equity Schemes - Small Cap Fund,56.52,18-Dec-2026
 125352,Axis Mutual Fund,Axis Small Cap Fund,INF846K01K19,INF846K01K27,Open Ended Schemes,Equity Schemes - Small Cap Fund,47.61,18-Dec-2026
@@ -5592,19 +5592,19 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category,NAV,NAV d
 138282,PGIM India Mutual Fund,PGIM India Liquid Fund,INF223J01BB6,,Open Ended Schemes,Debt Scheme - Liquid Fund,26.2743,28-Jul-2019
 138283,PGIM India Mutual Fund,PGIM India Liquid Fund,INF223J01BA8,,Open Ended Schemes,Debt Scheme - Liquid Fund,10.0516,28-Jul-2019
 138284,PGIM India Mutual Fund,PGIM India Liquid Fund,INF223J01BH3,,Open Ended Schemes,Debt Scheme - Liquid Fund,13.7989,11-Sep-2018
-138285,PGIM India Mutual Fund,PGIM India Liquid Fund,,INF223J01BO9,Open Ended Schemes,Debt Scheme - Liquid Fund,100.304,19-Dec-2026
+138285,PGIM India Mutual Fund,PGIM India Liquid Fund,,INF223J01BO9,Open Ended Schemes,Debt Scheme - Liquid Fund,100.304,20-Dec-2026
 138286,PGIM India Mutual Fund,PGIM India Liquid Fund,INF223J01BQ4,,Open Ended Schemes,Debt Scheme - Liquid Fund,186.8975,21-Jan-2022
-138287,PGIM India Mutual Fund,PGIM India Liquid Fund,INF223J01BL5,,Open Ended Schemes,Debt Scheme - Liquid Fund,115.8942,19-Dec-2026
-138288,PGIM India Mutual Fund,PGIM India Liquid Fund,INF223J01BP6,,Open Ended Schemes,Debt Scheme - Liquid Fund,372.0508,19-Dec-2026
-138289,PGIM India Mutual Fund,PGIM India Liquid Fund,INF223J01BU6,,Open Ended Schemes,Debt Scheme - Liquid Fund,100.5239,19-Dec-2026
+138287,PGIM India Mutual Fund,PGIM India Liquid Fund,INF223J01BL5,,Open Ended Schemes,Debt Scheme - Liquid Fund,115.9167,20-Dec-2026
+138288,PGIM India Mutual Fund,PGIM India Liquid Fund,INF223J01BP6,,Open Ended Schemes,Debt Scheme - Liquid Fund,372.1232,20-Dec-2026
+138289,PGIM India Mutual Fund,PGIM India Liquid Fund,INF223J01BU6,,Open Ended Schemes,Debt Scheme - Liquid Fund,100.5435,20-Dec-2026
 138292,PGIM India Mutual Fund,PGIM India Liquid Fund,INF223J01IP1,INF223J01IQ9,Open Ended Schemes,Debt Scheme - Liquid Fund,144.7569,28-Jul-2019
 138294,PGIM India Mutual Fund,PGIM India Liquid Fund,INF223J01IN6,INF223J01IO4,Open Ended Schemes,Debt Scheme - Liquid Fund,143.9385,28-Jul-2019
 138296,PGIM India Mutual Fund,PGIM India Liquid Fund,INF223J01NO4,INF223J01NP1,Open Ended Schemes,Debt Scheme - Liquid Fund,144.7765,28-Jul-2019
-138297,PGIM India Mutual Fund,PGIM India Liquid Fund,INF223J01NR7,,Open Ended Schemes,Debt Scheme - Liquid Fund,134.3903,19-Dec-2026
-138298,PGIM India Mutual Fund,PGIM India Liquid Fund,INF223J01NT3,INF223J01NU1,Open Ended Schemes,Debt Scheme - Liquid Fund,115.5209,19-Dec-2026
-138299,PGIM India Mutual Fund,PGIM India Liquid Fund,INF223J01NS5,,Open Ended Schemes,Debt Scheme - Liquid Fund,377.0917,19-Dec-2026
+138297,PGIM India Mutual Fund,PGIM India Liquid Fund,INF223J01NR7,,Open Ended Schemes,Debt Scheme - Liquid Fund,134.4168,20-Dec-2026
+138298,PGIM India Mutual Fund,PGIM India Liquid Fund,INF223J01NT3,INF223J01NU1,Open Ended Schemes,Debt Scheme - Liquid Fund,115.5437,20-Dec-2026
+138299,PGIM India Mutual Fund,PGIM India Liquid Fund,INF223J01NS5,,Open Ended Schemes,Debt Scheme - Liquid Fund,377.1661,20-Dec-2026
 138300,PGIM India Mutual Fund,PGIM India Liquid Fund,INF223J01NX5,,Open Ended Schemes,Debt Scheme - Liquid Fund,145.6889,28-Jul-2019
-138301,PGIM India Mutual Fund,PGIM India Liquid Fund,INF223J01NV9,INF223J01NW7,Open Ended Schemes,Debt Scheme - Liquid Fund,100.5243,19-Dec-2026
+138301,PGIM India Mutual Fund,PGIM India Liquid Fund,INF223J01NV9,INF223J01NW7,Open Ended Schemes,Debt Scheme - Liquid Fund,100.5444,20-Dec-2026
 138302,PGIM India Mutual Fund,PGIM India Liquid Fund,INF223J01NQ9,,Open Ended Schemes,Debt Scheme - Liquid Fund,138.2962,01-Aug-2016
 138303,PGIM India Mutual Fund,PGIM India Liquid Fund,INF223J01VE8,,Open Ended Schemes,Debt Scheme - Liquid Fund,132.9596,01-Aug-2016
 138304,PGIM India Mutual Fund,PGIM India Liquid Fund,INF223J01VD0,,Open Ended Schemes,Debt Scheme - Liquid Fund,140.0664,28-Jul-2019
@@ -5801,11 +5801,11 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category,NAV,NAV d
 139376,Nippon India Mutual Fund,Reliance Fixed Horizon Fund XXXI- Series 1,INF204KB1569,,Close Ended Schemes,Income,12.4690,24-Jun-2019
 139378,Nippon India Mutual Fund,Reliance Fixed Horizon Fund XXXI- Series 1,INF204KB1593,,Close Ended Schemes,Income,10.0000,24-Jun-2019
 139379,Nippon India Mutual Fund,Reliance Fixed Horizon Fund XXXI- Series 1,INF204KB1585,,Close Ended Schemes,Income,12.6459,24-Jun-2019
-139386,Navi Mutual Fund,Navi Liquid Fund,INF959L01CN4,,Open Ended Schemes,Debt Scheme - Liquid Fund,31.0054,19-Dec-2026
-139387,Invesco Mutual Fund,Invesco India Liquid Fund,,,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,1879.1128,19-Dec-2026
-139388,Invesco Mutual Fund,Invesco India Liquid Fund,,,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,1000,19-Dec-2026
-139389,Invesco Mutual Fund,Invesco India Liquid Fund,,,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,1879.5356,19-Dec-2026
-139390,Invesco Mutual Fund,Invesco India Liquid Fund,,,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,1000,19-Dec-2026
+139386,Navi Mutual Fund,Navi Liquid Fund,INF959L01CN4,,Open Ended Schemes,Debt Scheme - Liquid Fund,31.011,20-Dec-2026
+139387,Invesco Mutual Fund,Invesco India Liquid Fund,,,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,1879.487,20-Dec-2026
+139388,Invesco Mutual Fund,Invesco India Liquid Fund,,,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,1000,20-Dec-2026
+139389,Invesco Mutual Fund,Invesco India Liquid Fund,,,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,1879.9098,20-Dec-2026
+139390,Invesco Mutual Fund,Invesco India Liquid Fund,,,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,1000,20-Dec-2026
 139393,UTI Mutual Fund,UTI - FTIF Series XXIV - XIV (1831 Days),INF789FC1AD8,,Close Ended Schemes,Income,10,07-Jun-2021
 139395,UTI Mutual Fund,UTI - FTIF Series XXIV - XIV (1831 Days),INF789FC1AG1,,Close Ended Schemes,Income,14.596,07-Jun-2021
 139397,UTI Mutual Fund,UTI - FTIF Series XXIV - XIV (1831 Days),INF789FC1972,,Close Ended Schemes,Income,10,07-Jun-2021
@@ -5875,10 +5875,10 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category,NAV,NAV d
 139579,Kotak Mahindra Mutual Fund,Kotak FMP Series 196,INF174K014H3,,Close Ended Schemes,Income,10.00000641,29-Jul-2019
 139580,Kotak Mahindra Mutual Fund,Kotak FMP Series 196,INF174K013H5,,Close Ended Schemes,Income,12.42780569,29-Jul-2019
 139581,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life BSE Sensex ETF,INF209KB10E8,,Open Ended Schemes,Exchange Traded Funds,84.5150,18-Dec-2026
-139582,Bandhan Mutual Fund,BANDHAN LIQUID Fund,INF194KA14C0,,Open Ended Schemes,Debt Scheme - Liquid Fund,1.8573,18-Dec-2026
-139583,Bandhan Mutual Fund,BANDHAN LIQUID Fund,INF194KA15C7,,Open Ended Schemes,Debt Scheme - Liquid Fund,1.0000,18-Dec-2026
-139584,Bandhan Mutual Fund,BANDHAN LIQUID Fund,INF194KA12C4,,Open Ended Schemes,Debt Scheme - Liquid Fund,1.8573,18-Dec-2026
-139585,Bandhan Mutual Fund,BANDHAN LIQUID Fund,INF194KA13C2,,Open Ended Schemes,Debt Scheme - Liquid Fund,1.0000,18-Dec-2026
+139582,Bandhan Mutual Fund,BANDHAN LIQUID Fund,INF194KA14C0,,Open Ended Schemes,Debt Scheme - Liquid Fund,1.8580,20-Dec-2026
+139583,Bandhan Mutual Fund,BANDHAN LIQUID Fund,INF194KA15C7,,Open Ended Schemes,Debt Scheme - Liquid Fund,1.0000,20-Dec-2026
+139584,Bandhan Mutual Fund,BANDHAN LIQUID Fund,INF194KA12C4,,Open Ended Schemes,Debt Scheme - Liquid Fund,1.8580,20-Dec-2026
+139585,Bandhan Mutual Fund,BANDHAN LIQUID Fund,INF194KA13C2,,Open Ended Schemes,Debt Scheme - Liquid Fund,1.0000,20-Dec-2026
 139590,ICICI Prudential Mutual Fund,ICICI Prudential Multiple Yield Fund - Series 11 - Plan A 1427 Days,INF109KB1YE3,,Close Ended Schemes,Income,12.9263,01-Jul-2020
 139591,ICICI Prudential Mutual Fund,ICICI Prudential Multiple Yield Fund - Series 11 - Plan A 1427 Days,INF109KB1YF0,,Close Ended Schemes,Income,12.9263,01-Jul-2020
 139592,ICICI Prudential Mutual Fund,ICICI Prudential Multiple Yield Fund - Series 11 - Plan A 1427 Days,INF109KB1YC7,,Close Ended Schemes,Income,13.4892,01-Jul-2020
@@ -5954,10 +5954,10 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category,NAV,NAV d
 139870,Motilal Oswal Mutual Fund,Motilal Oswal Balanced Advantage Fund,INF247L01585,,Open Ended Schemes,Hybrid Scheme - Dynamic Asset Allocation or Balanced Advantage,21.1975,18-Dec-2026
 139871,Motilal Oswal Mutual Fund,Motilal Oswal Balanced Advantage Fund,INF247L01593,INF247L01619,Open Ended Schemes,Hybrid Scheme - Dynamic Asset Allocation or Balanced Advantage,12.0980,18-Dec-2026
 139872,Motilal Oswal Mutual Fund,Motilal Oswal Balanced Advantage Fund,INF247L01635,,Open Ended Schemes,Hybrid Scheme - Dynamic Asset Allocation or Balanced Advantage,23.9996,18-Dec-2026
-139889,Franklin Templeton Mutual Fund,Franklin India Liquid Fund,INF090I01LO3,,Open Ended Schemes,Debt Scheme - Liquid Fund,18.3340,18-Dec-2026
-139890,Franklin Templeton Mutual Fund,Franklin India Liquid Fund,INF090I01LP0,,Open Ended Schemes,Debt Scheme - Liquid Fund,18.3340,18-Dec-2026
-139891,Franklin Templeton Mutual Fund,Franklin India Liquid Fund,INF090I01LQ8,,Open Ended Schemes,Debt Scheme - Liquid Fund,10.0000,18-Dec-2026
-139892,Franklin Templeton Mutual Fund,Franklin India Liquid Fund,INF090I01LR6,,Open Ended Schemes,Debt Scheme - Liquid Fund,10.0000,18-Dec-2026
+139889,Franklin Templeton Mutual Fund,Franklin India Liquid Fund,INF090I01LO3,,Open Ended Schemes,Debt Scheme - Liquid Fund,18.3415,20-Dec-2026
+139890,Franklin Templeton Mutual Fund,Franklin India Liquid Fund,INF090I01LP0,,Open Ended Schemes,Debt Scheme - Liquid Fund,18.3415,20-Dec-2026
+139891,Franklin Templeton Mutual Fund,Franklin India Liquid Fund,INF090I01LQ8,,Open Ended Schemes,Debt Scheme - Liquid Fund,10.0000,20-Dec-2026
+139892,Franklin Templeton Mutual Fund,Franklin India Liquid Fund,INF090I01LR6,,Open Ended Schemes,Debt Scheme - Liquid Fund,10.0000,20-Dec-2026
 139941,ICICI Prudential Mutual Fund,ICICI Prudential Fixed Maturity Plan - Series 79 - 1404 Days Plan T,INF109KB1C88,,Close Ended Schemes,Income,13.1043,27-Jul-2020
 139943,ICICI Prudential Mutual Fund,ICICI Prudential Fixed Maturity Plan - Series 79 - 1404 Days Plan T,INF109KB1C62,,Close Ended Schemes,Income,13.0267,27-Jul-2020
 139944,ICICI Prudential Mutual Fund,ICICI Prudential Fixed Maturity Plan - Series 79 - 1404 Days Plan T,INF109KB1C70,,Close Ended Schemes,Income,13.0267,27-Jul-2020
@@ -6054,26 +6054,26 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category,NAV,NAV d
 140173,Edelweiss Mutual Fund,Edelweiss Large & Mid Cap Fund,INF843K01054,INF843K01062,Open Ended Schemes,Equity Scheme - Large & Mid Cap Fund,35.543,18-Dec-2026
 140174,Edelweiss Mutual Fund,Edelweiss Large & Mid Cap Fund,INF843K01AM8,INF843K01AN6,Open Ended Schemes,Equity Scheme - Large & Mid Cap Fund,43.368,18-Dec-2026
 140175,Edelweiss Mutual Fund,Edelweiss Large & Mid Cap Fund,INF843K01AL0,,Open Ended Schemes,Equity Scheme - Large & Mid Cap Fund,111.806,18-Dec-2026
-140176,Edelweiss Mutual Fund,Edelweiss Liquid Fund,INF754K01HE9,,Open Ended Schemes,Debt Scheme - Liquid Fund,3325.2405,19-Dec-2026
-140177,Edelweiss Mutual Fund,Edelweiss Liquid Fund,,INF754K01HF6,Open Ended Schemes,Debt Scheme - Liquid Fund,1191.8069,19-Dec-2026
-140178,Edelweiss Mutual Fund,Edelweiss Liquid Fund,,INF754K01HG4,Open Ended Schemes,Debt Scheme - Liquid Fund,1232.0761,19-Dec-2026
-140180,Edelweiss Mutual Fund,Edelweiss Liquid Fund,,INF754K01HI0,Open Ended Schemes,Debt Scheme - Liquid Fund,1249.2735,19-Dec-2026
-140181,Edelweiss Mutual Fund,Edelweiss Liquid Fund,,INF754K01HA7,Open Ended Schemes,Debt Scheme - Liquid Fund,1353.8666,19-Dec-2026
-140182,Edelweiss Mutual Fund,Edelweiss Liquid Fund,INF754K01GZ6,,Open Ended Schemes,Debt Scheme - Liquid Fund,3656.4183,19-Dec-2026
-140183,Edelweiss Mutual Fund,Edelweiss Liquid Fund,INF754K01HL4,INF754K01HD1,Open Ended Schemes,Debt Scheme - Liquid Fund,1087.3808,19-Dec-2026
-140184,Edelweiss Mutual Fund,Edelweiss Liquid Fund,INF754K01HK6,INF754K01HC3,Open Ended Schemes,Debt Scheme - Liquid Fund,2155.0874,19-Dec-2026
-140185,Edelweiss Mutual Fund,Edelweiss Liquid Fund,INF754K01HJ8,INF754K01HB5,Open Ended Schemes,Debt Scheme - Liquid Fund,1216.302,19-Dec-2026
-140188,Edelweiss Mutual Fund,Edelweiss Liquid Fund,INF754K01HQ3,INF754K01HP5,Open Ended Schemes,Debt Scheme - Liquid Fund,2376.0943,19-Dec-2026
-140189,Edelweiss Mutual Fund,Edelweiss Liquid Fund,INF754K01HR1,,Open Ended Schemes,Debt Scheme - Liquid Fund,2129.9904,19-Dec-2026
-140190,Edelweiss Mutual Fund,Edelweiss Liquid Fund,INF754K01GK8,INF754K01GL6,Open Ended Schemes,Debt Scheme - Liquid Fund,3502.5922,19-Dec-2026
-140192,Edelweiss Mutual Fund,Edelweiss Liquid Fund,INF754K01GX1,INF754K01GT9,Open Ended Schemes,Debt Scheme - Liquid Fund,3581.9652,19-Dec-2026
-140193,Edelweiss Mutual Fund,Edelweiss Liquid Fund,,INF754K01GP7,Open Ended Schemes,Debt Scheme - Liquid Fund,1194.0574,19-Dec-2026
-140194,Edelweiss Mutual Fund,Edelweiss Liquid Fund,INF754K01GY9,,Open Ended Schemes,Debt Scheme - Liquid Fund,2173.4562,19-Dec-2026
-140195,Edelweiss Mutual Fund,Edelweiss Liquid Fund,INF754K01GU7,INF754K01GQ5,Open Ended Schemes,Debt Scheme - Liquid Fund,2175.0326,19-Dec-2026
-140196,Edelweiss Mutual Fund,Edelweiss Liquid Fund,INF754K01GM4,,Open Ended Schemes,Debt Scheme - Liquid Fund,3735.8707,19-Dec-2026
-140197,Edelweiss Mutual Fund,Edelweiss Liquid Fund,INF754K01GW3,INF754K01GS1,Open Ended Schemes,Debt Scheme - Liquid Fund,1008.9214,19-Dec-2026
-140198,Edelweiss Mutual Fund,Edelweiss Liquid Fund,INF754K01GO0,INF754K01GN2,Open Ended Schemes,Debt Scheme - Liquid Fund,3582.0067,19-Dec-2026
-140199,Edelweiss Mutual Fund,Edelweiss Liquid Fund,INF754K01GV5,INF754K01GR3,Open Ended Schemes,Debt Scheme - Liquid Fund,2475.7726,19-Dec-2026
+140176,Edelweiss Mutual Fund,Edelweiss Liquid Fund,INF754K01HE9,,Open Ended Schemes,Debt Scheme - Liquid Fund,3325.9172,20-Dec-2026
+140177,Edelweiss Mutual Fund,Edelweiss Liquid Fund,,INF754K01HF6,Open Ended Schemes,Debt Scheme - Liquid Fund,1192.0507,20-Dec-2026
+140178,Edelweiss Mutual Fund,Edelweiss Liquid Fund,,INF754K01HG4,Open Ended Schemes,Debt Scheme - Liquid Fund,1232.3268,20-Dec-2026
+140180,Edelweiss Mutual Fund,Edelweiss Liquid Fund,,INF754K01HI0,Open Ended Schemes,Debt Scheme - Liquid Fund,1249.5277,20-Dec-2026
+140181,Edelweiss Mutual Fund,Edelweiss Liquid Fund,,INF754K01HA7,Open Ended Schemes,Debt Scheme - Liquid Fund,1354.142,20-Dec-2026
+140182,Edelweiss Mutual Fund,Edelweiss Liquid Fund,INF754K01GZ6,,Open Ended Schemes,Debt Scheme - Liquid Fund,3657.1621,20-Dec-2026
+140183,Edelweiss Mutual Fund,Edelweiss Liquid Fund,INF754K01HL4,INF754K01HD1,Open Ended Schemes,Debt Scheme - Liquid Fund,1087.602,20-Dec-2026
+140184,Edelweiss Mutual Fund,Edelweiss Liquid Fund,INF754K01HK6,INF754K01HC3,Open Ended Schemes,Debt Scheme - Liquid Fund,2155.5258,20-Dec-2026
+140185,Edelweiss Mutual Fund,Edelweiss Liquid Fund,INF754K01HJ8,INF754K01HB5,Open Ended Schemes,Debt Scheme - Liquid Fund,1216.5494,20-Dec-2026
+140188,Edelweiss Mutual Fund,Edelweiss Liquid Fund,INF754K01HQ3,INF754K01HP5,Open Ended Schemes,Debt Scheme - Liquid Fund,2376.5777,20-Dec-2026
+140189,Edelweiss Mutual Fund,Edelweiss Liquid Fund,INF754K01HR1,,Open Ended Schemes,Debt Scheme - Liquid Fund,2130.4234,20-Dec-2026
+140190,Edelweiss Mutual Fund,Edelweiss Liquid Fund,INF754K01GK8,INF754K01GL6,Open Ended Schemes,Debt Scheme - Liquid Fund,3503.3048,20-Dec-2026
+140192,Edelweiss Mutual Fund,Edelweiss Liquid Fund,INF754K01GX1,INF754K01GT9,Open Ended Schemes,Debt Scheme - Liquid Fund,3582.7013,20-Dec-2026
+140193,Edelweiss Mutual Fund,Edelweiss Liquid Fund,,INF754K01GP7,Open Ended Schemes,Debt Scheme - Liquid Fund,1194.0574,20-Dec-2026
+140194,Edelweiss Mutual Fund,Edelweiss Liquid Fund,INF754K01GY9,,Open Ended Schemes,Debt Scheme - Liquid Fund,2173.9028,20-Dec-2026
+140195,Edelweiss Mutual Fund,Edelweiss Liquid Fund,INF754K01GU7,INF754K01GQ5,Open Ended Schemes,Debt Scheme - Liquid Fund,2175.4796,20-Dec-2026
+140196,Edelweiss Mutual Fund,Edelweiss Liquid Fund,INF754K01GM4,,Open Ended Schemes,Debt Scheme - Liquid Fund,3736.6384,20-Dec-2026
+140197,Edelweiss Mutual Fund,Edelweiss Liquid Fund,INF754K01GW3,INF754K01GS1,Open Ended Schemes,Debt Scheme - Liquid Fund,1009.1287,20-Dec-2026
+140198,Edelweiss Mutual Fund,Edelweiss Liquid Fund,INF754K01GO0,INF754K01GN2,Open Ended Schemes,Debt Scheme - Liquid Fund,3582.7429,20-Dec-2026
+140199,Edelweiss Mutual Fund,Edelweiss Liquid Fund,INF754K01GV5,INF754K01GR3,Open Ended Schemes,Debt Scheme - Liquid Fund,2476.2814,20-Dec-2026
 140225,Edelweiss Mutual Fund,Edelweiss Mid Cap Fund,INF843K01013,,Open Ended Schemes,Equity Scheme - Mid Cap Fund,108.958,18-Dec-2026
 140226,Edelweiss Mutual Fund,Edelweiss Mid Cap Fund,INF843K01021,INF843K01039,Open Ended Schemes,Equity Scheme - Mid Cap Fund,62.817,18-Dec-2026
 140227,Edelweiss Mutual Fund,Edelweiss Mid Cap Fund,INF843K01AP1,INF843K01AQ9,Open Ended Schemes,Equity Scheme - Mid Cap Fund,94.378,18-Dec-2026
@@ -6170,7 +6170,7 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category,NAV,NAV d
 140434,ICICI Prudential Mutual Fund,ICICI Prudential Value Fund - Series 10,INF109KB1L95,,Close Ended Schemes,Growth,10.50,13-Jan-2020
 140435,ICICI Prudential Mutual Fund,ICICI Prudential Value Fund - Series 10,INF109KB1L87,,Close Ended Schemes,Growth,11.89,13-Jan-2020
 140436,ICICI Prudential Mutual Fund,ICICI Prudential Value Fund - Series 10,INF109KB1M11,,Close Ended Schemes,Growth,10.91,13-Jan-2020
-140437,Navi Mutual Fund,Navi Liquid Fund,INF959L01CO2,,Open Ended Schemes,Debt Scheme - Liquid Fund,10.0018,19-Dec-2026
+140437,Navi Mutual Fund,Navi Liquid Fund,INF959L01CO2,,Open Ended Schemes,Debt Scheme - Liquid Fund,10,20-Dec-2026
 140438,Nippon India Mutual Fund,Nippon India Dual Advantage Fixed Tenure Fund X- Plan E,INF204KB1GP0,,Close Ended Schemes,Income,12.4535,28-Jan-2020
 140439,Nippon India Mutual Fund,Nippon India Dual Advantage Fixed Tenure Fund X- Plan E,INF204KB1GO3,,Close Ended Schemes,Income,10.0000,28-Jan-2020
 140440,Nippon India Mutual Fund,Nippon India Dual Advantage Fixed Tenure Fund X- Plan E,INF204KB1GR6,,Close Ended Schemes,Income,12.1021,28-Jan-2020
@@ -7196,7 +7196,7 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category,NAV,NAV d
 142586,ICICI Prudential Mutual Fund,ICICI Prudential Fixed Maturity Plan - Series 82 - 1185 Days Plan N,INF109KC1AE2,,Close Ended Schemes,Income,12.6638,04-Jun-2021
 142587,ICICI Prudential Mutual Fund,ICICI Prudential Fixed Maturity Plan - Series 82 - 1185 Days Plan N,INF109KC1AA0,,Close Ended Schemes,Income,12.5961,04-Jun-2021
 142588,ICICI Prudential Mutual Fund,ICICI Prudential Fixed Maturity Plan - Series 82 - 1185 Days Plan N,INF109KC1AD4,,Close Ended Schemes,Income,12.6671,04-Jun-2021
-142589,DSP Mutual Fund,DSP NIFTY 1D Rate Liquid ETF,,INF740KA1EU7,Open Ended Schemes,Other Scheme - Other  ETFs,1000.0000,18-Dec-2026
+142589,DSP Mutual Fund,DSP NIFTY 1D Rate Liquid ETF,,INF740KA1EU7,Open Ended Schemes,Other Scheme - Other  ETFs,1000.0000,20-Dec-2026
 142634,ICICI Prudential Mutual Fund,ICICI Prudential Fixed Maturity Plan - Series 82 - 103 Days Plan O,INF109KC1AI3,,Close Ended Schemes,Income,10.2120,18-Jun-2018
 142635,ICICI Prudential Mutual Fund,ICICI Prudential Fixed Maturity Plan - Series 82 - 103 Days Plan O,INF109KC1AG7,,Close Ended Schemes,Income,10.2062,18-Jun-2018
 142637,ICICI Prudential Mutual Fund,ICICI Prudential Fixed Maturity Plan - Series 82 - 103 Days Plan O,INF109KC1AF9,,Close Ended Schemes,Income,10.2062,18-Jun-2018
@@ -7985,7 +7985,7 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category,NAV,NAV d
 144944,ICICI Prudential Mutual Fund,ICICI Prudential Fixed Maturity Plan - Series 84 - 1103 Days Plan C,INF109KC1KQ5,,Close Ended Schemes,Income,12.9371,04-Oct-2021
 144945,ICICI Prudential Mutual Fund,ICICI Prudential Fixed Maturity Plan - Series 84 - 1103 Days Plan C,INF109KC1KS1,,Close Ended Schemes,Income,12.9371,04-Oct-2021
 144946,ICICI Prudential Mutual Fund,ICICI Prudential Fixed Maturity Plan - Series 84 - 1103 Days Plan C,INF109KC1KO0,,Close Ended Schemes,Income,12.8258,04-Oct-2021
-144947,ICICI Prudential Mutual Fund,ICICI Prudential BSE Liquid Rate ETF - IDCW,INF109KC1KT9,,Open Ended Schemes,Other Scheme - Other  ETFs,1000.0000,18-Dec-2026
+144947,ICICI Prudential Mutual Fund,ICICI Prudential BSE Liquid Rate ETF - IDCW,INF109KC1KT9,,Open Ended Schemes,Other Scheme - Other  ETFs,1000.0000,20-Dec-2026
 144948,UTI Mutual Fund,UTI - Fixed Term Income Fund Series XXX-IV (1125 Days),INF789F1AAM2,,Close Ended Schemes,Income,10,26-Oct-2021
 144949,UTI Mutual Fund,UTI - Fixed Term Income Fund Series XXX-IV (1125 Days),INF789F1AAO8,,Close Ended Schemes,Income,10,26-Oct-2021
 144950,UTI Mutual Fund,UTI - Fixed Term Income Fund Series XXX-IV (1125 Days),INF789F1AAP5,,Close Ended Schemes,Income,10,26-Oct-2021
@@ -8211,14 +8211,14 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category,NAV,NAV d
 145472,Union Mutual Fund,Union Value Fund,INF582M01EQ1,INF582M01EP3,Open Ended Schemes,Equity Scheme - Value Fund,27.20,18-Dec-2026
 145473,Union Mutual Fund,Union Value Fund,INF582M01EK4,,Open Ended Schemes,Equity Scheme - Value Fund,31.67,18-Dec-2026
 145474,Union Mutual Fund,Union Value Fund,INF582M01EM0,INF582M01EL2,Open Ended Schemes,Equity Scheme - Value Fund,29.53,18-Dec-2026
-145481,Aditya Birla Sun Life Mutual Fund,ADITYA BIRLA SUN LIFE OVERNIGHT FUND,INF209KB1ZC3,,Open Ended Schemes,Debt Scheme - Overnight Fund,1498.1990,18-Dec-2026
-145482,Aditya Birla Sun Life Mutual Fund,ADITYA BIRLA SUN LIFE OVERNIGHT FUND,,INF209KB1ZE9,Open Ended Schemes,Debt Scheme - Overnight Fund,1000.0200,18-Dec-2026
-145483,Aditya Birla Sun Life Mutual Fund,ADITYA BIRLA SUN LIFE OVERNIGHT FUND,,INF209KB1ZD1,Open Ended Schemes,Debt Scheme - Overnight Fund,1000.0200,18-Dec-2026
-145485,Aditya Birla Sun Life Mutual Fund,ADITYA BIRLA SUN LIFE OVERNIGHT FUND,INF209KB1ZG4,,Open Ended Schemes,Debt Scheme - Overnight Fund,1003.2859,18-Dec-2026
-145486,Aditya Birla Sun Life Mutual Fund,ADITYA BIRLA SUN LIFE OVERNIGHT FUND,INF209KB1ZH2,,Open Ended Schemes,Debt Scheme - Overnight Fund,1512.2469,18-Dec-2026
-145487,Aditya Birla Sun Life Mutual Fund,ADITYA BIRLA SUN LIFE OVERNIGHT FUND,,INF209KB1ZI0,Open Ended Schemes,Debt Scheme - Overnight Fund,1000.0200,18-Dec-2026
-145488,Aditya Birla Sun Life Mutual Fund,ADITYA BIRLA SUN LIFE OVERNIGHT FUND,INF209KB1ZL4,,Open Ended Schemes,Debt Scheme - Overnight Fund,1003.3686,18-Dec-2026
-145489,Aditya Birla Sun Life Mutual Fund,ADITYA BIRLA SUN LIFE OVERNIGHT FUND,,INF209KB1ZJ8,Open Ended Schemes,Debt Scheme - Overnight Fund,1000.0202,18-Dec-2026
+145481,Aditya Birla Sun Life Mutual Fund,ADITYA BIRLA SUN LIFE OVERNIGHT FUND,INF209KB1ZC3,,Open Ended Schemes,Debt Scheme - Overnight Fund,1498.6645,20-Dec-2026
+145482,Aditya Birla Sun Life Mutual Fund,ADITYA BIRLA SUN LIFE OVERNIGHT FUND,,INF209KB1ZE9,Open Ended Schemes,Debt Scheme - Overnight Fund,1000.3307,20-Dec-2026
+145483,Aditya Birla Sun Life Mutual Fund,ADITYA BIRLA SUN LIFE OVERNIGHT FUND,,INF209KB1ZD1,Open Ended Schemes,Debt Scheme - Overnight Fund,1000.0200,20-Dec-2026
+145485,Aditya Birla Sun Life Mutual Fund,ADITYA BIRLA SUN LIFE OVERNIGHT FUND,INF209KB1ZG4,,Open Ended Schemes,Debt Scheme - Overnight Fund,1003.5976,20-Dec-2026
+145486,Aditya Birla Sun Life Mutual Fund,ADITYA BIRLA SUN LIFE OVERNIGHT FUND,INF209KB1ZH2,,Open Ended Schemes,Debt Scheme - Overnight Fund,1512.7286,20-Dec-2026
+145487,Aditya Birla Sun Life Mutual Fund,ADITYA BIRLA SUN LIFE OVERNIGHT FUND,,INF209KB1ZI0,Open Ended Schemes,Debt Scheme - Overnight Fund,1000.0200,20-Dec-2026
+145488,Aditya Birla Sun Life Mutual Fund,ADITYA BIRLA SUN LIFE OVERNIGHT FUND,INF209KB1ZL4,,Open Ended Schemes,Debt Scheme - Overnight Fund,1003.6882,20-Dec-2026
+145489,Aditya Birla Sun Life Mutual Fund,ADITYA BIRLA SUN LIFE OVERNIGHT FUND,,INF209KB1ZJ8,Open Ended Schemes,Debt Scheme - Overnight Fund,1000.3467,20-Dec-2026
 145491,HDFC Mutual Fund,HDFC FMP 1246D NOVEMBER 2018 (1),INF179KB10W5,,Close Ended Schemes,Income,10,18-Apr-2022
 145492,HDFC Mutual Fund,HDFC FMP 1246D NOVEMBER 2018 (1),INF179KB19V8,,Close Ended Schemes,Income,13.0912,18-Apr-2022
 145493,HDFC Mutual Fund,HDFC FMP 1246D NOVEMBER 2018 (1),INF179KB11W3,,Close Ended Schemes,Income,10,18-Apr-2022
@@ -8245,11 +8245,11 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category,NAV,NAV d
 145525,Nippon India Mutual Fund,Nippon India Fixed Horizon Fund - XXXIX- Series 15,INF204KB1N50,,Close Ended Schemes,Income,13.0954,29-Apr-2022
 145527,Nippon India Mutual Fund,Nippon India Fixed Horizon Fund - XXXIX- Series 15,INF204KB1N43,,Close Ended Schemes,Income,13.0954,29-Apr-2022
 145528,Nippon India Mutual Fund,Nippon India Fixed Horizon Fund - XXXIX- Series 15,INF204KB1N68,,Close Ended Schemes,Income,13.2076,29-Apr-2022
-145535,ICICI Prudential Mutual Fund,ICICI Prudential Overnight Fund,INF109KC17E3,,Open Ended Schemes,Debt Scheme - Overnight Fund,1496.7931,18-Dec-2026
-145536,ICICI Prudential Mutual Fund,ICICI Prudential Overnight Fund,INF109KC11G1,,Open Ended Schemes,Debt Scheme - Overnight Fund,1506.6931,18-Dec-2026
-145537,ICICI Prudential Mutual Fund,ICICI Prudential Overnight Fund,,INF109KC12G9,Open Ended Schemes,Debt Scheme - Overnight Fund,1000.0050,18-Dec-2026
-145538,ICICI Prudential Mutual Fund,ICICI Prudential Overnight Fund,INF109KC12F1,INF109KC11F3,Open Ended Schemes,Debt Scheme - Overnight Fund,1000.6556,18-Dec-2026
-145539,ICICI Prudential Mutual Fund,ICICI Prudential Overnight Fund,INF109KC16G0,INF109KC15G2,Open Ended Schemes,Debt Scheme - Overnight Fund,1000.6628,18-Dec-2026
+145535,ICICI Prudential Mutual Fund,ICICI Prudential Overnight Fund,INF109KC17E3,,Open Ended Schemes,Debt Scheme - Overnight Fund,1497.2789,20-Dec-2026
+145536,ICICI Prudential Mutual Fund,ICICI Prudential Overnight Fund,INF109KC11G1,,Open Ended Schemes,Debt Scheme - Overnight Fund,1507.1871,20-Dec-2026
+145537,ICICI Prudential Mutual Fund,ICICI Prudential Overnight Fund,,INF109KC12G9,Open Ended Schemes,Debt Scheme - Overnight Fund,1000.0050,20-Dec-2026
+145538,ICICI Prudential Mutual Fund,ICICI Prudential Overnight Fund,INF109KC12F1,INF109KC11F3,Open Ended Schemes,Debt Scheme - Overnight Fund,1000.9804,20-Dec-2026
+145539,ICICI Prudential Mutual Fund,ICICI Prudential Overnight Fund,INF109KC16G0,INF109KC15G2,Open Ended Schemes,Debt Scheme - Overnight Fund,1000.9908,20-Dec-2026
 145540,ICICI Prudential Mutual Fund,ICICI Prudential Overnight Fund,INF109KC14F7,INF109KC13F9,Open Ended Schemes,Debt Scheme - Overnight Fund,1000.1472,16-Sep-2022
 145541,ICICI Prudential Mutual Fund,ICICI Prudential Overnight Fund,INF109KC18G6,INF109KC17G8,Open Ended Schemes,Debt Scheme - Overnight Fund,1000.1497,16-Sep-2022
 145542,ICICI Prudential Mutual Fund,ICICI Prudential Overnight Fund,INF109KC13G7,INF109KC14G5,Open Ended Schemes,Debt Scheme - Overnight Fund,1002.3996,16-Sep-2022
@@ -8257,7 +8257,7 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category,NAV,NAV d
 145544,ICICI Prudential Mutual Fund,ICICI Prudential Overnight Fund,INF109KC19G4,INF109KC10H1,Open Ended Schemes,Debt Scheme - Overnight Fund,1005.9571,16-Sep-2022
 145545,ICICI Prudential Mutual Fund,ICICI Prudential Overnight Fund,INF109KC11H9,INF109KC12H7,Open Ended Schemes,Debt Scheme - Overnight Fund,1015.7798,16-Sep-2022
 145546,ICICI Prudential Mutual Fund,ICICI Prudential Overnight Fund,INF109KC19F6,INF109KC10G3,Open Ended Schemes,Debt Scheme - Overnight Fund,1032.7746,16-Sep-2022
-145547,ICICI Prudential Mutual Fund,ICICI Prudential Overnight Fund,,INF109KC18E1,Open Ended Schemes,Debt Scheme - Overnight Fund,1000.0050,18-Dec-2026
+145547,ICICI Prudential Mutual Fund,ICICI Prudential Overnight Fund,,INF109KC18E1,Open Ended Schemes,Debt Scheme - Overnight Fund,1000.0050,20-Dec-2026
 145548,ICICI Prudential Mutual Fund,ICICI Prudential Overnight Fund,INF109KC19E9,INF109KC10F5,Open Ended Schemes,Debt Scheme - Overnight Fund,1002.3577,16-Sep-2022
 145549,ICICI Prudential Mutual Fund,ICICI Prudential Overnight Fund,INF109KC17F0,INF109KC18F8,Open Ended Schemes,Debt Scheme - Overnight Fund,1015.4753,16-Sep-2022
 145550,ICICI Prudential Mutual Fund,ICICI Prudential Overnight Fund,INF109KC13H5,INF109KC14H3,Open Ended Schemes,Debt Scheme - Overnight Fund,1033.5731,16-Sep-2022
@@ -8520,12 +8520,12 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category,NAV,NAV d
 146057,HDFC Mutual Fund,HDFC FMP 1190D January 2019 (1),INF179KC1080,,Close Ended Schemes,Income,10,12-Apr-2022
 146058,HDFC Mutual Fund,HDFC FMP 1190D January 2019 (1),INF179KC1098,,Close Ended Schemes,Income,12.7474,12-Apr-2022
 146059,HDFC Mutual Fund,HDFC FMP 1190D January 2019 (1),INF179KC1114,,Close Ended Schemes,Income,10,12-Apr-2022
-146061,DSP Mutual Fund,DSP Overnight Fund,INF740KA1MB0,,Open Ended Schemes,Debt Scheme - Overnight Fund,1488.5823,19-Dec-2026
-146062,DSP Mutual Fund,DSP Overnight Fund,INF740KA1MC8,,Open Ended Schemes,Debt Scheme - Overnight Fund,1497.9812,19-Dec-2026
-146063,DSP Mutual Fund,DSP Overnight Fund,INF740KA1OV4,INF740KA1OW2,Open Ended Schemes,Debt Scheme - Overnight Fund,1001.3827,19-Dec-2026
+146061,DSP Mutual Fund,DSP Overnight Fund,INF740KA1MB0,,Open Ended Schemes,Debt Scheme - Overnight Fund,1488.8237,20-Dec-2026
+146062,DSP Mutual Fund,DSP Overnight Fund,INF740KA1MC8,,Open Ended Schemes,Debt Scheme - Overnight Fund,1498.2271,20-Dec-2026
+146063,DSP Mutual Fund,DSP Overnight Fund,INF740KA1OV4,INF740KA1OW2,Open Ended Schemes,Debt Scheme - Overnight Fund,1001.5432,20-Dec-2026
 146064,DSP Mutual Fund,DSP Overnight Fund,INF740KA1OS0,INF740KA1OT8,Open Ended Schemes,Debt Scheme - Overnight Fund,1000.8946,22-May-2023
-146065,DSP Mutual Fund,DSP Overnight Fund,,INF740KA1OR2,Open Ended Schemes,Debt Scheme - Overnight Fund,1000.1733,19-Dec-2026
-146066,DSP Mutual Fund,DSP Overnight Fund,,INF740KA1OU6,Open Ended Schemes,Debt Scheme - Overnight Fund,1000.1577,19-Dec-2026
+146065,DSP Mutual Fund,DSP Overnight Fund,,INF740KA1OR2,Open Ended Schemes,Debt Scheme - Overnight Fund,1000.0099,20-Dec-2026
+146066,DSP Mutual Fund,DSP Overnight Fund,,INF740KA1OU6,Open Ended Schemes,Debt Scheme - Overnight Fund,1000.0099,20-Dec-2026
 146067,Tata Mutual Fund,Tata Ultra Short Term Fund,INF277K014T4,,Open Ended Schemes,Debt Scheme - Ultra Short Duration Fund,10.4086,18-Dec-2026
 146068,Tata Mutual Fund,Tata Ultra Short Term Fund,,INF277K015T1,Open Ended Schemes,Debt Scheme - Ultra Short Duration Fund,10.4086,18-Dec-2026
 146069,Tata Mutual Fund,Tata Ultra Short Term Fund,INF277K012T8,,Open Ended Schemes,Debt Scheme - Ultra Short Duration Fund,16.4452,18-Dec-2026
@@ -8556,10 +8556,10 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category,NAV,NAV d
 146128,Canara Robeco Mutual Fund,Canara Robeco Small Cap Fund,INF760K01JG7,INF760K01JH5,Open Ended Schemes,Equity Schemes - Small Cap Fund,32.6700,18-Dec-2026
 146130,Canara Robeco Mutual Fund,Canara Robeco Small Cap Fund,INF760K01JC6,,Open Ended Schemes,Equity Schemes - Small Cap Fund,45.1300,18-Dec-2026
 146131,Canara Robeco Mutual Fund,Canara Robeco Small Cap Fund,INF760K01JD4,INF760K01JE2,Open Ended Schemes,Equity Schemes - Small Cap Fund,37.1300,18-Dec-2026
-146138,Kotak Mahindra Mutual Fund,Kotak Overnight Fund,,INF174KA1BB8,Open Ended Schemes,Debt Scheme - Overnight Fund,1004.7568,18-Dec-2026
-146140,Kotak Mahindra Mutual Fund,Kotak Overnight Fund,,INF174KA1BE2,Open Ended Schemes,Debt Scheme - Overnight Fund,1003.6055,18-Dec-2026
-146141,Kotak Mahindra Mutual Fund,Kotak Overnight Fund,INF174KA1BF9,,Open Ended Schemes,Debt Scheme - Overnight Fund,1491.931,18-Dec-2026
-146142,Kotak Mahindra Mutual Fund,Kotak Overnight Fund,INF174KA1BC6,,Open Ended Schemes,Debt Scheme - Overnight Fund,1481.0776,18-Dec-2026
+146138,Kotak Mahindra Mutual Fund,Kotak Overnight Fund,,INF174KA1BB8,Open Ended Schemes,Debt Scheme - Overnight Fund,1004.7568,20-Dec-2026
+146140,Kotak Mahindra Mutual Fund,Kotak Overnight Fund,,INF174KA1BE2,Open Ended Schemes,Debt Scheme - Overnight Fund,1003.6055,20-Dec-2026
+146141,Kotak Mahindra Mutual Fund,Kotak Overnight Fund,INF174KA1BF9,,Open Ended Schemes,Debt Scheme - Overnight Fund,1492.4225,20-Dec-2026
+146142,Kotak Mahindra Mutual Fund,Kotak Overnight Fund,INF174KA1BC6,,Open Ended Schemes,Debt Scheme - Overnight Fund,1481.5606,20-Dec-2026
 146144,HDFC Mutual Fund,HDFC FMP 1182D January 2019 (1),INF179KC1171,,Close Ended Schemes,Income,10,12-Apr-2022
 146145,HDFC Mutual Fund,HDFC FMP 1182D January 2019 (1),INF179KC1122,,Close Ended Schemes,Income,12.8188,12-Apr-2022
 146146,HDFC Mutual Fund,HDFC FMP 1182D January 2019 (1),INF179KC1163,,Close Ended Schemes,Income,10,12-Apr-2022
@@ -8575,16 +8575,16 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category,NAV,NAV d
 146170,Nippon India Mutual Fund,Nippon India Fixed Horizon Fund - XXXX - Series 14,INF204KB1V50,,Close Ended Schemes,Income,10.7749,20-Sep-2019
 146171,Nippon India Mutual Fund,Nippon India Fixed Horizon Fund - XXXX - Series 14,INF204KB1V35,,Close Ended Schemes,Income,12.7453,02-May-2022
 146172,Nippon India Mutual Fund,Nippon India Fixed Horizon Fund - XXXX - Series 14,INF204KB1V43,,Close Ended Schemes,Income,12.8605,02-May-2022
-146183,Bandhan Mutual Fund,BANDHAN Overnight Fund,INF194KB1496,INF194KB1504,Open Ended Schemes,Debt Scheme - Overnight Fund,1003.3837,18-Dec-2026
-146184,Bandhan Mutual Fund,BANDHAN Overnight Fund,INF194KB1520,INF194KB1538,Open Ended Schemes,Debt Scheme - Overnight Fund,1359.0484,18-Dec-2026
-146185,Bandhan Mutual Fund,BANDHAN Overnight Fund,INF194KB1363,INF194KB1371,Open Ended Schemes,Debt Scheme - Overnight Fund,1003.3417,18-Dec-2026
-146186,Bandhan Mutual Fund,BANDHAN Overnight Fund,INF194KB1397,INF194KB1405,Open Ended Schemes,Debt Scheme - Overnight Fund,1353.0579,18-Dec-2026
-146187,Bandhan Mutual Fund,BANDHAN Overnight Fund,INF194KB1314,,Open Ended Schemes,Debt Scheme - Overnight Fund,1478.7279,18-Dec-2026
-146188,Bandhan Mutual Fund,BANDHAN Overnight Fund,INF194KB1330,INF194KB1348,Open Ended Schemes,Debt Scheme - Overnight Fund,1000.0098,18-Dec-2026
-146189,Bandhan Mutual Fund,BANDHAN Overnight Fund,INF194KB1421,INF194KB1439,Open Ended Schemes,Debt Scheme - Overnight Fund,1002.0578,18-Dec-2026
-146190,Bandhan Mutual Fund,BANDHAN Overnight Fund,INF194KB1462,INF194KB1470,Open Ended Schemes,Debt Scheme - Overnight Fund,1000.0098,18-Dec-2026
-146191,Bandhan Mutual Fund,BANDHAN Overnight Fund,INF194KB1447,,Open Ended Schemes,Debt Scheme - Overnight Fund,1491.3202,18-Dec-2026
-146192,Bandhan Mutual Fund,BANDHAN Overnight Fund,INF194KB1553,INF194KB1561,Open Ended Schemes,Debt Scheme - Overnight Fund,1001.1480,18-Dec-2026
+146183,Bandhan Mutual Fund,BANDHAN Overnight Fund,INF194KB1496,INF194KB1504,Open Ended Schemes,Debt Scheme - Overnight Fund,1003.7200,20-Dec-2026
+146184,Bandhan Mutual Fund,BANDHAN Overnight Fund,INF194KB1520,INF194KB1538,Open Ended Schemes,Debt Scheme - Overnight Fund,1359.5028,20-Dec-2026
+146185,Bandhan Mutual Fund,BANDHAN Overnight Fund,INF194KB1363,INF194KB1371,Open Ended Schemes,Debt Scheme - Overnight Fund,1003.6727,20-Dec-2026
+146186,Bandhan Mutual Fund,BANDHAN Overnight Fund,INF194KB1397,INF194KB1405,Open Ended Schemes,Debt Scheme - Overnight Fund,1353.5033,20-Dec-2026
+146187,Bandhan Mutual Fund,BANDHAN Overnight Fund,INF194KB1314,,Open Ended Schemes,Debt Scheme - Overnight Fund,1479.2142,20-Dec-2026
+146188,Bandhan Mutual Fund,BANDHAN Overnight Fund,INF194KB1330,INF194KB1348,Open Ended Schemes,Debt Scheme - Overnight Fund,1000.0098,20-Dec-2026
+146189,Bandhan Mutual Fund,BANDHAN Overnight Fund,INF194KB1421,INF194KB1439,Open Ended Schemes,Debt Scheme - Overnight Fund,1001.2627,20-Dec-2026
+146190,Bandhan Mutual Fund,BANDHAN Overnight Fund,INF194KB1462,INF194KB1470,Open Ended Schemes,Debt Scheme - Overnight Fund,1000.0098,20-Dec-2026
+146191,Bandhan Mutual Fund,BANDHAN Overnight Fund,INF194KB1447,,Open Ended Schemes,Debt Scheme - Overnight Fund,1491.8188,20-Dec-2026
+146192,Bandhan Mutual Fund,BANDHAN Overnight Fund,INF194KB1553,INF194KB1561,Open Ended Schemes,Debt Scheme - Overnight Fund,1000.3469,20-Dec-2026
 146193,Edelweiss Mutual Fund,Edelweiss Small Cap Fund,INF754K01JJ4,,Open Ended Schemes,Equity Scheme - Small Cap Fund,47.481,18-Dec-2026
 146194,Edelweiss Mutual Fund,Edelweiss Small Cap Fund,INF754K01JK2,INF754K01JL0,Open Ended Schemes,Equity Scheme - Small Cap Fund,41.26,18-Dec-2026
 146196,Edelweiss Mutual Fund,Edelweiss Small Cap Fund,INF754K01JN6,,Open Ended Schemes,Equity Scheme - Small Cap Fund,53.501,18-Dec-2026
@@ -8784,14 +8784,14 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category,NAV,NAV d
 146671,Nippon India Mutual Fund,Nippon India Fixed Horizon Fund - XLI - Series 1,INF204KB1Z07,,Close Ended Schemes,Income,12.5867,29-Apr-2022
 146672,Nippon India Mutual Fund,Nippon India Fixed Horizon Fund - XLI - Series 1,INF204KB1Y99,,Close Ended Schemes,Income,12.5867,29-Apr-2022
 146673,Nippon India Mutual Fund,Nippon India Fixed Horizon Fund - XLI - Series 1,INF204KB1Y73,,Close Ended Schemes,Income,12.5474,29-Apr-2022
-146675,Axis Mutual Fund,Axis Overnight Fund,INF846K01N65,,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund,1480.3192,18-Dec-2026
-146676,Axis Mutual Fund,Axis Overnight Fund,INF846K01N40,INF846K01N57,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund,1001.3592,18-Dec-2026
-146677,Axis Mutual Fund,Axis Overnight Fund,INF846K01N73,INF846K01N81,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund,1004.5189,18-Dec-2026
-146678,Axis Mutual Fund,Axis Overnight Fund,INF846K01O23,,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund,1474.4609,18-Dec-2026
-146679,Axis Mutual Fund,Axis Overnight Fund,,INF846K01N99,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund,1000.5073,18-Dec-2026
-146680,Axis Mutual Fund,Axis Overnight Fund,INF846K01O07,INF846K01O15,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund,1001.3255,18-Dec-2026
-146681,Axis Mutual Fund,Axis Overnight Fund,INF846K01O31,INF846K01O49,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund,1004.4914,18-Dec-2026
-146682,Axis Mutual Fund,Axis Overnight Fund,,INF846K01O56,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund,1000.5032,18-Dec-2026
+146675,Axis Mutual Fund,Axis Overnight Fund,INF846K01N65,,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund,1480.8147,20-Dec-2026
+146676,Axis Mutual Fund,Axis Overnight Fund,INF846K01N40,INF846K01N57,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund,1001.6943,20-Dec-2026
+146677,Axis Mutual Fund,Axis Overnight Fund,INF846K01N73,INF846K01N81,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund,1004.8552,20-Dec-2026
+146678,Axis Mutual Fund,Axis Overnight Fund,INF846K01O23,,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund,1474.9516,20-Dec-2026
+146679,Axis Mutual Fund,Axis Overnight Fund,,INF846K01N99,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund,1000.5073,20-Dec-2026
+146680,Axis Mutual Fund,Axis Overnight Fund,INF846K01O07,INF846K01O15,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund,1001.6587,20-Dec-2026
+146681,Axis Mutual Fund,Axis Overnight Fund,INF846K01O31,INF846K01O49,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund,1004.8257,20-Dec-2026
+146682,Axis Mutual Fund,Axis Overnight Fund,,INF846K01O56,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund,1000.5032,20-Dec-2026
 146695,Bandhan Mutual Fund,BANDHAN FIXED TERM PLAN SERIES - 179 (3652 DAYS),INF194KB1736,,Close Ended Schemes,Income,18.0156,18-Dec-2026
 146699,Bandhan Mutual Fund,BANDHAN FIXED TERM PLAN SERIES - 179 (3652 DAYS),INF194KB1793,,Close Ended Schemes,Income,11.4429,18-Dec-2026
 146701,Bandhan Mutual Fund,BANDHAN FIXED TERM PLAN SERIES - 179 (3652 DAYS),INF194KB1777,,Close Ended Schemes,Income,18.3690,18-Dec-2026
@@ -8904,10 +8904,10 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category,NAV,NAV d
 146955,Sundaram Mutual Fund,Sundaram Overnight Fund,INF903JA1HK7,,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund,1049.5696,13-Sep-2024
 146956,Sundaram Mutual Fund,Sundaram Overnight Fund,INF903JA1HL5,,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund,1067.4522,13-Sep-2024
 146958,Sundaram Mutual Fund,Sundaram Overnight Fund,INF903JA1HE0,,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund,1068.8381,13-Sep-2024
-146959,Sundaram Mutual Fund,Sundaram Overnight Fund,INF903JA1GZ7,,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund,1474.0320,19-Dec-2026
-146960,Sundaram Mutual Fund,Sundaram Overnight Fund,INF903JA1HA8,INF903JA1HF7,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund,1014.4409,19-Dec-2026
-146962,Sundaram Mutual Fund,Sundaram Overnight Fund,INF903JA1HH3,INF903JA1HM3,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund,1019.9605,19-Dec-2026
-146963,Sundaram Mutual Fund,Sundaram Overnight Fund,INF903JA1HG5,,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund,1485.2053,19-Dec-2026
+146959,Sundaram Mutual Fund,Sundaram Overnight Fund,INF903JA1GZ7,,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund,1474.2667,20-Dec-2026
+146960,Sundaram Mutual Fund,Sundaram Overnight Fund,INF903JA1HA8,INF903JA1HF7,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund,1014.6024,20-Dec-2026
+146962,Sundaram Mutual Fund,Sundaram Overnight Fund,INF903JA1HH3,INF903JA1HM3,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund,1020.1257,20-Dec-2026
+146963,Sundaram Mutual Fund,Sundaram Overnight Fund,INF903JA1HG5,,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund,1485.4459,20-Dec-2026
 146964,Sundaram Mutual Fund,Sundaram Overnight Fund,INF903JA1HJ9,,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund,1000.0300,13-Sep-2024
 146973,SBI Mutual Fund,SBI Fixed Maturity Plan (FMP) - Series 1 (3668 Days),INF200KA1C95,,Close Ended Schemes,Income,17.7072,18-Dec-2026
 146974,SBI Mutual Fund,SBI Fixed Maturity Plan (FMP) - Series 1 (3668 Days),INF200KA1D03,,Close Ended Schemes,Income,17.9404,18-Dec-2026
@@ -8991,12 +8991,12 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category,NAV,NAV d
 147204,Mirae Asset Mutual Fund,Mirae Asset Focused Fund,INF769K01ER6,INF769K01EV8,Open Ended Schemes,Equity Schemes - Focused Fund,24.754,18-Dec-2026
 147205,Mirae Asset Mutual Fund,Mirae Asset Focused Fund,INF769K01ET2,INF769K01EW6,Open Ended Schemes,Equity Schemes - Focused Fund,27.399,18-Dec-2026
 147206,Mirae Asset Mutual Fund,Mirae Asset Focused Fund,INF769K01EU0,,Open Ended Schemes,Equity Schemes - Focused Fund,29.789,18-Dec-2026
-147211,Franklin Templeton Mutual Fund,Franklin India Overnight Fund,INF090I01SR1,INF090I01SQ3,Open Ended Schemes,Debt Scheme - Overnight Fund,1000.8179,18-Dec-2026
-147212,Franklin Templeton Mutual Fund,Franklin India Overnight Fund,,INF090I01ST7,Open Ended Schemes,Debt Scheme - Overnight Fund,1000.0007,18-Dec-2026
-147213,Franklin Templeton Mutual Fund,Franklin India Overnight Fund,INF090I01SO8,,Open Ended Schemes,Debt Scheme - Overnight Fund,1453.6044,18-Dec-2026
-147214,Franklin Templeton Mutual Fund,Franklin India Overnight Fund,INF090I01SS9,,Open Ended Schemes,Debt Scheme - Overnight Fund,1458.9663,18-Dec-2026
-147215,Franklin Templeton Mutual Fund,Franklin India Overnight Fund,,INF090I01SM2,Open Ended Schemes,Debt Scheme - Overnight Fund,1000.0001,18-Dec-2026
-147216,Franklin Templeton Mutual Fund,Franklin India Overnight Fund,INF090I01SN0,INF090I01SP5,Open Ended Schemes,Debt Scheme - Overnight Fund,1000.8151,18-Dec-2026
+147211,Franklin Templeton Mutual Fund,Franklin India Overnight Fund,INF090I01SR1,INF090I01SQ3,Open Ended Schemes,Debt Scheme - Overnight Fund,1000.0026,20-Dec-2026
+147212,Franklin Templeton Mutual Fund,Franklin India Overnight Fund,,INF090I01ST7,Open Ended Schemes,Debt Scheme - Overnight Fund,1000.0007,20-Dec-2026
+147213,Franklin Templeton Mutual Fund,Franklin India Overnight Fund,INF090I01SO8,,Open Ended Schemes,Debt Scheme - Overnight Fund,1454.0685,20-Dec-2026
+147214,Franklin Templeton Mutual Fund,Franklin India Overnight Fund,INF090I01SS9,,Open Ended Schemes,Debt Scheme - Overnight Fund,1459.4356,20-Dec-2026
+147215,Franklin Templeton Mutual Fund,Franklin India Overnight Fund,,INF090I01SM2,Open Ended Schemes,Debt Scheme - Overnight Fund,1000.0001,20-Dec-2026
+147216,Franklin Templeton Mutual Fund,Franklin India Overnight Fund,INF090I01SN0,INF090I01SP5,Open Ended Schemes,Debt Scheme - Overnight Fund,1000.0066,20-Dec-2026
 147233,HDFC Mutual Fund,HDFC FMP 1100D April 2019 (1),INF179KC1916,,Close Ended Schemes,Income,10,11-May-2022
 147234,HDFC Mutual Fund,HDFC FMP 1100D April 2019 (1),INF179KC1957,,Close Ended Schemes,Income,10,11-May-2022
 147235,HDFC Mutual Fund,HDFC FMP 1100D April 2019 (1),INF179KC1940,,Close Ended Schemes,Income,10,11-May-2022
@@ -9156,24 +9156,24 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category,NAV,NAV d
 147542,ITI Mutual Fund,ITI ELSS Tax Saver Fund,INF00XX01408,,Open Ended Schemes,Equity Scheme - ELSS,25.4446,18-Dec-2026
 147543,ITI Mutual Fund,ITI ELSS Tax Saver Fund,INF00XX01382,,Open Ended Schemes,Equity Scheme - ELSS,21.8868,18-Dec-2026
 147544,ITI Mutual Fund,ITI ELSS Tax Saver Fund,INF00XX01374,,Open Ended Schemes,Equity Scheme - ELSS,25.0067,18-Dec-2026
-147549,Edelweiss Mutual Fund,Edelweiss Overnight Fund,INF754K01KI4,INF754K01KH6,Open Ended Schemes,Debt Scheme - Overnight Fund,1096.0373,19-Dec-2026
-147550,Edelweiss Mutual Fund,Edelweiss Overnight Fund,INF754K01JZ0,INF754K01JY3,Open Ended Schemes,Debt Scheme - Overnight Fund,1363.0977,19-Dec-2026
-147551,Edelweiss Mutual Fund,Edelweiss Overnight Fund,INF754K01KD5,INF754K01KC7,Open Ended Schemes,Debt Scheme - Overnight Fund,1375.553,19-Dec-2026
-147552,Edelweiss Mutual Fund,Edelweiss Overnight Fund,,INF754K01KF0,Open Ended Schemes,Debt Scheme - Overnight Fund,1008.3848,19-Dec-2026
-147553,Edelweiss Mutual Fund,Edelweiss Overnight Fund,,INF754K01KG8,Open Ended Schemes,Debt Scheme - Overnight Fund,1017.2158,19-Dec-2026
-147554,Edelweiss Mutual Fund,Edelweiss Overnight Fund,INF754K01KB9,INF754K01KA1,Open Ended Schemes,Debt Scheme - Overnight Fund,1061.5226,19-Dec-2026
-147555,Edelweiss Mutual Fund,Edelweiss Overnight Fund,INF754K01KK0,INF754K01KJ2,Open Ended Schemes,Debt Scheme - Overnight Fund,1008.217,19-Dec-2026
-147556,Edelweiss Mutual Fund,Edelweiss Overnight Fund,INF754K01KM6,INF754K01KL8,Open Ended Schemes,Debt Scheme - Overnight Fund,1369.2654,19-Dec-2026
-147557,Edelweiss Mutual Fund,Edelweiss Overnight Fund,,INF754K01JW7,Open Ended Schemes,Debt Scheme - Overnight Fund,1000.2664,19-Dec-2026
-147558,Edelweiss Mutual Fund,Edelweiss Overnight Fund,,INF754K01JX5,Open Ended Schemes,Debt Scheme - Overnight Fund,1379.2183,19-Dec-2026
+147549,Edelweiss Mutual Fund,Edelweiss Overnight Fund,INF754K01KI4,INF754K01KH6,Open Ended Schemes,Debt Scheme - Overnight Fund,1096.2152,20-Dec-2026
+147550,Edelweiss Mutual Fund,Edelweiss Overnight Fund,INF754K01JZ0,INF754K01JY3,Open Ended Schemes,Debt Scheme - Overnight Fund,1363.3218,20-Dec-2026
+147551,Edelweiss Mutual Fund,Edelweiss Overnight Fund,INF754K01KD5,INF754K01KC7,Open Ended Schemes,Debt Scheme - Overnight Fund,1375.7784,20-Dec-2026
+147552,Edelweiss Mutual Fund,Edelweiss Overnight Fund,,INF754K01KF0,Open Ended Schemes,Debt Scheme - Overnight Fund,1008.3848,20-Dec-2026
+147553,Edelweiss Mutual Fund,Edelweiss Overnight Fund,,INF754K01KG8,Open Ended Schemes,Debt Scheme - Overnight Fund,1017.3811,20-Dec-2026
+147554,Edelweiss Mutual Fund,Edelweiss Overnight Fund,INF754K01KB9,INF754K01KA1,Open Ended Schemes,Debt Scheme - Overnight Fund,1061.6966,20-Dec-2026
+147555,Edelweiss Mutual Fund,Edelweiss Overnight Fund,INF754K01KK0,INF754K01KJ2,Open Ended Schemes,Debt Scheme - Overnight Fund,1008.381,20-Dec-2026
+147556,Edelweiss Mutual Fund,Edelweiss Overnight Fund,INF754K01KM6,INF754K01KL8,Open Ended Schemes,Debt Scheme - Overnight Fund,1369.4878,20-Dec-2026
+147557,Edelweiss Mutual Fund,Edelweiss Overnight Fund,,INF754K01JW7,Open Ended Schemes,Debt Scheme - Overnight Fund,1000.2664,20-Dec-2026
+147558,Edelweiss Mutual Fund,Edelweiss Overnight Fund,,INF754K01JX5,Open Ended Schemes,Debt Scheme - Overnight Fund,1379.4443,20-Dec-2026
 147563,Mahindra Manulife Mutual Fund,Mahindra Manulife Overnight Fund,,INF174V01846,Open Ended Schemes,Debt Scheme - Overnight Fund,1451.1058,20-Dec-2026
 147564,Mahindra Manulife Mutual Fund,Mahindra Manulife Overnight Fund,INF174V01838,,Open Ended Schemes,Debt Scheme - Overnight Fund,1447.5263,20-Dec-2026
 147565,Mahindra Manulife Mutual Fund,Mahindra Manulife Overnight Fund,INF174V01812,,Open Ended Schemes,Debt Scheme - Overnight Fund,1436.7433,20-Dec-2026
 147566,Mahindra Manulife Mutual Fund,Mahindra Manulife Overnight Fund,,INF174V01820,Open Ended Schemes,Debt Scheme - Overnight Fund,1274.2389,20-Dec-2026
 147567,Axis Mutual Fund,Axis Money Market Fund,INF846K01Q62,,Open Ended Schemes,Income/Debt Oriented Schemes - Money Market Fund,1588.0523,18-Dec-2026
 147568,Axis Mutual Fund,Axis Money Market Fund,INF846K01R46,,Open Ended Schemes,Income/Debt Oriented Schemes - Money Market Fund,1569.7652,18-Dec-2026
-147569,Edelweiss Mutual Fund,Edelweiss Overnight Fund,INF754K01KE3,,Open Ended Schemes,Debt Scheme - Overnight Fund,1440.7502,19-Dec-2026
-147570,Edelweiss Mutual Fund,Edelweiss Overnight Fund,INF754K01JV9,,Open Ended Schemes,Debt Scheme - Overnight Fund,1446.5785,19-Dec-2026
+147569,Edelweiss Mutual Fund,Edelweiss Overnight Fund,INF754K01KE3,,Open Ended Schemes,Debt Scheme - Overnight Fund,1440.9843,20-Dec-2026
+147570,Edelweiss Mutual Fund,Edelweiss Overnight Fund,INF754K01JV9,,Open Ended Schemes,Debt Scheme - Overnight Fund,1446.8156,20-Dec-2026
 147571,Axis Mutual Fund,Axis Money Market Fund,,INF846K01Q70,Open Ended Schemes,Income/Debt Oriented Schemes - Money Market Fund,1005.6131,18-Dec-2026
 147572,Axis Mutual Fund,Axis Money Market Fund,INF846K01R12,INF846K01R04,Open Ended Schemes,Income/Debt Oriented Schemes - Money Market Fund,1013.2451,18-Dec-2026
 147573,Axis Mutual Fund,Axis Money Market Fund,INF846K01R38,INF846K01R20,Open Ended Schemes,Income/Debt Oriented Schemes - Money Market Fund,1220.9133,18-Dec-2026
@@ -9183,12 +9183,12 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category,NAV,NAV d
 147577,Axis Mutual Fund,Axis Money Market Fund,,INF846K01R53,Open Ended Schemes,Income/Debt Oriented Schemes - Money Market Fund,1005.6127,18-Dec-2026
 147578,Axis Mutual Fund,Axis Money Market Fund,INF846K01R95,INF846K01R87,Open Ended Schemes,Income/Debt Oriented Schemes - Money Market Fund,1009.8788,18-Dec-2026
 147579,Nippon India Mutual Fund,Nippon India ETF BSE Sensex Next 50,INF204KB15D0,,Open Ended Schemes,Exchange Traded Funds,92.7876,18-Dec-2026
-147600,PGIM India Mutual Fund,PGIM India Overnight Fund,INF663L01T43,,Open Ended Schemes,Debt Scheme - Overnight Fund,1433.9863,19-Dec-2026
-147605,PGIM India Mutual Fund,PGIM India Overnight Fund,,INF663L01T35,Open Ended Schemes,Debt Scheme - Overnight Fund,1000.0088,19-Dec-2026
-147606,PGIM India Mutual Fund,PGIM India Overnight Fund,INF663L01T01,,Open Ended Schemes,Debt Scheme - Overnight Fund,1440.5995,19-Dec-2026
-147607,PGIM India Mutual Fund,PGIM India Overnight Fund,INF663L01T50,INF663L01T68,Open Ended Schemes,Debt Scheme - Overnight Fund,1006.8756,19-Dec-2026
-147608,PGIM India Mutual Fund,PGIM India Overnight Fund,INF663L01T19,INF663L01T27,Open Ended Schemes,Debt Scheme - Overnight Fund,1000.2171,19-Dec-2026
-147609,PGIM India Mutual Fund,PGIM India Overnight Fund,,INF663L01T76,Open Ended Schemes,Debt Scheme - Overnight Fund,1000,19-Dec-2026
+147600,PGIM India Mutual Fund,PGIM India Overnight Fund,INF663L01T43,,Open Ended Schemes,Debt Scheme - Overnight Fund,1434.2161,20-Dec-2026
+147605,PGIM India Mutual Fund,PGIM India Overnight Fund,,INF663L01T35,Open Ended Schemes,Debt Scheme - Overnight Fund,1000.0088,20-Dec-2026
+147606,PGIM India Mutual Fund,PGIM India Overnight Fund,INF663L01T01,,Open Ended Schemes,Debt Scheme - Overnight Fund,1440.8313,20-Dec-2026
+147607,PGIM India Mutual Fund,PGIM India Overnight Fund,INF663L01T50,INF663L01T68,Open Ended Schemes,Debt Scheme - Overnight Fund,1007.0368,20-Dec-2026
+147608,PGIM India Mutual Fund,PGIM India Overnight Fund,INF663L01T19,INF663L01T27,Open Ended Schemes,Debt Scheme - Overnight Fund,1000.3865,20-Dec-2026
+147609,PGIM India Mutual Fund,PGIM India Overnight Fund,,INF663L01T76,Open Ended Schemes,Debt Scheme - Overnight Fund,1000,20-Dec-2026
 147614,Tata Mutual Fund,Tata Nifty Private Bank Exchange Traded Fund,INF277K010X4,,Open Ended Schemes,Other Scheme - Other  ETFs,327.9520,18-Dec-2026
 147615,ITI Mutual Fund,ITI Arbitrage Fund,INF00XX01457,INF00XX01465,Open Ended Schemes,Hybrid Scheme - Arbitrage Fund,14.8264,18-Dec-2026
 147616,ITI Mutual Fund,ITI Arbitrage Fund,INF00XX01424,INF00XX01432,Open Ended Schemes,Hybrid Scheme - Arbitrage Fund,14.0504,18-Dec-2026
@@ -9281,14 +9281,14 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category,NAV,NAV d
 147733,Mahindra Manulife Mutual Fund,Mahindra Manulife Ultra Short Term Fund,,INF174V01895,Open Ended Schemes,Income/Debt Oriented Schemes - Ultra Short Term Fund,1285.3888,18-Dec-2026
 147734,Mahindra Manulife Mutual Fund,Mahindra Manulife Ultra Short Term Fund,INF174V01853,,Open Ended Schemes,Income/Debt Oriented Schemes - Ultra Short Term Fund,1500.2398,18-Dec-2026
 147735,Aditya Birla Sun Life Mutual Fund,ADITYA BIRLA SUN LIFE NIFTY BANK ETF,INF209KB17D5,,Open Ended Schemes,Exchange Traded Funds,65.5856,18-Dec-2026
-147736,Mirae Asset Mutual Fund,Mirae Asset Overnight Fund,INF769K01FG6,,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund,1433.9521,18-Dec-2026
-147737,Mirae Asset Mutual Fund,Mirae Asset Overnight Fund,,INF769K01FJ0,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund,1000.0243,18-Dec-2026
-147738,Mirae Asset Mutual Fund,Mirae Asset Overnight Fund,INF769K01FF8,INF769K01FI2,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund,1003.6717,18-Dec-2026
-147739,Mirae Asset Mutual Fund,Mirae Asset Overnight Fund,INF769K01FE1,,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund,1424.6680,18-Dec-2026
-147740,Mirae Asset Mutual Fund,Mirae Asset Overnight Fund,,INF769K01FK8,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund,1000.2962,18-Dec-2026
-147741,Mirae Asset Mutual Fund,Mirae Asset Overnight Fund,,INF769K01FM4,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund,1000.3474,18-Dec-2026
-147742,Mirae Asset Mutual Fund,Mirae Asset Overnight Fund,INF769K01FD3,INF769K01FH4,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund,1003.6111,18-Dec-2026
-147743,Mirae Asset Mutual Fund,Mirae Asset Overnight Fund,,INF769K01FL6,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund,1000.0066,18-Dec-2026
+147736,Mirae Asset Mutual Fund,Mirae Asset Overnight Fund,INF769K01FG6,,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund,1434.4143,20-Dec-2026
+147737,Mirae Asset Mutual Fund,Mirae Asset Overnight Fund,,INF769K01FJ0,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund,1000.0243,20-Dec-2026
+147738,Mirae Asset Mutual Fund,Mirae Asset Overnight Fund,INF769K01FF8,INF769K01FI2,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund,1003.9952,20-Dec-2026
+147739,Mirae Asset Mutual Fund,Mirae Asset Overnight Fund,INF769K01FE1,,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund,1425.1186,20-Dec-2026
+147740,Mirae Asset Mutual Fund,Mirae Asset Overnight Fund,,INF769K01FK8,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund,1000.6185,20-Dec-2026
+147741,Mirae Asset Mutual Fund,Mirae Asset Overnight Fund,,INF769K01FM4,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund,1000.6633,20-Dec-2026
+147742,Mirae Asset Mutual Fund,Mirae Asset Overnight Fund,INF769K01FD3,INF769K01FH4,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund,1003.9285,20-Dec-2026
+147743,Mirae Asset Mutual Fund,Mirae Asset Overnight Fund,,INF769K01FL6,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund,1000.0066,20-Dec-2026
 147748,Union Mutual Fund,Union Large & Midcap Fund,INF582M01GD4,,Open Ended Schemes,Equity Scheme - Large & Mid Cap Fund,28.76,18-Dec-2026
 147749,Union Mutual Fund,Union Large & Midcap Fund,INF582M01GG7,INF582M01GF9,Open Ended Schemes,Equity Scheme - Large & Mid Cap Fund,26.67,18-Dec-2026
 147750,Union Mutual Fund,Union Large & Midcap Fund,INF582M01GA0,,Open Ended Schemes,Equity Scheme - Large & Mid Cap Fund,31.38,18-Dec-2026
@@ -9358,14 +9358,14 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category,NAV,NAV d
 147867,Tata Mutual Fund,Tata Quant Fund,INF277K016Y9,,Open Ended Schemes,Equity Scheme - Sectoral/ Thematic,0.0000,01-Apr-2025
 147868,Tata Mutual Fund,Tata Quant Fund,INF277K018Y5,,Open Ended Schemes,Equity Scheme - Sectoral/ Thematic,0.0000,01-Apr-2025
 147869,Tata Mutual Fund,Tata Quant Fund,INF277K015Y1,,Open Ended Schemes,Equity Scheme - Sectoral/ Thematic,0.0000,01-Apr-2025
-147878,Invesco Mutual Fund,Invesco India Overnight Fund,INF205KA1114,,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund,1407.6769,19-Dec-2026
-147879,Invesco Mutual Fund,Invesco India Overnight Fund,INF205KA1106,INF205KA1098,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund,1004.3895,19-Dec-2026
-147880,Invesco Mutual Fund,Invesco India Overnight Fund,,INF205KA1072,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund,1000.1395,19-Dec-2026
-147881,Invesco Mutual Fund,Invesco India Overnight Fund,,INF205KA1080,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund,1001.1217,19-Dec-2026
-147883,Invesco Mutual Fund,Invesco India Overnight Fund,INF205KA1163,,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund,1413.1919,19-Dec-2026
-147884,Invesco Mutual Fund,Invesco India Overnight Fund,,INF205KA1122,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund,1000.5303,19-Dec-2026
+147878,Invesco Mutual Fund,Invesco India Overnight Fund,INF205KA1114,,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund,1407.9055,20-Dec-2026
+147879,Invesco Mutual Fund,Invesco India Overnight Fund,INF205KA1106,INF205KA1098,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund,1004.5531,20-Dec-2026
+147880,Invesco Mutual Fund,Invesco India Overnight Fund,,INF205KA1072,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund,1000.1395,20-Dec-2026
+147881,Invesco Mutual Fund,Invesco India Overnight Fund,,INF205KA1080,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund,1001.2844,20-Dec-2026
+147883,Invesco Mutual Fund,Invesco India Overnight Fund,INF205KA1163,,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund,1413.4236,20-Dec-2026
+147884,Invesco Mutual Fund,Invesco India Overnight Fund,,INF205KA1122,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund,1000.5303,20-Dec-2026
 147885,Invesco Mutual Fund,Invesco India Overnight Fund,,INF205KA1130,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund,1001.7173,22-Apr-2025
-147886,Invesco Mutual Fund,Invesco India Overnight Fund,INF205KA1155,INF205KA1148,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund,1003.6111,19-Dec-2026
+147886,Invesco Mutual Fund,Invesco India Overnight Fund,INF205KA1155,INF205KA1148,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund,1003.7756,20-Dec-2026
 147888,Axis Mutual Fund,Axis Income Plus Arbitrage Omni FOF,INF846K01W07,INF846K01W15,Open Ended Schemes,Fund of Funds Scheme,15.5441,18-Dec-2026
 147889,Axis Mutual Fund,Axis Income Plus Arbitrage Omni FOF,INF846K01U09,,Open Ended Schemes,Fund of Funds Scheme,15.9035,18-Dec-2026
 147890,Axis Mutual Fund,Axis Income Plus Arbitrage Omni FOF,INF846K01V16,,Open Ended Schemes,Fund of Funds Scheme,15.5396,18-Dec-2026
@@ -9402,18 +9402,18 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category,NAV,NAV d
 147929,Axis Mutual Fund,Axis ESG Integration Strategy Fund,INF846K01W56,,Open Ended Schemes,Equity Scheme - Sectoral/ Thematic,21.38,18-Dec-2026
 147930,Axis Mutual Fund,Axis ESG Integration Strategy Fund,INF846K01W64,INF846K01W72,Open Ended Schemes,Equity Scheme - Sectoral/ Thematic,13.96,18-Dec-2026
 147931,Axis Mutual Fund,Axis ESG Integration Strategy Fund,INF846K01W31,INF846K01W49,Open Ended Schemes,Equity Scheme - Sectoral/ Thematic,15.19,18-Dec-2026
-147936,Bank of India Mutual Fund,BANK OF INDIA OVERNIGHT FUND,INF761K01EZ6,,Open Ended Schemes,Debt Scheme - Overnight Fund,1418.4264,19-Dec-2026
+147936,Bank of India Mutual Fund,BANK OF INDIA OVERNIGHT FUND,INF761K01EZ6,,Open Ended Schemes,Debt Scheme - Overnight Fund,1418.6581,20-Dec-2026
 147943,Bandhan Mutual Fund,BANDHAN Small Cap Fund,INF194KB1AM2,,Open Ended Schemes,Equity Scheme - Small Cap Fund,39.706,18-Dec-2026
 147944,Bandhan Mutual Fund,BANDHAN Small Cap Fund,INF194KB1AJ8,,Open Ended Schemes,Equity Scheme - Small Cap Fund,51.420,18-Dec-2026
 147945,Bandhan Mutual Fund,BANDHAN Small Cap Fund,INF194KB1AK6,,Open Ended Schemes,Equity Scheme - Small Cap Fund,35.793,18-Dec-2026
 147946,Bandhan Mutual Fund,BANDHAN Small Cap Fund,INF194KB1AL4,,Open Ended Schemes,Equity Scheme - Small Cap Fund,57.051,18-Dec-2026
 147947,Bank of India Mutual Fund,BANK OF INDIA OVERNIGHT FUND,,INF761K01FB4,Open Ended Schemes,Debt Scheme - Overnight Fund,1000.2841,29-Jan-2026
-147948,Bank of India Mutual Fund,BANK OF INDIA OVERNIGHT FUND,INF761K01EY9,INF761K01EX1,Open Ended Schemes,Debt Scheme - Overnight Fund,1003.6527,19-Dec-2026
-147949,Bank of India Mutual Fund,BANK OF INDIA OVERNIGHT FUND,INF761K01FD0,INF761K01FC2,Open Ended Schemes,Debt Scheme - Overnight Fund,1003.6111,19-Dec-2026
-147950,Bank of India Mutual Fund,BANK OF INDIA OVERNIGHT FUND,,INF761K01EW3,Open Ended Schemes,Debt Scheme - Overnight Fund,1000.8318,19-Dec-2026
-147951,Bank of India Mutual Fund,BANK OF INDIA OVERNIGHT FUND,INF761K01EU7,,Open Ended Schemes,Debt Scheme - Overnight Fund,1422.8374,19-Dec-2026
-147952,Bank of India Mutual Fund,BANK OF INDIA OVERNIGHT FUND,,INF761K01EV5,Open Ended Schemes,Debt Scheme - Overnight Fund,1000.0000,19-Dec-2026
-147953,Bank of India Mutual Fund,BANK OF INDIA OVERNIGHT FUND,,INF761K01FA6,Open Ended Schemes,Debt Scheme - Overnight Fund,1000.0000,19-Dec-2026
+147948,Bank of India Mutual Fund,BANK OF INDIA OVERNIGHT FUND,INF761K01EY9,INF761K01EX1,Open Ended Schemes,Debt Scheme - Overnight Fund,1003.8187,20-Dec-2026
+147949,Bank of India Mutual Fund,BANK OF INDIA OVERNIGHT FUND,INF761K01FD0,INF761K01FC2,Open Ended Schemes,Debt Scheme - Overnight Fund,1003.7751,20-Dec-2026
+147950,Bank of India Mutual Fund,BANK OF INDIA OVERNIGHT FUND,,INF761K01EW3,Open Ended Schemes,Debt Scheme - Overnight Fund,1000.9974,20-Dec-2026
+147951,Bank of India Mutual Fund,BANK OF INDIA OVERNIGHT FUND,INF761K01EU7,,Open Ended Schemes,Debt Scheme - Overnight Fund,1423.0718,20-Dec-2026
+147952,Bank of India Mutual Fund,BANK OF INDIA OVERNIGHT FUND,,INF761K01EV5,Open Ended Schemes,Debt Scheme - Overnight Fund,1000.0000,20-Dec-2026
+147953,Bank of India Mutual Fund,BANK OF INDIA OVERNIGHT FUND,,INF761K01FA6,Open Ended Schemes,Debt Scheme - Overnight Fund,1000.0000,20-Dec-2026
 147954,Franklin Templeton Mutual Fund,Franklin India Credit Risk Fund (No. of segregated portfolios-3),INF090I01TJ6,,Open Ended Schemes,Debt Scheme - Credit Risk Fund,0.0000,20-Jul-2020
 147955,Franklin Templeton Mutual Fund,Franklin India Credit Risk Fund (No. of segregated portfolios-3),INF090I01TL2,,Open Ended Schemes,Debt Scheme - Credit Risk Fund,0.0000,20-Jul-2020
 147956,Franklin Templeton Mutual Fund,Franklin India Credit Risk Fund (No. of segregated portfolios-3),INF090I01TK4,,Open Ended Schemes,Debt Scheme - Credit Risk Fund,0.0000,20-Jul-2020
@@ -10328,10 +10328,10 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category,NAV,NAV d
 149307,SBI Mutual Fund,SBI Fixed Maturity Plan (FMP) - Series 54 (1842 Days),INF200KA12B1,,Close Ended Schemes,Income,13.5417,23-Nov-2026
 149308,SBI Mutual Fund,SBI Fixed Maturity Plan (FMP) - Series 54 (1842 Days),INF200KA10B5,,Close Ended Schemes,Income,13.4616,23-Nov-2026
 149309,SBI Mutual Fund,SBI Fixed Maturity Plan (FMP) - Series 54 (1842 Days),INF200KA13B9,,Close Ended Schemes,Income,13.5423,23-Nov-2026
-149310,DSP Mutual Fund,DSP Overnight Fund,,,Open Ended Schemes,Debt Scheme - Overnight Fund,13.3436,19-Dec-2026
-149311,DSP Mutual Fund,DSP Overnight Fund,,,Open Ended Schemes,Debt Scheme - Overnight Fund,10.0016,19-Dec-2026
-149312,DSP Mutual Fund,DSP Overnight Fund,,,Open Ended Schemes,Debt Scheme - Overnight Fund,13.3436,19-Dec-2026
-149313,DSP Mutual Fund,DSP Overnight Fund,,,Open Ended Schemes,Debt Scheme - Overnight Fund,10.0016,19-Dec-2026
+149310,DSP Mutual Fund,DSP Overnight Fund,,,Open Ended Schemes,Debt Scheme - Overnight Fund,13.3458,20-Dec-2026
+149311,DSP Mutual Fund,DSP Overnight Fund,,,Open Ended Schemes,Debt Scheme - Overnight Fund,10.0000,20-Dec-2026
+149312,DSP Mutual Fund,DSP Overnight Fund,,,Open Ended Schemes,Debt Scheme - Overnight Fund,13.3458,20-Dec-2026
+149313,DSP Mutual Fund,DSP Overnight Fund,,,Open Ended Schemes,Debt Scheme - Overnight Fund,10.0000,20-Dec-2026
 149316,360 ONE Mutual Fund,360 ONE QUANT FUND,INF579M01AG6,INF579M01AH4,Open Ended Schemes,Equity Schemes - Thematic Fund,18.7620,18-Dec-2026
 149317,360 ONE Mutual Fund,360 ONE QUANT FUND,INF579M01AF8,,Open Ended Schemes,Equity Schemes - Thematic Fund,18.7620,18-Dec-2026
 149318,360 ONE Mutual Fund,360 ONE QUANT FUND,INF579M01AI2,,Open Ended Schemes,Equity Schemes - Thematic Fund,20.0078,18-Dec-2026
@@ -10409,14 +10409,14 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category,NAV,NAV d
 149405,Mahindra Manulife Mutual Fund,Mahindra Manulife Balanced Advantage Fund,INF174V01BC4,INF174V01BD2,Open Ended Schemes,Hybrid Schemes - Balanced Advantage Fund/ Dynamic Asset Allocation,12.3482,18-Dec-2026
 149406,Mahindra Manulife Mutual Fund,Mahindra Manulife Balanced Advantage Fund,INF174V01BE0,,Open Ended Schemes,Hybrid Schemes - Balanced Advantage Fund/ Dynamic Asset Allocation,16.9954,18-Dec-2026
 149407,Mahindra Manulife Mutual Fund,Mahindra Manulife Balanced Advantage Fund,INF174V01BF7,INF174V01BG5,Open Ended Schemes,Hybrid Schemes - Balanced Advantage Fund/ Dynamic Asset Allocation,13.6494,18-Dec-2026
-149408,ICICI Prudential Mutual Fund,ICICI Prudential Overnight Fund,INF109KC16H8,,Open Ended Schemes,Debt Scheme - Overnight Fund,1329.3820,18-Dec-2026
-149409,ICICI Prudential Mutual Fund,ICICI Prudential Overnight Fund,INF109KC17H6,,Open Ended Schemes,Debt Scheme - Overnight Fund,1000.0000,18-Dec-2026
-149410,ICICI Prudential Mutual Fund,ICICI Prudential Overnight Fund,INF109KC15H0,,Open Ended Schemes,Debt Scheme - Overnight Fund,1329.3924,18-Dec-2026
-149411,ICICI Prudential Mutual Fund,ICICI Prudential Overnight Fund,INF109KC18H4,,Open Ended Schemes,Debt Scheme - Overnight Fund,1000.0000,18-Dec-2026
-149412,Bank of India Mutual Fund,BANK OF INDIA OVERNIGHT FUND,,,Open Ended Schemes,Debt Scheme - Overnight Fund,1000.0000,19-Dec-2026
-149413,Bank of India Mutual Fund,BANK OF INDIA OVERNIGHT FUND,,,Open Ended Schemes,Debt Scheme - Overnight Fund,1337.9527,19-Dec-2026
-149414,Bank of India Mutual Fund,BANK OF INDIA OVERNIGHT FUND,,,Open Ended Schemes,Debt Scheme - Overnight Fund,1337.7134,19-Dec-2026
-149415,Bank of India Mutual Fund,BANK OF INDIA OVERNIGHT FUND,,,Open Ended Schemes,Debt Scheme - Overnight Fund,1000.0000,19-Dec-2026
+149408,ICICI Prudential Mutual Fund,ICICI Prudential Overnight Fund,INF109KC16H8,,Open Ended Schemes,Debt Scheme - Overnight Fund,1329.8178,20-Dec-2026
+149409,ICICI Prudential Mutual Fund,ICICI Prudential Overnight Fund,INF109KC17H6,,Open Ended Schemes,Debt Scheme - Overnight Fund,1000.0000,20-Dec-2026
+149410,ICICI Prudential Mutual Fund,ICICI Prudential Overnight Fund,INF109KC15H0,,Open Ended Schemes,Debt Scheme - Overnight Fund,1329.8283,20-Dec-2026
+149411,ICICI Prudential Mutual Fund,ICICI Prudential Overnight Fund,INF109KC18H4,,Open Ended Schemes,Debt Scheme - Overnight Fund,1000.0000,20-Dec-2026
+149412,Bank of India Mutual Fund,BANK OF INDIA OVERNIGHT FUND,,,Open Ended Schemes,Debt Scheme - Overnight Fund,1000.0000,20-Dec-2026
+149413,Bank of India Mutual Fund,BANK OF INDIA OVERNIGHT FUND,,,Open Ended Schemes,Debt Scheme - Overnight Fund,1338.1730,20-Dec-2026
+149414,Bank of India Mutual Fund,BANK OF INDIA OVERNIGHT FUND,,,Open Ended Schemes,Debt Scheme - Overnight Fund,1337.9336,20-Dec-2026
+149415,Bank of India Mutual Fund,BANK OF INDIA OVERNIGHT FUND,,,Open Ended Schemes,Debt Scheme - Overnight Fund,1000.0000,20-Dec-2026
 149430,SBI Mutual Fund,SBI Fixed Maturity Plan (FMP) - Series 57 (1835 Days),INF200KA15C2,,Close Ended Schemes,Income,13.4727,18-Dec-2026
 149431,SBI Mutual Fund,SBI Fixed Maturity Plan (FMP) - Series 57 (1835 Days),INF200KA14C5,,Close Ended Schemes,Income,13.4724,18-Dec-2026
 149432,SBI Mutual Fund,SBI Fixed Maturity Plan (FMP) - Series 57 (1835 Days),INF200KA12C9,,Close Ended Schemes,Income,13.3949,18-Dec-2026
@@ -10426,10 +10426,10 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category,NAV,NAV d
 149440,ICICI Prudential Mutual Fund,ICICI Prudential Passive Multi-Asset Fund of Funds,INF109KC1X99,INF109KC1Y07,Open Ended Schemes,Other Scheme - FoF Domestic,16.788,18-Dec-2026
 149441,ICICI Prudential Mutual Fund,ICICI Prudential Passive Multi-Asset Fund of Funds,INF109KC1Y15,,Open Ended Schemes,Other Scheme - FoF Domestic,17.1453,18-Dec-2026
 149442,ICICI Prudential Mutual Fund,ICICI Prudential Passive Multi-Asset Fund of Funds,INF109KC1Y23,INF109KC1Y31,Open Ended Schemes,Other Scheme - FoF Domestic,17.1565,18-Dec-2026
-149443,Franklin Templeton Mutual Fund,Franklin India Overnight Fund,,,Open Ended Schemes,Debt Scheme - Overnight Fund,13.2417,18-Dec-2026
-149444,Franklin Templeton Mutual Fund,Franklin India Overnight Fund,,,Open Ended Schemes,Debt Scheme - Overnight Fund,10.0000,18-Dec-2026
-149445,Franklin Templeton Mutual Fund,Franklin India Overnight Fund,,,Open Ended Schemes,Debt Scheme - Overnight Fund,10.0000,18-Dec-2026
-149446,Franklin Templeton Mutual Fund,Franklin India Overnight Fund,,,Open Ended Schemes,Debt Scheme - Overnight Fund,13.2417,18-Dec-2026
+149443,Franklin Templeton Mutual Fund,Franklin India Overnight Fund,,,Open Ended Schemes,Debt Scheme - Overnight Fund,13.2460,20-Dec-2026
+149444,Franklin Templeton Mutual Fund,Franklin India Overnight Fund,,,Open Ended Schemes,Debt Scheme - Overnight Fund,10.0000,20-Dec-2026
+149445,Franklin Templeton Mutual Fund,Franklin India Overnight Fund,,,Open Ended Schemes,Debt Scheme - Overnight Fund,10.0000,20-Dec-2026
+149446,Franklin Templeton Mutual Fund,Franklin India Overnight Fund,,,Open Ended Schemes,Debt Scheme - Overnight Fund,13.2460,20-Dec-2026
 149447,Navi Mutual Fund,Navi Nifty Next 50 Index Fund,INF959L01FR8,,Open Ended Schemes,Index Funds - Equity Funds,17.4451,18-Dec-2026
 149448,Navi Mutual Fund,Navi Nifty Next 50 Index Fund,INF959L01FS6,,Open Ended Schemes,Index Funds - Equity Funds,16.9473,18-Dec-2026
 149449,Samco Mutual Fund,Samco Flexi Cap Fund,INF0K1H01016,,Open Ended Schemes,Equity Schemes - Thematic Fund,9.22,18-Dec-2026
@@ -10459,10 +10459,10 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category,NAV,NAV d
 149473,SBI Mutual Fund,SBI CPSE Bond Plus SDL Sep 2026 50:50 Index Fund,INF200KA11D9,INF200KA12D7,Open Ended Schemes,Other Scheme - Index Funds,13.1630,30-Sep-2026
 149474,SBI Mutual Fund,SBI CPSE Bond Plus SDL Sep 2026 50:50 Index Fund,INF200KA13D5,,Open Ended Schemes,Other Scheme - Index Funds,13.2629,30-Sep-2026
 149475,SBI Mutual Fund,SBI CPSE Bond Plus SDL Sep 2026 50:50 Index Fund,INF200KA14D3,INF200KA15D0,Open Ended Schemes,Other Scheme - Index Funds,13.3202,30-Sep-2026
-149476,Edelweiss Mutual Fund,Edelweiss Overnight Fund,,,Open Ended Schemes,Debt Scheme - Overnight Fund,1000,19-Dec-2026
-149477,Edelweiss Mutual Fund,Edelweiss Overnight Fund,,,Open Ended Schemes,Debt Scheme - Overnight Fund,1323.5404,19-Dec-2026
-149478,Edelweiss Mutual Fund,Edelweiss Overnight Fund,,,Open Ended Schemes,Debt Scheme - Overnight Fund,1323.5387,19-Dec-2026
-149479,Edelweiss Mutual Fund,Edelweiss Overnight Fund,,,Open Ended Schemes,Debt Scheme - Overnight Fund,1000,19-Dec-2026
+149476,Edelweiss Mutual Fund,Edelweiss Overnight Fund,,,Open Ended Schemes,Debt Scheme - Overnight Fund,1000,20-Dec-2026
+149477,Edelweiss Mutual Fund,Edelweiss Overnight Fund,,,Open Ended Schemes,Debt Scheme - Overnight Fund,1323.7573,20-Dec-2026
+149478,Edelweiss Mutual Fund,Edelweiss Overnight Fund,,,Open Ended Schemes,Debt Scheme - Overnight Fund,1323.7556,20-Dec-2026
+149479,Edelweiss Mutual Fund,Edelweiss Overnight Fund,,,Open Ended Schemes,Debt Scheme - Overnight Fund,1000,20-Dec-2026
 149480,Sundaram Mutual Fund,Sundaram Nifty 100 Equal Weight Fund (Formerly Known as Principal Nifty 100 Equal Weight Fund),INF173K01AH0,INF173K01AI8,Open Ended Schemes,Other Scheme - Index Funds,76.3923,18-Dec-2026
 149481,Sundaram Mutual Fund,Sundaram Nifty 100 Equal Weight Fund (Formerly Known as Principal Nifty 100 Equal Weight Fund),INF173K01AG2,,Open Ended Schemes,Other Scheme - Index Funds,187.1431,18-Dec-2026
 149482,Sundaram Mutual Fund,Sundaram Nifty 100 Equal Weight Fund (Formerly Known as Principal Nifty 100 Equal Weight Fund),INF173K01EW1,INF173K01EX9,Open Ended Schemes,Other Scheme - Index Funds,81.0602,18-Dec-2026
@@ -10503,11 +10503,11 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category,NAV,NAV d
 149602,Sundaram Mutual Fund,Sundaram Aggressive Hybrid Fund (Formerly Known as Principal Hybrid Equity Fund),INF173K01FB2,INF173K01FC0,Open Ended Schemes,Hybrid Scheme - Aggressive Hybrid Fund,38.5947,18-Dec-2026
 149658,Sundaram Mutual Fund,Sundaram Liquid Fund (Formerly Known as Principal Cash Management Fund),,INF173K01DB7,Open Ended Schemes,Debt Scheme - Liquid Fund,1000.8893,13-Sep-2024
 149659,Sundaram Mutual Fund,Sundaram Liquid Fund (Formerly Known as Principal Cash Management Fund),,INF173K01DC5,Open Ended Schemes,Debt Scheme - Liquid Fund,1007.8472,13-Sep-2024
-149660,Sundaram Mutual Fund,Sundaram Liquid Fund (Formerly Known as Principal Cash Management Fund),INF173K01DD3,INF173K01DE1,Open Ended Schemes,Debt Scheme - Liquid Fund,1051.5794,19-Dec-2026
-149661,Sundaram Mutual Fund,Sundaram Liquid Fund (Formerly Known as Principal Cash Management Fund),INF173K01DA9,,Open Ended Schemes,Debt Scheme - Liquid Fund,2517.3811,19-Dec-2026
-149662,Sundaram Mutual Fund,Sundaram Liquid Fund (Formerly Known as Principal Cash Management Fund),INF173K01GV8,INF173K01GW6,Open Ended Schemes,Debt Scheme - Liquid Fund,1055.6094,19-Dec-2026
+149660,Sundaram Mutual Fund,Sundaram Liquid Fund (Formerly Known as Principal Cash Management Fund),INF173K01DD3,INF173K01DE1,Open Ended Schemes,Debt Scheme - Liquid Fund,1051.7839,20-Dec-2026
+149661,Sundaram Mutual Fund,Sundaram Liquid Fund (Formerly Known as Principal Cash Management Fund),INF173K01DA9,,Open Ended Schemes,Debt Scheme - Liquid Fund,2517.8704,20-Dec-2026
+149662,Sundaram Mutual Fund,Sundaram Liquid Fund (Formerly Known as Principal Cash Management Fund),INF173K01GV8,INF173K01GW6,Open Ended Schemes,Debt Scheme - Liquid Fund,1055.8211,20-Dec-2026
 149663,Sundaram Mutual Fund,Sundaram Liquid Fund (Formerly Known as Principal Cash Management Fund),,INF173K01GT2,Open Ended Schemes,Debt Scheme - Liquid Fund,1000.6367,13-Sep-2024
-149664,Sundaram Mutual Fund,Sundaram Liquid Fund (Formerly Known as Principal Cash Management Fund),INF173K01GU0,,Open Ended Schemes,Debt Scheme - Liquid Fund,2554.5680,19-Dec-2026
+149664,Sundaram Mutual Fund,Sundaram Liquid Fund (Formerly Known as Principal Cash Management Fund),INF173K01GU0,,Open Ended Schemes,Debt Scheme - Liquid Fund,2555.0801,20-Dec-2026
 149665,Sundaram Mutual Fund,Sundaram Liquid Fund (Formerly Known as Principal Cash Management Fund),,INF173K01GY2,Open Ended Schemes,Debt Scheme - Liquid Fund,1008.3385,13-Sep-2024
 149666,Sundaram Mutual Fund,Sundaram Multi Cap Fund (Formerly Known as Principal Multi Cap Growth Fund),INF173K01957,INF173K01965,Open Ended Schemes,Equity Scheme - Multi Cap Fund,60.4841,18-Dec-2026
 149667,Sundaram Mutual Fund,Sundaram Multi Cap Fund (Formerly Known as Principal Multi Cap Growth Fund),INF173K01940,,Open Ended Schemes,Equity Scheme - Multi Cap Fund,396.9030,18-Dec-2026
@@ -11414,10 +11414,10 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category,NAV,NAV d
 151183,HDFC Mutual Fund,HDFC Nifty G-Sec Sep 2032 Index Fund,INF179KC1EL4,,Open Ended Schemes,Other Scheme - Index Funds,13.2551,18-Dec-2026
 151184,UTI Mutual Fund,UTI CRISIL SDL Maturity April 2033 Index Fund,INF789F1AWW5,,Open Ended Schemes,Index Funds - Debt Funds,12.9683,18-Dec-2026
 151185,UTI Mutual Fund,UTI CRISIL SDL Maturity April 2033 Index Fund,INF789F1AWX3,,Open Ended Schemes,Index Funds - Debt Funds,13.0992,18-Dec-2026
-151190,quant Mutual Fund,quant Overnight Fund,INF966L01AZ7,,Open Ended Schemes,Debt Scheme - Overnight Fund,12.7615,18-Dec-2026
-151191,quant Mutual Fund,quant Overnight Fund,INF966L01BD2,INF966L01BE0,Open Ended Schemes,Debt Scheme - Overnight Fund,12.6992,18-Dec-2026
-151193,quant Mutual Fund,quant Overnight Fund,INF966L01BA8,INF966L01BB6,Open Ended Schemes,Debt Scheme - Overnight Fund,12.7666,18-Dec-2026
-151195,quant Mutual Fund,quant Overnight Fund,INF966L01BC4,,Open Ended Schemes,Debt Scheme - Overnight Fund,12.7112,18-Dec-2026
+151190,quant Mutual Fund,quant Overnight Fund,INF966L01AZ7,,Open Ended Schemes,Debt Scheme - Overnight Fund,12.7655,20-Dec-2026
+151191,quant Mutual Fund,quant Overnight Fund,INF966L01BD2,INF966L01BE0,Open Ended Schemes,Debt Scheme - Overnight Fund,12.7032,20-Dec-2026
+151193,quant Mutual Fund,quant Overnight Fund,INF966L01BA8,INF966L01BB6,Open Ended Schemes,Debt Scheme - Overnight Fund,12.7706,20-Dec-2026
+151195,quant Mutual Fund,quant Overnight Fund,INF966L01BC4,,Open Ended Schemes,Debt Scheme - Overnight Fund,12.7151,20-Dec-2026
 151196,ICICI Prudential Mutual Fund,ICICI Prudential Nifty 10 yr Benchmark G-sec ETF,INF109KC18O0,,Open Ended Schemes,Other Scheme - Other  ETFs,263.9951,18-Dec-2026
 151201,Axis Mutual Fund,Axis Long Term Fund,INF846K018L4,INF846K010M9,Open Ended Schemes,Income/Debt Oriented Schemes - Long Term Fund,1017.0134,18-Dec-2026
 151202,Axis Mutual Fund,Axis Long Term Fund,INF846K019L2,INF846K011M7,Open Ended Schemes,Income/Debt Oriented Schemes - Long Term Fund,1017.6365,18-Dec-2026
@@ -11523,7 +11523,7 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category,NAV,NAV d
 151338,UTI Mutual Fund,UTI Fixed Term Income Fund - Series XXXV-III (1176 Days),INF789F1AXC5,,Close Ended Schemes,Income,12.3326,15-Apr-2026
 151339,UTI Mutual Fund,UTI Fixed Term Income Fund - Series XXXV-III (1176 Days),INF789F1AXJ0,,Close Ended Schemes,Income,10.8572,15-Apr-2026
 151341,UTI Mutual Fund,UTI Fixed Term Income Fund - Series XXXV-III (1176 Days),INF789F1AXH4,,Close Ended Schemes,Income,12.4782,15-Apr-2026
-151358,Kotak Mahindra Mutual Fund,Kotak Nifty 1D Rate Liquid ETF,INF174KA1LV5,,Open Ended Schemes,Other Scheme - Other  ETFs,1137.5955,18-Dec-2026
+151358,Kotak Mahindra Mutual Fund,Kotak Nifty 1D Rate Liquid ETF,INF174KA1LV5,,Open Ended Schemes,Other Scheme - Other  ETFs,1137.9622,20-Dec-2026
 151359,Kotak Mahindra Mutual Fund,Kotak FMP Series 306,INF174KA1LW3,,Close Ended Schemes,Income,10.17967887,25-Apr-2023
 151360,Kotak Mahindra Mutual Fund,Kotak FMP Series 306,INF174KA1LY9,,Close Ended Schemes,Income,10.18230576,25-Apr-2023
 151361,Kotak Mahindra Mutual Fund,Kotak FMP Series 306,INF174KA1LZ6,,Close Ended Schemes,Income,10.18296927,25-Apr-2023
@@ -11645,7 +11645,7 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category,NAV,NAV d
 151530,UTI Mutual Fund,UTI Long Term Fund,INF789F1AYE9,INF789F1AYF6,Open Ended Schemes,Income/Debt Oriented Schemes - Long Term Fund,12.4071,18-Dec-2026
 151531,UTI Mutual Fund,UTI Long Term Fund,INF789F1AXX1,INF789F1AXY9,Open Ended Schemes,Income/Debt Oriented Schemes - Long Term Fund,11.0247,18-Dec-2026
 151532,UTI Mutual Fund,UTI Long Term Fund,INF789F1AXZ6,INF789F1AYA7,Open Ended Schemes,Income/Debt Oriented Schemes - Long Term Fund,11.9727,18-Dec-2026
-151533,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life CRISIL Liquid Overnight ETF-IDCW,INF209KB18T9,,Open Ended Schemes,Exchange Traded Funds,1000.0000,18-Dec-2026
+151533,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life CRISIL Liquid Overnight ETF-IDCW,INF209KB18T9,,Open Ended Schemes,Exchange Traded Funds,1000.0000,20-Dec-2026
 151546,Bandhan Mutual Fund,Bandhan US Treasury Bond 0-1 year specific Debt Passive FOF,INF194KB1FT6,,Open Ended Schemes,Other Scheme - FoF Overseas,13.1001,18-Dec-2026
 151547,Bandhan Mutual Fund,Bandhan US Treasury Bond 0-1 year specific Debt Passive FOF,INF194KB1FU4,INF194KB1FZ3,Open Ended Schemes,Other Scheme - FoF Overseas,13.1001,18-Dec-2026
 151548,Bandhan Mutual Fund,Bandhan US Treasury Bond 0-1 year specific Debt Passive FOF,INF194KB1FV2,,Open Ended Schemes,Other Scheme - FoF Overseas,13.1292,18-Dec-2026
@@ -11875,7 +11875,7 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category,NAV,NAV d
 151905,Union Mutual Fund,Union Innovation & Opportunities Fund,INF582M01JE6,,Open Ended Schemes,Equity Scheme - Sectoral/ Thematic,18.04,18-Dec-2026
 151906,Union Mutual Fund,Union Innovation & Opportunities Fund,INF582M01JB2,INF582M01JC0,Open Ended Schemes,Equity Scheme - Sectoral/ Thematic,15.95,18-Dec-2026
 151907,ICICI Prudential Mutual Fund,ICICI Prudential Nifty 200 Quality 30 ETF,INF109KC18V5,,Open Ended Schemes,Other Scheme - Other  ETFs,20.9502,18-Dec-2026
-151908,Mirae Asset Mutual Fund,Mirae Asset Nifty 1D Rate Liquid ETF-IDCW,,INF769K01KS1,Open Ended Schemes,Exchange Traded Funds,1000.0000,18-Dec-2026
+151908,Mirae Asset Mutual Fund,Mirae Asset Nifty 1D Rate Liquid ETF-IDCW,,INF769K01KS1,Open Ended Schemes,Exchange Traded Funds,1000.0000,20-Dec-2026
 151909,Kotak Mahindra Mutual Fund,Kotak Nifty Financial Services Ex-Bank Index Fund,INF174KA1OO4,,Open Ended Schemes,Other Scheme - Index Funds,16.561,18-Dec-2026
 151910,Kotak Mahindra Mutual Fund,Kotak Nifty Financial Services Ex-Bank Index Fund,INF174KA1OP1,INF174KA1OQ9,Open Ended Schemes,Other Scheme - Index Funds,16.561,18-Dec-2026
 151911,Kotak Mahindra Mutual Fund,Kotak Nifty Financial Services Ex-Bank Index Fund,INF174KA1OR7,,Open Ended Schemes,Other Scheme - Index Funds,16.863,18-Dec-2026
@@ -12065,7 +12065,7 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category,NAV,NAV d
 152165,Bajaj Finserv Mutual Fund,Bajaj Finserv Banking and PSU Debt Fund,INF0QA701557,,Open Ended Schemes,Income/Debt Oriented Schemes - Banking and PSU Debt Fund,12.1056,18-Dec-2026
 152166,Bajaj Finserv Mutual Fund,Bajaj Finserv Banking and PSU Debt Fund,INF0QA701565,INF0QA701573,Open Ended Schemes,Income/Debt Oriented Schemes - Banking and PSU Debt Fund,12.1056,18-Dec-2026
 152167,Bajaj Finserv Mutual Fund,Bajaj Finserv Banking and PSU Debt Fund,INF0QA701599,INF0QA701581,Open Ended Schemes,Income/Debt Oriented Schemes - Banking and PSU Debt Fund,10.8993,18-Dec-2026
-152168,SBI Mutual Fund,SBI NIFTY 1D Rate Liquid ETF - IDCW,,INF200KA13Z8,Open Ended Schemes,Other Scheme - Other  ETFs,1000.0000,18-Dec-2026
+152168,SBI Mutual Fund,SBI NIFTY 1D Rate Liquid ETF - IDCW,,INF200KA13Z8,Open Ended Schemes,Other Scheme - Other  ETFs,1000.0000,20-Dec-2026
 152169,Kotak Mahindra Mutual Fund,Kotak Consumption Fund,INF174KA1PP8,,Open Ended Schemes,Equity Scheme - Sectoral/ Thematic,15.002,18-Dec-2026
 152170,Kotak Mahindra Mutual Fund,Kotak Consumption Fund,INF174KA1PM5,,Open Ended Schemes,Equity Scheme - Sectoral/ Thematic,14.294,18-Dec-2026
 152171,Kotak Mahindra Mutual Fund,Kotak Consumption Fund,INF174KA1PN3,INF174KA1PO1,Open Ended Schemes,Equity Scheme - Sectoral/ Thematic,14.291,18-Dec-2026
@@ -12354,7 +12354,7 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category,NAV,NAV d
 152544,Kotak Mahindra Mutual Fund,Kotak Fixed Maturity Plan Series 329  90 Days,INF174KA1RO7,,Close Ended Schemes,Income,10.18583696,19-Jun-2024
 152545,Kotak Mahindra Mutual Fund,Kotak Fixed Maturity Plan Series 329  90 Days,INF174KA1RP4,,Close Ended Schemes,Income,10.18968203,19-Jun-2024
 152546,Motilal Oswal Mutual Fund,Motilal Oswal Nifty Smallcap 250 ETF,INF247L01CH6,,Open Ended Schemes,Other Scheme - Other  ETFs,18.2490,18-Dec-2026
-152555,DSP Mutual Fund,DSP BSE Liquid Rate ETF,INF740KA1UM0,,Open Ended Schemes,Other Scheme - Other  ETFs,1160.1968,18-Dec-2026
+152555,DSP Mutual Fund,DSP BSE Liquid Rate ETF,INF740KA1UM0,,Open Ended Schemes,Other Scheme - Other  ETFs,1160.5567,20-Dec-2026
 152556,Tata Mutual Fund,Tata Nifty Auto Index Fund,,INF277KA1AT8,Open Ended Schemes,Other Scheme - Index Funds,12.7328,18-Dec-2026
 152557,Tata Mutual Fund,Tata Nifty Auto Index Fund,INF277KA1AU6,,Open Ended Schemes,Other Scheme - Index Funds,12.9524,18-Dec-2026
 152558,Tata Mutual Fund,Tata Nifty Auto Index Fund,,INF277KA1AW2,Open Ended Schemes,Other Scheme - Index Funds,12.9524,18-Dec-2026
@@ -12799,7 +12799,7 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category,NAV,NAV d
 153042,Franklin Templeton Mutual Fund,Franklin India Arbitrage Fund,INF090I01XP5,,Open Ended Schemes,Hybrid Scheme - Arbitrage Fund,11.3262,18-Dec-2026
 153043,Franklin Templeton Mutual Fund,Franklin India Arbitrage Fund,INF090I01XS9,,Open Ended Schemes,Hybrid Scheme - Arbitrage Fund,11.4982,18-Dec-2026
 153044,Franklin Templeton Mutual Fund,Franklin India Arbitrage Fund,INF090I01XR1,INF090I01XQ3,Open Ended Schemes,Hybrid Scheme - Arbitrage Fund,11.0746,18-Dec-2026
-153045,Mirae Asset Mutual Fund,Mirae Asset Nifty 1D Rate Liquid ETF - Growth,INF769K01MY5,,Open Ended Schemes,Exchange Traded Funds,1118.3271,18-Dec-2026
+153045,Mirae Asset Mutual Fund,Mirae Asset Nifty 1D Rate Liquid ETF - Growth,INF769K01MY5,,Open Ended Schemes,Exchange Traded Funds,1118.6779,20-Dec-2026
 153046,Invesco Mutual Fund,Invesco India Multi Asset Allocation Fund,INF205KA1999,,Open Ended Schemes,Hybrid Schemes - Multi Asset Allocation Fund,12.3,18-Dec-2026
 153047,Invesco Mutual Fund,Invesco India Multi Asset Allocation Fund,INF205KA1AC1,,Open Ended Schemes,Hybrid Schemes - Multi Asset Allocation Fund,12.61,18-Dec-2026
 153048,Invesco Mutual Fund,Invesco India Multi Asset Allocation Fund,INF205KA1AA5,INF205KA1AB3,Open Ended Schemes,Hybrid Schemes - Multi Asset Allocation Fund,12.3,18-Dec-2026
@@ -13112,7 +13112,7 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category,NAV,NAV d
 153375,Kotak Mahindra Mutual Fund,Kotak CRISIL-IBX Financial Services 3-6 Months Debt Index Fund,INF174KA1VN1,,Open Ended Schemes,Other Scheme - Index Funds,11.2182,18-Dec-2026
 153376,Unifi Mutual Fund,UNIFI DYNAMIC ASSET ALLOCATION FUND,INF1MIY01015,,Open Ended Schemes,Hybrid Scheme - Dynamic Asset Allocation or Balanced Advantage,11.5012,18-Dec-2026
 153377,Unifi Mutual Fund,UNIFI DYNAMIC ASSET ALLOCATION FUND,INF1MIY01023,,Open Ended Schemes,Hybrid Scheme - Dynamic Asset Allocation or Balanced Advantage,11.3815,18-Dec-2026
-153378,ICICI Prudential Mutual Fund,ICICI Prudential BSE Liquid Rate ETF - Growth,INF109K1A021,,Open Ended Schemes,Other Scheme - Other  ETFs,1094.3272,18-Dec-2026
+153378,ICICI Prudential Mutual Fund,ICICI Prudential BSE Liquid Rate ETF - Growth,INF109K1A021,,Open Ended Schemes,Other Scheme - Other  ETFs,1094.6792,20-Dec-2026
 153379,Mirae Asset Mutual Fund,Mirae Asset BSE 200 Equal Weight ETF,INF769K01OA1,,Open Ended Schemes,Exchange Traded Funds,13.7727,18-Dec-2026
 153380,Mirae Asset Mutual Fund,Mirae Asset BSE 200 Equal Weight ETF Fund of Fund,INF769K01OE3,,Open Ended Schemes,Fund of Funds Scheme,11.798,18-Dec-2026
 153381,Mirae Asset Mutual Fund,Mirae Asset BSE 200 Equal Weight ETF Fund of Fund,INF769K01OG8,INF769K01OF0,Open Ended Schemes,Fund of Funds Scheme,11.796,18-Dec-2026
@@ -13137,7 +13137,7 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category,NAV,NAV d
 153400,Kotak Mahindra Mutual Fund,Kotak Nifty Midcap 150 Index Fund,INF174KA1VU6,INF174KA1VV4,Open Ended Schemes,Other Scheme - Index Funds,11.67,18-Dec-2026
 153401,Kotak Mahindra Mutual Fund,Kotak Nifty Midcap 150 Index Fund,INF174KA1VQ4,,Open Ended Schemes,Other Scheme - Index Funds,11.77,18-Dec-2026
 153402,Kotak Mahindra Mutual Fund,Kotak Nifty Midcap 150 Index Fund,INF174KA1VR2,INF174KA1VS0,Open Ended Schemes,Other Scheme - Index Funds,11.769,18-Dec-2026
-153403,HDFC Mutual Fund,HDFC NIFTY 1D Rate Liquid ETF,INF179KC1JG3,,Open Ended Schemes,Other Scheme - Other  ETFs,1092.674,18-Dec-2026
+153403,HDFC Mutual Fund,HDFC NIFTY 1D Rate Liquid ETF,INF179KC1JG3,,Open Ended Schemes,Other Scheme - Other  ETFs,1092.9995,20-Dec-2026
 153404,HDFC Mutual Fund,HDFC Nifty Top 20 Equal Weight Index Fund,INF179KC1JH1,,Open Ended Schemes,Other Scheme - Index Funds,10.9871,18-Dec-2026
 153405,HDFC Mutual Fund,HDFC Nifty Top 20 Equal Weight Index Fund,INF179KC1JI9,,Open Ended Schemes,Other Scheme - Index Funds,11.087,18-Dec-2026
 153406,Motilal Oswal Mutual Fund,Motilal Oswal Nifty Capital Market ETF,INF247L01EV3,,Open Ended Schemes,Other Scheme - Other  ETFs,62.8722,18-Dec-2026
@@ -13301,8 +13301,8 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category,NAV,NAV d
 153581,Tata Mutual Fund,Tata Nifty Midcap 150 Index Fund,INF277KA1DZ9,,Open Ended Schemes,Other Scheme - Index Funds,10.8907,18-Dec-2026
 153582,Tata Mutual Fund,Tata Nifty Midcap 150 Index Fund,INF277KA1DY2,,Open Ended Schemes,Other Scheme - Index Funds,10.7366,18-Dec-2026
 153583,Groww Mutual Fund,Groww Nifty 500 Low Volatility 50 ETF,INF666M01LB9,,Open Ended Schemes,Exchange Traded Funds,10.8381,18-Dec-2026
-153585,Kotak Mahindra Mutual Fund,Kotak Liquid Fund,INF174KA1WL3,INF174KA1WJ7,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,1014.5115,18-Dec-2026
-153586,Kotak Mahindra Mutual Fund,Kotak Liquid Fund,INF174KA1WK5,INF174KA1WM1,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,1044.9236,18-Dec-2026
+153585,Kotak Mahindra Mutual Fund,Kotak Liquid Fund,INF174KA1WL3,INF174KA1WJ7,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,1014.9169,20-Dec-2026
+153586,Kotak Mahindra Mutual Fund,Kotak Liquid Fund,INF174KA1WK5,INF174KA1WM1,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,1045.3314,20-Dec-2026
 153588,DSP Mutual Fund,DSP Nifty IT Index Fund,INF740KA1WI4,,Open Ended Schemes,Other Scheme - Index Funds,8.5271,18-Dec-2026
 153589,DSP Mutual Fund,DSP Nifty IT Index Fund,INF740KA1WJ2,INF740KA1WK0,Open Ended Schemes,Other Scheme - Index Funds,8.5271,18-Dec-2026
 153590,DSP Mutual Fund,DSP Nifty IT Index Fund,INF740KA1WL8,,Open Ended Schemes,Other Scheme - Index Funds,8.6190,18-Dec-2026
@@ -13361,8 +13361,8 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category,NAV,NAV d
 153645,Trust Mutual Fund,TRUSTMF MULTI CAP FUND,INF0GCD01842,,Open Ended Schemes,Equity Scheme - Multi Cap Fund,12.49,18-Dec-2026
 153647,HDFC Mutual Fund,HDFC INNOVATION FUND,INF179KC1JM1,INF179KC1JN9,Open Ended Schemes,Equity Scheme - Sectoral/ Thematic,12.883,18-Dec-2026
 153649,Jio BlackRock Mutual Fund,JioBlackRock Money Market Fund,INF22M001028,,Open Ended Schemes,Income/Debt Oriented Schemes - Money Market Fund,1092.9639,18-Dec-2026
-153650,Jio BlackRock Mutual Fund,JioBlackRock Overnight Fund,INF22M001036,,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund,1079.7208,18-Dec-2026
-153651,Jio BlackRock Mutual Fund,JioBlackRock Liquid Fund,INF22M001010,,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,1095.7359,18-Dec-2026
+153650,Jio BlackRock Mutual Fund,JioBlackRock Overnight Fund,INF22M001036,,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund,1080.0742,20-Dec-2026
+153651,Jio BlackRock Mutual Fund,JioBlackRock Liquid Fund,INF22M001010,,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,1096.1669,20-Dec-2026
 153652,Union Mutual Fund,Union Ultra Short to Short Term Fund,INF582M01LU8,,Open Ended Schemes,Income/Debt Oriented Schemes - Ultra Short to Short Term Fund,10.6966,18-Dec-2026
 153653,Union Mutual Fund,Union Ultra Short to Short Term Fund,INF582M01LN3,INF582M01LO1,Open Ended Schemes,Income/Debt Oriented Schemes - Ultra Short to Short Term Fund,10.2419,18-Dec-2026
 153654,Union Mutual Fund,Union Ultra Short to Short Term Fund,INF582M01LQ6,,Open Ended Schemes,Income/Debt Oriented Schemes - Ultra Short to Short Term Fund,10.8009,18-Dec-2026
@@ -13405,10 +13405,10 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category,NAV,NAV d
 153697,Invesco Mutual Fund,Invesco India Income Plus Arbitrage Active Fund of Fund,INF205KA1BA3,,Open Ended Schemes,Fund of Funds Scheme,1071.9027,18-Dec-2026
 153698,Invesco Mutual Fund,Invesco India Income Plus Arbitrage Active Fund of Fund,INF205KA1BB1,INF205KA1BC9,Open Ended Schemes,Fund of Funds Scheme,1071.8942,18-Dec-2026
 153699,Groww Mutual Fund,Groww Nifty 50 ETF,INF666M01LL8,,Open Ended Schemes,Exchange Traded Funds,10.4123,18-Dec-2026
-153700,360 ONE Mutual Fund,360 ONE Overnight Fund,INF579M01BD1,,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund,1077.9982,18-Dec-2026
-153701,360 ONE Mutual Fund,360 ONE Overnight Fund,INF579M01BH2,INF579M01BI0,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund,1079.2439,18-Dec-2026
-153702,360 ONE Mutual Fund,360 ONE Overnight Fund,INF579M01BE9,INF579M01BF6,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund,1077.9982,18-Dec-2026
-153703,360 ONE Mutual Fund,360 ONE Overnight Fund,INF579M01BG4,,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund,1079.2439,18-Dec-2026
+153700,360 ONE Mutual Fund,360 ONE Overnight Fund,INF579M01BD1,,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund,1078.3433,20-Dec-2026
+153701,360 ONE Mutual Fund,360 ONE Overnight Fund,INF579M01BH2,INF579M01BI0,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund,1079.5941,20-Dec-2026
+153702,360 ONE Mutual Fund,360 ONE Overnight Fund,INF579M01BE9,INF579M01BF6,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund,1078.3433,20-Dec-2026
+153703,360 ONE Mutual Fund,360 ONE Overnight Fund,INF579M01BG4,,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund,1079.5941,20-Dec-2026
 153704,Groww Mutual Fund,Groww Nifty 50 Index Fund,INF666M01KT3,,Open Ended Schemes,Index Funds - Equity Funds,10.3241,18-Dec-2026
 153705,quant Mutual Fund,quant Equity Savings Fund,INF966L01EC8,,Open Ended Schemes,Hybrid Scheme - Equity Savings,11.2069,18-Dec-2026
 153706,quant Mutual Fund,quant Equity Savings Fund,INF966L01ED6,INF966L01EE4,Open Ended Schemes,Hybrid Scheme - Equity Savings,11.1625,18-Dec-2026
@@ -13489,7 +13489,7 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category,NAV,NAV d
 153791,Jio BlackRock Mutual Fund,JioBlackRock Nifty 8-13 yr G-Sec Index Fund,INF22M001069,,Open Ended Schemes,Index Funds - Debt Funds,10.4243,18-Dec-2026
 153794,Baroda BNP Paribas Mutual Fund,Baroda BNP Paribas Gold ETF Fund of Fund,INF251K01VE7,,Open Ended Schemes,Fund of Funds Scheme,12.3834,18-Dec-2026
 153795,Baroda BNP Paribas Mutual Fund,Baroda BNP Paribas Gold ETF Fund of Fund,INF251K01VF4,,Open Ended Schemes,Fund of Funds Scheme,12.4347,18-Dec-2026
-153796,SBI Mutual Fund,SBI NIFTY 1D Rate Liquid ETF - Growth,INF200KB1969,,Open Ended Schemes,Other Scheme - Other  ETFs,1070.2396,18-Dec-2026
+153796,SBI Mutual Fund,SBI NIFTY 1D Rate Liquid ETF - Growth,INF200KB1969,,Open Ended Schemes,Other Scheme - Other  ETFs,1070.5735,20-Dec-2026
 153797,Groww Mutual Fund,Groww Nifty Next 50 Index Fund,INF666M01LU9,INF666M01LV7,Open Ended Schemes,Index Funds - Equity Funds,10.8392,18-Dec-2026
 153798,Groww Mutual Fund,Groww Nifty Next 50 Index Fund,INF666M01LW5,,Open Ended Schemes,Index Funds - Equity Funds,10.7409,18-Dec-2026
 153799,Groww Mutual Fund,Groww Nifty Next 50 Index Fund,INF666M01LX3,INF666M01LY1,Open Ended Schemes,Index Funds - Equity Funds,10.7409,18-Dec-2026
@@ -13606,7 +13606,7 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category,NAV,NAV d
 153917,Groww Mutual Fund,Groww Nifty Capital Markets ETF FOF,INF666M01MH4,INF666M01MI2,Open Ended Schemes,Fund of Funds Scheme,13.3204,18-Dec-2026
 153918,Groww Mutual Fund,Groww Nifty Capital Markets ETF FOF,INF666M01MJ0,,Open Ended Schemes,Fund of Funds Scheme,13.2564,18-Dec-2026
 153919,Groww Mutual Fund,Groww Nifty Capital Markets ETF FOF,INF666M01MK8,INF666M01ML6,Open Ended Schemes,Fund of Funds Scheme,13.2565,18-Dec-2026
-153920,Edelweiss Mutual Fund,Edelweiss Nifty 1D Rate Liquid ETF - Growth,INF754K01VW2,,Open Ended Schemes,Other Scheme - Other  ETFs,1062.8993,19-Dec-2026
+153920,Edelweiss Mutual Fund,Edelweiss Nifty 1D Rate Liquid ETF - Growth,INF754K01VW2,,Open Ended Schemes,Other Scheme - Other  ETFs,1063.0628,20-Dec-2026
 153921,Kotak Mahindra Mutual Fund,Kotak Gold Silver Passive FOF,INF174KA1XT4,,Open Ended Schemes,Other Scheme - FoF Domestic,10.899,18-Dec-2026
 153922,Kotak Mahindra Mutual Fund,Kotak Gold Silver Passive FOF,INF174KA1XU2,,Open Ended Schemes,Other Scheme - FoF Domestic,10.86,18-Dec-2026
 153923,Groww Mutual Fund,Groww Nifty Smallcap 250 ETF,INF666M01MO0,,Open Ended Schemes,Exchange Traded Funds,10.5071,18-Dec-2026
@@ -13739,7 +13739,7 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category,NAV,NAV d
 154067,Tata Mutual Fund,Tata BSE Multicap Consumption 50:30:20 Index Fund,,INF277KA1EN3,Open Ended Schemes,Other Scheme - Index Funds,10.0419,18-Dec-2026
 154068,Tata Mutual Fund,Tata BSE Multicap Consumption 50:30:20 Index Fund,,INF277KA1EQ6,Open Ended Schemes,Other Scheme - Index Funds,10.1195,18-Dec-2026
 154069,Tata Mutual Fund,Tata BSE Multicap Consumption 50:30:20 Index Fund,INF277KA1ER4,,Open Ended Schemes,Other Scheme - Index Funds,10.1195,18-Dec-2026
-154070,Jio BlackRock Mutual Fund,JioBlackRock Overnight Fund,,,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund,1055.8041,18-Dec-2026
+154070,Jio BlackRock Mutual Fund,JioBlackRock Overnight Fund,,,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund,1056.1498,20-Dec-2026
 154072,Edelweiss Mutual Fund,Edelweiss Silver ETF Fund of Fund,INF754K01VZ5,,Open Ended Schemes,Other Scheme - FoF Domestic,6.4286,18-Dec-2026
 154075,Edelweiss Mutual Fund,Edelweiss Silver ETF Fund of Fund,INF754K01WD0,,Open Ended Schemes,Other Scheme - FoF Domestic,6.401,18-Dec-2026
 154076,Jio BlackRock Mutual Fund,JioBlackRock Arbitrage Fund,INF22M001101,,Open Ended Schemes,Hybrid Schemes - Arbitrage Fund,10.6865,18-Dec-2026
@@ -13748,10 +13748,10 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category,NAV,NAV d
 154079,Jio BlackRock Mutual Fund,JioBlackRock Short Term Fund,INF22M001143,,Open Ended Schemes,Income/Debt Oriented Schemes - Short Term Fund,1049.1989,18-Dec-2026
 154081,Jio BlackRock Mutual Fund,JioBlackRock Ultra Short to Short Term Fund,INF22M001150,,Open Ended Schemes,Income/Debt Oriented Schemes - Ultra Short to Short Term Fund,1053.8917,18-Dec-2026
 154082,Jio BlackRock Mutual Fund,JioBlackRock Sector Rotation Fund,INF22M001168,,Open Ended Schemes,Equity Schemes - Thematic Fund,10.4669,18-Dec-2026
-154083,quant Mutual Fund,quant Overnight Fund,,,Open Ended Schemes,Debt Scheme - Overnight Fund,10,18-Dec-2026
-154084,quant Mutual Fund,quant Overnight Fund,,,Open Ended Schemes,Debt Scheme - Overnight Fund,10.5108,18-Dec-2026
-154085,quant Mutual Fund,quant Overnight Fund,,,Open Ended Schemes,Debt Scheme - Overnight Fund,10,18-Dec-2026
-154086,quant Mutual Fund,quant Overnight Fund,,,Open Ended Schemes,Debt Scheme - Overnight Fund,10.5154,18-Dec-2026
+154083,quant Mutual Fund,quant Overnight Fund,,,Open Ended Schemes,Debt Scheme - Overnight Fund,10,20-Dec-2026
+154084,quant Mutual Fund,quant Overnight Fund,,,Open Ended Schemes,Debt Scheme - Overnight Fund,10.5141,20-Dec-2026
+154085,quant Mutual Fund,quant Overnight Fund,,,Open Ended Schemes,Debt Scheme - Overnight Fund,10,20-Dec-2026
+154086,quant Mutual Fund,quant Overnight Fund,,,Open Ended Schemes,Debt Scheme - Overnight Fund,10.5187,20-Dec-2026
 154087,DSP Mutual Fund,DSP Nifty Next 50 ETF,INF740KA1XU7,,Open Ended Schemes,Other Scheme - Other  ETFs,73.5742,18-Dec-2026
 154088,DSP Mutual Fund,DSP Nifty 500 Index Fund,INF740KA1XY9,,Open Ended Schemes,Other Scheme - Index Funds,10.0766,18-Dec-2026
 154089,DSP Mutual Fund,DSP Nifty 500 Index Fund,INF740KA1XZ6,INF740KA1YA7,Open Ended Schemes,Other Scheme - Index Funds,10.0766,18-Dec-2026
@@ -13780,7 +13780,7 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category,NAV,NAV d
 154113,Motilal Oswal Mutual Fund,Motilal Oswal Diversified Equity Flexicap Passive Fund of Funds,INF247L01GM7,,Open Ended Schemes,Other Scheme - FoF Domestic,10.8419,18-Dec-2026
 154114,Samco Mutual Fund,Samco Mid Cap Fund,INF0K1H01313,,Open Ended Schemes,Equity Schemes - Mid Cap Fund,10.18,18-Dec-2026
 154115,Samco Mutual Fund,Samco Mid Cap Fund,INF0K1H01321,,Open Ended Schemes,Equity Schemes - Mid Cap Fund,10.06,18-Dec-2026
-154117,Jio BlackRock Mutual Fund,JioBlackRock Liquid Fund,INF22M001127,INF22M001135,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,1001.8746,18-Dec-2026
+154117,Jio BlackRock Mutual Fund,JioBlackRock Liquid Fund,INF22M001127,INF22M001135,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,1002.2686,20-Dec-2026
 154119,Mahindra Manulife Mutual Fund,Mahindra Manulife Innovation Opportunities Fund,INF174V01CZ3,INF174V01CY6,Open Ended Schemes,Equity Schemes - Thematic Fund,11.2770,18-Dec-2026
 154120,Mahindra Manulife Mutual Fund,Mahindra Manulife Innovation Opportunities Fund,INF174V01CX8,,Open Ended Schemes,Equity Schemes - Thematic Fund,11.2768,18-Dec-2026
 154121,Mahindra Manulife Mutual Fund,Mahindra Manulife Innovation Opportunities Fund,INF174V01DA4,,Open Ended Schemes,Equity Schemes - Thematic Fund,11.4491,18-Dec-2026
@@ -14199,8 +14199,8 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category,NAV,NAV d
 154602,UTI Mutual Fund,UTI Nifty 500 Exchange Traded Fund,INF789F1AG76,,Open Ended Schemes,Exchange Traded Funds,38.8345,18-Dec-2026
 154603,UTI Mutual Fund,UTI Nifty 500 Index Fund,INF789F1AG84,,Open Ended Schemes,Index Funds - Equity Funds,10.2329,18-Dec-2026
 154604,UTI Mutual Fund,UTI Nifty 500 Index Fund,INF789F1AG92,,Open Ended Schemes,Index Funds - Equity Funds,10.2555,18-Dec-2026
-154605,Kotak Mahindra Mutual Fund,Kotak Liquid Fund,INF174KA1D91,INF174KA1E17,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,1017.688,18-Dec-2026
-154606,Kotak Mahindra Mutual Fund,Kotak Liquid Fund,INF174KA1E09,INF174KA1D83,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,1022.5835,18-Dec-2026
+154605,Kotak Mahindra Mutual Fund,Kotak Liquid Fund,INF174KA1D91,INF174KA1E17,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,1018.0852,20-Dec-2026
+154606,Kotak Mahindra Mutual Fund,Kotak Liquid Fund,INF174KA1E09,INF174KA1D83,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,1022.9921,20-Dec-2026
 154607,Kotak Mahindra Mutual Fund,Kotak Ultra Short Term Fund,INF174KA1E33,INF174KA1E58,Open Ended Schemes,Income/Debt Oriented Schemes - Ultra Short Term Fund,10.033,01-Oct-2026
 154608,Kotak Mahindra Mutual Fund,Kotak Ultra Short Term Fund,INF174KA1E41,INF174KA1E25,Open Ended Schemes,Income/Debt Oriented Schemes - Ultra Short Term Fund,10.2048,18-Dec-2026
 154609,Kotak Mahindra Mutual Fund,Kotak Corporate Bond Fund,INF174KA1E82,INF174KA1E66,Open Ended Schemes,Income/Debt Oriented Schemes - Corporate Bond Fund,1006.3055,18-Dec-2026
@@ -14233,12 +14233,12 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category,NAV,NAV d
 154637,Jio BlackRock Mutual Fund,JioBlackRock Sector Rotation Fund,INF22M001242,,Open Ended Schemes,Equity Schemes - Thematic Fund,10.3585,18-Dec-2026
 154638,Jio BlackRock Mutual Fund,JioBlackRock Arbitrage Fund,INF22M001259,,Open Ended Schemes,Hybrid Schemes - Arbitrage Fund,10.1666,18-Dec-2026
 154639,Jio BlackRock Mutual Fund,JioBlackRock Money Market Fund,INF22M001309,,Open Ended Schemes,Income/Debt Oriented Schemes - Money Market Fund,1019.6685,18-Dec-2026
-154640,Jio BlackRock Mutual Fund,JioBlackRock Overnight Fund,INF22M001317,,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund,1017.0739,18-Dec-2026
+154640,Jio BlackRock Mutual Fund,JioBlackRock Overnight Fund,INF22M001317,,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund,1017.4022,20-Dec-2026
 154641,Jio BlackRock Mutual Fund,JioBlackRock Flexi Cap Fund,INF22M001325,,Open Ended Schemes,Equity Schemes - Flexi Cap Fund,10.0338,18-Dec-2026
 154642,Jio BlackRock Mutual Fund,JioBlackRock Nifty 8-13 yr G-Sec Index Fund,INF22M001333,,Open Ended Schemes,Index Funds - Debt Funds,9.9581,18-Dec-2026
 154643,Jio BlackRock Mutual Fund,JioBlackRock Nifty Midcap 150 Index Fund,INF22M001341,,Open Ended Schemes,Index Funds - Equity Funds,9.7676,18-Dec-2026
 154644,Jio BlackRock Mutual Fund,JioBlackRock Nifty Next 50 Index Fund,INF22M001358,,Open Ended Schemes,Index Funds - Equity Funds,9.8305,18-Dec-2026
-154645,Jio BlackRock Mutual Fund,JioBlackRock Liquid Fund,INF22M001267,,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,1020.5586,18-Dec-2026
+154645,Jio BlackRock Mutual Fund,JioBlackRock Liquid Fund,INF22M001267,,Open Ended Schemes,Income/Debt Oriented Schemes - Liquid Fund,1020.9528,20-Dec-2026
 154646,Nippon India Mutual Fund,Nippon India Income Plus Arbitrage Omni Fund of Fund,INF204KC1HO0,,Open Ended Schemes,Fund of Funds Scheme,10.1643,18-Dec-2026
 154647,Nippon India Mutual Fund,Nippon India Income Plus Arbitrage Omni Fund of Fund,INF204KC1HP7,INF204KC1HQ5,Open Ended Schemes,Fund of Funds Scheme,10.1643,18-Dec-2026
 154648,Nippon India Mutual Fund,Nippon India Income Plus Arbitrage Omni Fund of Fund,INF204KC1HN2,INF204KC1HR3,Open Ended Schemes,Fund of Funds Scheme,10.1487,18-Dec-2026
@@ -14534,7 +14534,7 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category,NAV,NAV d
 154986,Kotak Mahindra Mutual Fund,Kotak Fixed Maturity Plan Series 337,INF174KA1J04,,Close Ended Schemes,Income/Debt Oriented Schemes - Fixed Term Plan,10.0208,18-Dec-2026
 154996,Mirae Asset Mutual Fund,Mirae Asset CRISIL-IBX Financial Services 3-6 Months Debt Index Fund,INF769K01SI5,,Open Ended Schemes,Index Funds - Debt Funds,10.0167,18-Dec-2026
 154997,Mirae Asset Mutual Fund,Mirae Asset CRISIL-IBX Financial Services 3-6 Months Debt Index Fund,INF769K01SH7,,Open Ended Schemes,Index Funds - Debt Funds,10.0164,18-Dec-2026
-154998,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life Crisil Liquid Overnight ETF-Growth,INF209KC1AB7,,Open Ended Schemes,Exchange Traded Funds,1001.5592,18-Dec-2026
+154998,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life Crisil Liquid Overnight ETF-Growth,INF209KC1AB7,,Open Ended Schemes,Exchange Traded Funds,1001.8651,20-Dec-2026
 155021,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life Fixed Maturity Plan- Series VE (90 Days),INF209KC1AC5,,Close Ended Schemes,Income/Debt Oriented Schemes - Fixed Term Plan,10.0060,18-Dec-2026
 155022,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life Fixed Maturity Plan- Series VE (90 Days),INF209KC1AF8,,Close Ended Schemes,Income/Debt Oriented Schemes - Fixed Term Plan,10.0059,18-Dec-2026
 155023,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life Fixed Maturity Plan- Series VE (90 Days),INF209KC1AH4,INF209KC1AG6,Close Ended Schemes,Income/Debt Oriented Schemes - Fixed Term Plan,10.0059,18-Dec-2026
