@@ -1,0 +1,18 @@
+{
+    "meta": {
+        "fund_house": "Baroda BNP Paribas Mutual Fund",
+        "scheme_type": "Open Ended Schemes",
+        "scheme_category": "Hybrid Schemes - Balanced Hybrid Fund",
+        "scheme_code": 154907,
+        "scheme_name": "Baroda BNP Paribas Balanced Hybrid Fund - Regular Plan - IDCW",
+        "isin_growth": "INF251K01WB1",
+        "isin_div_reinvestment": "INF251K01WC9"
+    },
+    "data": [
+        {
+            "date": "18-12-2026",
+            "nav": "10.02760"
+        }
+    ],
+    "status": "SUCCESS"
+}
