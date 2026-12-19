@@ -1,13 +1,18 @@
 {
     "meta": {
-        "fund_house": "",
-        "scheme_type": "",
-        "scheme_category": "",
-        "scheme_code": 0,
-        "scheme_name": "",
-        "isin_growth": null,
+        "fund_house": "Baroda BNP Paribas Mutual Fund",
+        "scheme_type": "Open Ended Schemes",
+        "scheme_category": "Hybrid Schemes - Balanced Hybrid Fund",
+        "scheme_code": 154904,
+        "scheme_name": "Baroda BNP Paribas Balanced Hybrid Fund - Direct Plan - Growth",
+        "isin_growth": "INF251K01WD7",
         "isin_div_reinvestment": null
     },
-    "data": [],
+    "data": [
+        {
+            "date": "18-12-2026",
+            "nav": "10.02940"
+        }
+    ],
     "status": "SUCCESS"
 }

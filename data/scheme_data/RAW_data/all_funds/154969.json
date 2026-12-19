@@ -1,13 +1,18 @@
 {
     "meta": {
-        "fund_house": "",
-        "scheme_type": "",
-        "scheme_category": "",
-        "scheme_code": 0,
-        "scheme_name": "",
-        "isin_growth": null,
+        "fund_house": "quant Mutual Fund",
+        "scheme_type": "Open Ended Schemes",
+        "scheme_category": "Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic)",
+        "scheme_code": 154969,
+        "scheme_name": "quant Diversified Equity All Cap Active FOF - Direct Plan - Growth Option",
+        "isin_growth": "INF966L01FT9",
         "isin_div_reinvestment": null
     },
-    "data": [],
+    "data": [
+        {
+            "date": "18-12-2026",
+            "nav": "10.00570"
+        }
+    ],
     "status": "SUCCESS"
 }
