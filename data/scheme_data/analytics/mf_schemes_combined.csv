@@ -14490,6 +14490,10 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 154918,Bandhan Mutual Fund,Bandhan Nifty Commodities Index Fund,INF194KB1LE6,,Open Ended Schemes,Index Funds - Equity Funds
 154919,Nippon India Mutual Fund,Nippon India CRISIL-IBX SDL- June 2037 Index Fund,INF204KC1IA7,,Open Ended Schemes,Index Funds - Debt Funds
 154920,Nippon India Mutual Fund,Nippon India CRISIL-IBX SDL- June 2037 Index Fund,INF204KC1HZ6,,Open Ended Schemes,Index Funds - Debt Funds
+154921,Mirae Asset Mutual Fund,Mirae Asset Contra Fund,INF769K01SE4,,Open Ended Schemes,Equity Schemes - Contra Fund
+154922,Mirae Asset Mutual Fund,Mirae Asset Contra Fund,INF769K01SG9,INF769K01SF1,Open Ended Schemes,Equity Schemes - Contra Fund
+154923,Mirae Asset Mutual Fund,Mirae Asset Contra Fund,INF769K01SD6,INF769K01SC8,Open Ended Schemes,Equity Schemes - Contra Fund
+154924,Mirae Asset Mutual Fund,Mirae Asset Contra Fund,INF769K01SB0,,Open Ended Schemes,Equity Schemes - Contra Fund
 154925,Invesco Mutual Fund,Invesco India Financial Services Debt Fund,INF205KA1DD3,,Open Ended Schemes,Income/Debt Oriented Schemes - Sectoral Fund
 154926,Invesco Mutual Fund,Invesco India Financial Services Debt Fund,INF205KA1DE1,INF205KA1DI2,Open Ended Schemes,Income/Debt Oriented Schemes - Sectoral Fund
 154927,Invesco Mutual Fund,Invesco India Financial Services Debt Fund,,INF205KA1DH4,Open Ended Schemes,Income/Debt Oriented Schemes - Sectoral Fund
@@ -36812,10 +36816,6 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 154877,Abakkus Investment Managers Private Limited,Abakkus Dynamic Asset Allocation Fund - Regular Plan - Growth,INF2JJD01227,,Open Ended,Hybrid Schemes - Balanced Advantage Fund/ Dynamic Asset Allocation
 154911,WhiteOak Capital Asset Management Limited,WhiteOak Capital Contra Fund Direct Plan Growth,INF03VN01BJ8,,Open Ended,Equity Schemes - Contra Fund
 154912,WhiteOak Capital Asset Management Limited,WhiteOak Capital Contra Fund Regular Plan Growth,INF03VN01BK6,,Open Ended,Equity Schemes - Contra Fund
-154921,Mirae Asset Investment Managers (India) Pvt. Ltd,Mirae Asset Contra Fund - Direct Plan - Growth,INF769K01SE4,,Open Ended,Equity Schemes - Contra Fund
-154922,Mirae Asset Investment Managers (India) Pvt. Ltd,Mirae Asset Contra Fund - Direct Plan - IDCW,INF769K01SG9,INF769K01SF1,Open Ended,Equity Schemes - Contra Fund
-154923,Mirae Asset Investment Managers (India) Pvt. Ltd,Mirae Asset Contra Fund - Regular Plan - IDCW,INF769K01SD6,INF769K01SC8,Open Ended,Equity Schemes - Contra Fund
-154924,Mirae Asset Investment Managers (India) Pvt. Ltd,Mirae Asset Contra Fund - Regular Plan - Growth,INF769K01SB0,,Open Ended,Equity Schemes - Contra Fund
 154931,Invesco Asset Management (India) Private Limited,Invesco India Financial Services Debt Fund - Direct Plan - Daily IDCW (Reinvestment),INF205KA1DP7,,Open Ended,Income/Debt Oriented Schemes - Sectoral Fund
 154944,Trust Asset Management Private Limited,TRUSTMF BALANCED ADVANTAGE FUND-DIRECT PLAN- GROWTH,INF0GCD01917,,Open Ended,Hybrid Schemes - Balanced Advantage Fund/ Dynamic Asset Allocation
 154945,Trust Asset Management Private Limited,TRUSTMF BALANCED ADVANTAGE FUND-REGULAR PLAN- GROWTH,INF0GCD01925,,Open Ended,Hybrid Schemes - Balanced Advantage Fund/ Dynamic Asset Allocation
