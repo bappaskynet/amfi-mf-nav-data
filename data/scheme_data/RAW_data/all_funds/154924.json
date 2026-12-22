@@ -1,0 +1,18 @@
+{
+    "meta": {
+        "fund_house": "Mirae Asset Mutual Fund",
+        "scheme_type": "Open Ended Schemes",
+        "scheme_category": "Equity Schemes - Contra Fund",
+        "scheme_code": 154924,
+        "scheme_name": "Mirae Asset Contra Fund - Regular Plan - Growth",
+        "isin_growth": "INF769K01SB0",
+        "isin_div_reinvestment": null
+    },
+    "data": [
+        {
+            "date": "21-12-2026",
+            "nav": "9.97400"
+        }
+    ],
+    "status": "SUCCESS"
+}
