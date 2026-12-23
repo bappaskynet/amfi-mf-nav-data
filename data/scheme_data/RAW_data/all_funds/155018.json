@@ -1,0 +1,18 @@
+{
+    "meta": {
+        "fund_house": "Mirae Asset Mutual Fund",
+        "scheme_type": "Open Ended Schemes",
+        "scheme_category": "Exchange Traded Funds (ETFs) - Equity ETF",
+        "scheme_code": 155018,
+        "scheme_name": "Mirae Asset MSCI India Capital Markets Select ETF",
+        "isin_growth": "INF769K01SJ3",
+        "isin_div_reinvestment": null
+    },
+    "data": [
+        {
+            "date": "22-12-2026",
+            "nav": "40.36370"
+        }
+    ],
+    "status": "SUCCESS"
+}
