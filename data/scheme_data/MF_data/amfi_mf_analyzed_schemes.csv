@@ -36816,9 +36816,9 @@ SchemeCode,AMC,SchemeName,ISIN,SchemeType,Category,SubCategory,PlanType,PlanOpti
 154974,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life Fixed Maturity Plan -Series VD (93 Days),INF209KC1951,Close Ended,Income/Debt Orienteds,Fixed Term Plan,Other,Other,
 154975,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life Fixed Maturity Plan -Series VD (93 Days),INF209KC1977,Close Ended,Income/Debt Orienteds,Fixed Term Plan,Other,Other,
 154976,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life Fixed Maturity Plan -Series VD (93 Days),INF209KC1AA9,Close Ended,Income/Debt Orienteds,Fixed Term Plan,Other,Other,
-154977,Nippon Life India Asset Management Limited,Nippon India Nifty India Defence ETF,,Open Ended,Exchange Traded Funds (ETFs),ETF,Other,Other,
-154978,Nippon Life India Asset Management Limited,Nippon India Nifty India Defence Index Fund,,Open Ended,Index Funds,Equity Funds,Other,Other,
-154979,Nippon Life India Asset Management Limited,Nippon India Nifty India Defence Index Fund-,,Open Ended,Index Funds,Equity Funds,Other,Other,
+154977,Nippon Life India Asset Management Limited,Nippon India Nifty India Defence ETF,INF204KC1IB5,Open Ended,Exchange Traded Funds (ETFs),ETF,Other,Other,
+154978,Nippon Life India Asset Management Limited,Nippon India Nifty India Defence Index Fund,INF204KC1IC3,Open Ended,Index Funds,Equity Funds,Other,Other,
+154979,Nippon Life India Asset Management Limited,Nippon India Nifty India Defence Index Fund-,INF204KC1ID1,Open Ended,Index Funds,Equity Funds,Other,Other,
 154980,Edelweiss Asset Management Limited,Edelweiss Money Market Fund - Regular Plan- Weekly IDCW Option,INF754K01YC8,Open Ended,Income/Debt Orienteds,Money Market Fund,Regular,IDCW,Weekly
 154981,Edelweiss Asset Management Limited,Edelweiss Money Market Fund - Direct Plan- Weekly IDCW Option,INF754K01YA2,Open Ended,Income/Debt Orienteds,Money Market Fund,Direct,IDCW,Weekly
 154982,Tata Asset Management Private Limited,Tata Nifty Metal Index Fund-Regular Plan-IDCW Reinvestment,INF277KA1FE9,Open Ended,Index Funds,Equity Funds,Regular,IDCW,Reinvestment
