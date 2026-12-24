@@ -1,0 +1,18 @@
+{
+    "meta": {
+        "fund_house": "Nippon India Mutual Fund",
+        "scheme_type": "Open Ended Schemes",
+        "scheme_category": "Index Funds - Equity Funds",
+        "scheme_code": 154979,
+        "scheme_name": "Nippon India Nifty India Defence Index Fund - Regular Plan - Growth",
+        "isin_growth": "INF204KC1ID1",
+        "isin_div_reinvestment": null
+    },
+    "data": [
+        {
+            "date": "23-12-2026",
+            "nav": "9.97840"
+        }
+    ],
+    "status": "SUCCESS"
+}

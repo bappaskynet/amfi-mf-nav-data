@@ -1,0 +1,18 @@
+{
+    "meta": {
+        "fund_house": "WhiteOak Capital Mutual Fund",
+        "scheme_type": "Open Ended Schemes",
+        "scheme_category": "Equity Schemes - Contra Fund",
+        "scheme_code": 154912,
+        "scheme_name": "WhiteOak Capital Contra Fund - Regular Plan - Growth",
+        "isin_growth": "INF03VN01BK6",
+        "isin_div_reinvestment": null
+    },
+    "data": [
+        {
+            "date": "23-12-2026",
+            "nav": "10.02800"
+        }
+    ],
+    "status": "SUCCESS"
+}

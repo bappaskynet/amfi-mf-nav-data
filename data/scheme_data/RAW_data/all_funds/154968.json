@@ -1,0 +1,18 @@
+{
+    "meta": {
+        "fund_house": "Axis Mutual Fund",
+        "scheme_type": "Open Ended Schemes",
+        "scheme_category": "Index Funds - Equity Funds",
+        "scheme_code": 154968,
+        "scheme_name": "Axis Nifty LargeMidcap 250 Index Fund - Regular Plan - Growth",
+        "isin_growth": "INF846KA1648",
+        "isin_div_reinvestment": null
+    },
+    "data": [
+        {
+            "date": "23-12-2026",
+            "nav": "9.92230"
+        }
+    ],
+    "status": "SUCCESS"
+}

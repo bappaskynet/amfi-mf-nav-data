@@ -1,0 +1,18 @@
+{
+    "meta": {
+        "fund_house": "Trust Mutual Fund",
+        "scheme_type": "Open Ended Schemes",
+        "scheme_category": "Hybrid Schemes - Balanced Advantage Fund/ Dynamic Asset Allocation",
+        "scheme_code": 154944,
+        "scheme_name": "TRUSTMF BALANCED ADVANTAGE FUND - Direct Plan - GROWTH",
+        "isin_growth": "INF0GCD01917",
+        "isin_div_reinvestment": null
+    },
+    "data": [
+        {
+            "date": "23-12-2026",
+            "nav": "10.01550"
+        }
+    ],
+    "status": "SUCCESS"
+}

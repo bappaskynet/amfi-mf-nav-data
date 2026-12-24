@@ -1,0 +1,18 @@
+{
+    "meta": {
+        "fund_house": "Nippon India Mutual Fund",
+        "scheme_type": "Open Ended Schemes",
+        "scheme_category": "Exchange Traded Funds (ETFs) - Equity ETF",
+        "scheme_code": 154977,
+        "scheme_name": "Nippon India Nifty India Defence ETF - Direct Plan - Growth",
+        "isin_growth": "INF204KC1IB5",
+        "isin_div_reinvestment": null
+    },
+    "data": [
+        {
+            "date": "23-12-2026",
+            "nav": "99.17340"
+        }
+    ],
+    "status": "SUCCESS"
+}
