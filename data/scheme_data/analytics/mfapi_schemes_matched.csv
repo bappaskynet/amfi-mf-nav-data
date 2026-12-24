@@ -31552,6 +31552,8 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 154908,SBI Mutual Fund,SBI BSE India Defence ETF FOF - Direct Plan - Growth,INF200KB1CN8,,Open Ended Schemes,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic)
 154909,SBI Mutual Fund,SBI BSE India Defence ETF FOF - Regular Plan - Growth,INF200KB1CK4,,Open Ended Schemes,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic)
 154910,SBI Mutual Fund,SBI BSE India Defence ETF FOF - Regular Plan - IDCW,INF200KB1CL2,INF200KB1CM0,Open Ended Schemes,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic)
+154911,WhiteOak Capital Mutual Fund,WhiteOak Capital Contra Fund - Direct Plan - Growth,INF03VN01BJ8,,Open Ended Schemes,Equity Schemes - Contra Fund
+154912,WhiteOak Capital Mutual Fund,WhiteOak Capital Contra Fund - Regular Plan - Growth,INF03VN01BK6,,Open Ended Schemes,Equity Schemes - Contra Fund
 154913,Kotak Mahindra Mutual Fund,Kotak Nifty Pharma Index Fund - Direct Plan - Growth,INF174KA1I21,,Open Ended Schemes,Index Funds - Equity Funds
 154914,Kotak Mahindra Mutual Fund,Kotak Nifty Pharma Index Fund - Direct Plan - IDCW,INF174KA1I39,INF174KA1I47,Open Ended Schemes,Index Funds - Equity Funds
 154915,Kotak Mahindra Mutual Fund,Kotak Nifty Pharma Index Fund - Regular Plan - Growth,INF174KA1I54,,Open Ended Schemes,Index Funds - Equity Funds
@@ -31582,6 +31584,8 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 154941,Motilal Oswal Mutual Fund,Motilal Oswal Nifty PSU Bank ETF - Direct Plan - GROWTH,INF247L01IA8,,Open Ended Schemes,Exchange Traded Funds (ETFs) - Equity ETF
 154942,Motilal Oswal Mutual Fund,Motilal Oswal Nifty Private Bank ETF - Direct Plan - GROWTH,INF247L01IB6,,Open Ended Schemes,Exchange Traded Funds (ETFs) - Equity ETF
 154943,Motilal Oswal Mutual Fund,Motilal Oswal Nifty REITS & Realty ETF - Direct Plan - GROWTH,INF247L01IC4,,Open Ended Schemes,Exchange Traded Funds (ETFs) - Equity ETF
+154944,Trust Mutual Fund,TRUSTMF BALANCED ADVANTAGE FUND - Direct Plan - GROWTH,INF0GCD01917,,Open Ended Schemes,Hybrid Schemes - Balanced Advantage Fund/ Dynamic Asset Allocation
+154945,Trust Mutual Fund,TRUSTMF BALANCED ADVANTAGE FUND - Regular Plan - GROWTH,INF0GCD01925,,Open Ended Schemes,Hybrid Schemes - Balanced Advantage Fund/ Dynamic Asset Allocation
 154946,DSP Mutual Fund,DSP CRISIL-IBX Financial Services 9 to 12 Months Debt Index Fund - Regular Plan - GROWTH,INF740KA1ZU2,,Open Ended Schemes,Index Funds - Debt Funds
 154947,DSP Mutual Fund,DSP CRISIL-IBX Financial Services 9 to 12 Months Debt Index Fund - Regular Plan - IDCW,INF740KA1ZV0,INF740KA1ZW8,Open Ended Schemes,Index Funds - Debt Funds
 154948,DSP Mutual Fund,DSP CRISIL-IBX Financial Services 9 to 12 Months Debt Index Fund - Direct Plan - GROWTH,INF740KA1ZX6,,Open Ended Schemes,Index Funds - Debt Funds
@@ -31594,6 +31598,8 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 154964,Jio BlackRock Mutual Fund,JioBlackRock CRISIL-IBX AAA NBFC Index - Jun 2027 Fund - Direct Plan - Growth Option,INF22M001457,,Open Ended Schemes,Index Funds - Debt Funds
 154965,Jio BlackRock Mutual Fund,JioBlackRock CRISIL-IBX AAA Financial Services Index - Sep 2027 Fund - Regular Plan - Growth Option,INF22M001440,,Open Ended Schemes,Index Funds - Debt Funds
 154966,Jio BlackRock Mutual Fund,JioBlackRock CRISIL-IBX AAA Financial Services Index - Sep 2027 Fund - Direct Plan - Growth Option,INF22M001432,,Open Ended Schemes,Index Funds - Debt Funds
+154967,Axis Mutual Fund,Axis Nifty LargeMidcap 250 Index Fund - Direct Plan - Growth,INF846KA1655,,Open Ended Schemes,Index Funds - Equity Funds
+154968,Axis Mutual Fund,Axis Nifty LargeMidcap 250 Index Fund - Regular Plan - Growth,INF846KA1648,,Open Ended Schemes,Index Funds - Equity Funds
 154969,quant Mutual Fund,quant Diversified Equity All Cap Active FOF - Direct Plan - Growth Option,INF966L01FT9,,Open Ended Schemes,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic)
 154970,quant Mutual Fund,quant Diversified Equity All Cap Active FOF - Regular Plan - Growth Option,INF966L01FW3,,Open Ended Schemes,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic)
 154971,quant Mutual Fund,quant Diversified Equity All Cap Active FOF - Direct Plan - IDCW Payout Option,INF966L01FU7,INF966L01FV5,Open Ended Schemes,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic)
@@ -31602,6 +31608,9 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 154974,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life Fixed Maturity Plan -Series VD (93 Days) - Direct Plan - Growth,INF209KC1951,,Close Ended Schemes,Income/Debt Oriented Schemes - Fixed Term Plan
 154975,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life Fixed Maturity Plan -Series VD (93 Days) - Direct Plan - IDCW,INF209KC1977,INF209KC1969,Close Ended Schemes,Income/Debt Oriented Schemes - Fixed Term Plan
 154976,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life Fixed Maturity Plan -Series VD (93 Days) - Regular Plan - IDCW,INF209KC1AA9,INF209KC1993,Close Ended Schemes,Income/Debt Oriented Schemes - Fixed Term Plan
+154977,Nippon India Mutual Fund,Nippon India Nifty India Defence ETF - Direct Plan - Growth,INF204KC1IB5,,Open Ended Schemes,Exchange Traded Funds (ETFs) - Equity ETF
+154978,Nippon India Mutual Fund,Nippon India Nifty India Defence Index Fund - Direct Plan - Growth Option,INF204KC1IC3,,Open Ended Schemes,Index Funds - Equity Funds
+154979,Nippon India Mutual Fund,Nippon India Nifty India Defence Index Fund - Regular Plan - Growth,INF204KC1ID1,,Open Ended Schemes,Index Funds - Equity Funds
 154983,Kotak Mahindra Mutual Fund,Kotak Fixed Maturity Plan Series 337 - Direct Plan - Growth,INF174KA1I88,,Close Ended Schemes,Income/Debt Oriented Schemes - Fixed Term Plan
 154984,Kotak Mahindra Mutual Fund,Kotak Fixed Maturity Plan Series 337 - Direct Plan - IDCW Payout,INF174KA1I96,,Close Ended Schemes,Income/Debt Oriented Schemes - Fixed Term Plan
 154985,Kotak Mahindra Mutual Fund,Kotak Fixed Maturity Plan Series 337 - Regular Plan - IDCW Payout,INF174KA1J12,,Close Ended Schemes,Income/Debt Oriented Schemes - Fixed Term Plan
