@@ -1,0 +1,18 @@
+{
+    "meta": {
+        "fund_house": "Bandhan Mutual Fund",
+        "scheme_type": "Close Ended Schemes",
+        "scheme_category": "Income/Debt Oriented Schemes - Fixed Term Plan",
+        "scheme_code": 155036,
+        "scheme_name": "Bandhan Fixed Maturity Plan (FMP) - Series 222 (77 days) - Direct Plan - IDCW",
+        "isin_growth": "INF194KB1LJ5",
+        "isin_div_reinvestment": null
+    },
+    "data": [
+        {
+            "date": "24-12-2026",
+            "nav": "10.00140"
+        }
+    ],
+    "status": "SUCCESS"
+}

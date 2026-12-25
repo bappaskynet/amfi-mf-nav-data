@@ -1,0 +1,18 @@
+{
+    "meta": {
+        "fund_house": "Invesco Mutual Fund",
+        "scheme_type": "Open Ended Schemes",
+        "scheme_category": "Exchange Traded Funds (ETFs) - Equity ETF",
+        "scheme_code": 155017,
+        "scheme_name": "Invesco India Nifty IT ETF - Regular Plan - Growth",
+        "isin_growth": "INF205KA1DT9",
+        "isin_div_reinvestment": null
+    },
+    "data": [
+        {
+            "date": "24-12-2026",
+            "nav": "31.66720"
+        }
+    ],
+    "status": "SUCCESS"
+}
