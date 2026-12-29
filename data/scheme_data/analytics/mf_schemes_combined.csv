@@ -9015,7 +9015,7 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 147262,UTI Mutual Fund,UTI - Fixed Term Income Fund Series XXXI-XIV (1111 Days),INF789F1AKV2,,Close Ended Schemes,Income
 147263,UTI Mutual Fund,UTI - Fixed Term Income Fund Series XXXI-XIV (1111 Days),INF789F1AKY6,,Close Ended Schemes,Income
 147264,UTI Mutual Fund,UTI - Fixed Term Income Fund Series XXXI-XIV (1111 Days),INF789F1AKX8,,Close Ended Schemes,Income
-147265,Kotak Mahindra Mutual Fund,Kotak Floating Interest Rates Fund,,INF174KA1EB2,Open Ended Schemes,Income/Debt Oriented Schemes - Floating Interest Rates Fund
+147265,Kotak Mahindra Mutual Fund,Kotak Floating Interest Rates Fund,INF174KA1EA4,INF174KA1EB2,Open Ended Schemes,Income/Debt Oriented Schemes - Floating Interest Rates Fund
 147266,Kotak Mahindra Mutual Fund,Kotak Floating Interest Rates Fund,INF174KA1DY6,,Open Ended Schemes,Income/Debt Oriented Schemes - Floating Interest Rates Fund
 147267,Kotak Mahindra Mutual Fund,Kotak Floating Interest Rates Fund,,INF174KA1EF3,Open Ended Schemes,Income/Debt Oriented Schemes - Floating Interest Rates Fund
 147269,Kotak Mahindra Mutual Fund,Kotak Floating Interest Rates Fund,INF174KA1EC0,,Open Ended Schemes,Income/Debt Oriented Schemes - Floating Interest Rates Fund
@@ -14307,9 +14307,9 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 154722,Mirae Asset Mutual Fund,Mirae Asset BSE Information Technology Index Fund,INF769K01RL1,,Open Ended Schemes,Index Funds - Equity Funds
 154723,Mirae Asset Mutual Fund,Mirae Asset BSE Information Technology Index Fund,INF769K01RN7,INF769K01RM9,Open Ended Schemes,Index Funds - Equity Funds
 154724,Shriram Mutual Fund,Shriram Gold ETF Passive FOF,INF680P01661,,Open Ended Schemes,Fund of Funds Scheme
-154726,Shriram Mutual Fund,Shriram Gold ETF Passive FOF,,INF680P01695,Open Ended Schemes,Fund of Funds Scheme
+154726,Shriram Mutual Fund,Shriram Gold ETF Passive FOF,INF680P01679,INF680P01695,Open Ended Schemes,Fund of Funds Scheme
 154727,Shriram Mutual Fund,Shriram Gold ETF Passive FOF,INF680P01653,,Open Ended Schemes,Fund of Funds Scheme
-154728,Shriram Mutual Fund,Shriram Gold ETF Passive FOF,,INF680P01703,Open Ended Schemes,Fund of Funds Scheme
+154728,Shriram Mutual Fund,Shriram Gold ETF Passive FOF,INF680P01687,INF680P01703,Open Ended Schemes,Fund of Funds Scheme
 154730,Kotak Mahindra Mutual Fund,Kotak Multi Sector Omni FOF,INF174KA1F40,,Open Ended Schemes,Fund of Funds Scheme
 154731,Kotak Mahindra Mutual Fund,Kotak Multi Sector Omni FOF,INF174KA1F73,,Open Ended Schemes,Fund of Funds Scheme
 154732,Kotak Mahindra Mutual Fund,Kotak Multi Sector Omni FOF,INF174KA1F57,INF174KA1F65,Open Ended Schemes,Fund of Funds Scheme
@@ -14518,6 +14518,10 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 154948,DSP Mutual Fund,DSP CRISIL-IBX Financial Services 9 to 12 Months Debt Index Fund,INF740KA1ZX6,,Open Ended Schemes,Index Funds - Debt Funds
 154950,DSP Mutual Fund,DSP CRISIL-IBX Financial Services 9 to 12 Months Debt Index Fund,INF740KA1ZY4,INF740KA1ZZ1,Open Ended Schemes,Index Funds - Debt Funds
 154951,Canara Robeco Mutual Fund,Canara Robeco Arbitrage Fund,INF760K01LT6,,Open Ended Schemes,Hybrid Schemes - Arbitrage Fund
+154952,Shriram Mutual Fund,Shriram Large & Mid Cap Fund,INF680P01737,INF680P01729,Open Ended Schemes,Equity Schemes - Large & Mid Cap Fund
+154955,Shriram Mutual Fund,Shriram Large & Mid Cap Fund,INF680P01760,INF680P01752,Open Ended Schemes,Equity Schemes - Large & Mid Cap Fund
+154956,Shriram Mutual Fund,Shriram Large & Mid Cap Fund,INF680P01711,,Open Ended Schemes,Equity Schemes - Large & Mid Cap Fund
+154957,Shriram Mutual Fund,Shriram Large & Mid Cap Fund,INF680P01745,,Open Ended Schemes,Equity Schemes - Large & Mid Cap Fund
 154958,Canara Robeco Mutual Fund,Canara Robeco Arbitrage Fund,INF760K01LV2,INF760K01LX8,Open Ended Schemes,Hybrid Schemes - Arbitrage Fund
 154959,Canara Robeco Mutual Fund,Canara Robeco Arbitrage Fund,INF760K01LU4,INF760K01LW0,Open Ended Schemes,Hybrid Schemes - Arbitrage Fund
 154960,Canara Robeco Mutual Fund,Canara Robeco Arbitrage Fund,INF760K01LS8,,Open Ended Schemes,Hybrid Schemes - Arbitrage Fund
@@ -14545,6 +14549,14 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 154996,Mirae Asset Mutual Fund,Mirae Asset CRISIL-IBX Financial Services 3-6 Months Debt Index Fund,INF769K01SI5,,Open Ended Schemes,Index Funds - Debt Funds
 154997,Mirae Asset Mutual Fund,Mirae Asset CRISIL-IBX Financial Services 3-6 Months Debt Index Fund,INF769K01SH7,,Open Ended Schemes,Index Funds - Debt Funds
 154998,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life Crisil Liquid Overnight ETF-Growth,INF209KC1AB7,,Open Ended Schemes,Exchange Traded Funds
+155003,Nippon India Mutual Fund,Nippon India Life Cycle Fund 2036,INF204KC1IG4,INF204KC1II0,Open Ended Schemes,Life Cycle Funds - Life Cycle Fund with Maturity of 10 Years
+155004,Nippon India Mutual Fund,Nippon India Life Cycle Fund 2036,INF204KC1IH2,INF204KC1IJ8,Open Ended Schemes,Life Cycle Funds - Life Cycle Fund with Maturity of 10 Years
+155005,Nippon India Mutual Fund,Nippon India Life Cycle Fund 2036,INF204KC1IE9,,Open Ended Schemes,Life Cycle Funds - Life Cycle Fund with Maturity of 10 Years
+155006,Nippon India Mutual Fund,Nippon India Life Cycle Fund 2036,INF204KC1IF6,,Open Ended Schemes,Life Cycle Funds - Life Cycle Fund with Maturity of 10 Years
+155007,Nippon India Mutual Fund,Nippon India Life Cycle Fund 2051,INF204KC1IN0,INF204KC1IP5,Open Ended Schemes,Life Cycle Funds - Life Cycle Fund with Maturity of 25 Years
+155008,Nippon India Mutual Fund,Nippon India Life Cycle Fund 2051,INF204KC1IM2,INF204KC1IO8,Open Ended Schemes,Life Cycle Funds - Life Cycle Fund with Maturity of 25 Years
+155009,Nippon India Mutual Fund,Nippon India Life Cycle Fund 2051,INF204KC1IK6,,Open Ended Schemes,Life Cycle Funds - Life Cycle Fund with Maturity of 25 Years
+155010,Nippon India Mutual Fund,Nippon India Life Cycle Fund 2051,INF204KC1IL4,,Open Ended Schemes,Life Cycle Funds - Life Cycle Fund with Maturity of 25 Years
 155017,Invesco Mutual Fund,Invesco India Nifty IT ETF,INF205KA1DT9,,Open Ended Schemes,Exchange Traded Funds
 155018,Mirae Asset Mutual Fund,Mirae Asset MSCI India Capital Markets Select ETF,INF769K01SJ3,,Open Ended Schemes,Exchange Traded Funds
 155021,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life Fixed Maturity Plan- Series VE (90 Days),INF209KC1AC5,,Close Ended Schemes,Income/Debt Oriented Schemes - Fixed Term Plan
@@ -36825,18 +36837,10 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 154522,Abakkus Investment Managers Private Limited,Abakkus Liquid Fund - Unclaimed IDCW Less than 3 Years,,,Open Ended,Income/Debt Oriented Schemes - Liquid Fund
 154707,Monarch Networth Asset Management Private Limited,Monarch Overnight Fund - Direct Plan-Daily IDCW,INF2ZSC01044,,Open Ended,Income/Debt Oriented Schemes - Overnight Fund
 154709,Monarch Networth Asset Management Private Limited,Monarch Overnight Fund- Regular Plan- Monthly IDCW,INF2ZSC01077,INF2ZSC01051,Open Ended,Income/Debt Oriented Schemes - Overnight Fund
-154729,Shriram Asset Management Co. Ltd.,Shriram Gold ETF Passive FOF-Direct-IDCWPAYOUT,INF680P01679,,Open Ended,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic)
-154725,Shriram Asset Management Co. Ltd.,Shriram Gold ETF Passive FOF-Regular-IDCWPAYOUT,INF680P01687,,Open Ended,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic)
 154779,Carnelian Investment Managers Private Limited,Carnelian Liquid Fund - Regular Plan - Weekly IDCW Reinvest,INF30CN01087,,Open Ended,Income/Debt Oriented Schemes - Liquid Fund
 154876,Abakkus Investment Managers Private Limited,Abakkus Dynamic Asset Allocation Fund - Direct Plan - Growth,INF2JJD01219,,Open Ended,Hybrid Schemes - Balanced Advantage Fund/ Dynamic Asset Allocation
 154877,Abakkus Investment Managers Private Limited,Abakkus Dynamic Asset Allocation Fund - Regular Plan - Growth,INF2JJD01227,,Open Ended,Hybrid Schemes - Balanced Advantage Fund/ Dynamic Asset Allocation
 154931,Invesco Asset Management (India) Private Limited,Invesco India Financial Services Debt Fund - Direct Plan - Daily IDCW (Reinvestment),INF205KA1DP7,,Open Ended,Income/Debt Oriented Schemes - Sectoral Fund
-154953,Shriram Asset Management Co. Ltd.,Shriram Large & Mid Cap Fund-Direct-IDCW Payout,INF680P01737,,Open Ended,Equity Schemes - Large & Mid Cap Fund
-154954,Shriram Asset Management Co. Ltd.,Shriram Large & Mid Cap Fund-Regular-IDCW Payout,INF680P01760,,Open Ended,Equity Schemes - Large & Mid Cap Fund
-154955,Shriram Asset Management Co. Ltd.,Shriram Large & Mid Cap Fund-Regular-IDCW Reinvestment,INF680P01752,,Open Ended,Equity Schemes - Large & Mid Cap Fund
-154956,Shriram Asset Management Co. Ltd.,Shriram Large & Mid Cap Fund-Direct-Growth,INF680P01711,,Open Ended,Equity Schemes - Large & Mid Cap Fund
-154957,Shriram Asset Management Co. Ltd.,Shriram Large & Mid Cap Fund-Regular-Growth,INF680P01745,,Open Ended,Equity Schemes - Large & Mid Cap Fund
-154952,Shriram Asset Management Co. Ltd.,Shriram Large & Mid Cap Fund-Direct-IDCW,INF680P01729,,Open Ended,Equity Schemes - Large & Mid Cap Fund
 154961,Jio BlackRock Asset Management Private Limited,JioBlackRock Life Cycle Fund 2056 - Regular Plan - Growth Option,INF22M001424,,Open Ended,Life Cycle Funds - Life Cycle Fund with Maturity of 30 Years
 154962,Jio BlackRock Asset Management Private Limited,JioBlackRock Life Cycle Fund 2056 - Direct Plan - Growth Option,INF22M001416,,Open Ended,Life Cycle Funds - Life Cycle Fund with Maturity of 30 Years
 154982,Tata Asset Management Private Limited,Tata Nifty Metal Index Fund-Regular Plan-IDCW Reinvestment,INF277KA1FE9,,Open Ended,Index Funds - Equity Funds
@@ -36853,14 +36857,6 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 155002,DSP Asset Managers Private Limited,DSP Contra Fund - Regular - IDCW,INF740KA1A50,INF740KA1A19,Open Ended,Equity Schemes - Contra Fund
 154999,DSP Asset Managers Private Limited,DSP Contra Fund - Direct - Growth,INF740KA1A27,,Open Ended,Equity Schemes - Contra Fund
 155000,DSP Asset Managers Private Limited,DSP Contra Fund - Direct - IDCW,INF740KA1A35,INF740KA1A43,Open Ended,Equity Schemes - Contra Fund
-155003,Nippon Life India Asset Management Limited,Nippon India Life Cycle Fund 2036 - Direct Plan - IDWC Option,,,Open Ended,Life Cycle Funds - Life Cycle Fund with Maturity of 10 Years
-155004,Nippon Life India Asset Management Limited,Nippon India Life Cycle Fund 2036 - Regular Plan - IDCW Option,,,Open Ended,Life Cycle Funds - Life Cycle Fund with Maturity of 10 Years
-155005,Nippon Life India Asset Management Limited,Nippon India Life Cycle Fund 2036 - Direct Plan - Growth Option,,,Open Ended,Life Cycle Funds - Life Cycle Fund with Maturity of 10 Years
-155006,Nippon Life India Asset Management Limited,Nippon India Life Cycle Fund 2036 - Regular Plan,,,Open Ended,Life Cycle Funds - Life Cycle Fund with Maturity of 10 Years
-155007,Nippon Life India Asset Management Limited,Nippon India Life Cycle Fund 2051 - Regular Plan - IDCW Option,,,Open Ended,Life Cycle Funds - Life Cycle Fund with Maturity of 25 Years
-155008,Nippon Life India Asset Management Limited,Nippon India Life Cycle Fund 2051 - Direct Plan - IDCW Option,,,Open Ended,Life Cycle Funds - Life Cycle Fund with Maturity of 25 Years
-155009,Nippon Life India Asset Management Limited,Nippon India Life Cycle Fund 2051 - Direct Plan - Growth Option,,,Open Ended,Life Cycle Funds - Life Cycle Fund with Maturity of 25 Years
-155010,Nippon Life India Asset Management Limited,Nippon India Life Cycle Fund 2051 - Regular Plan - Growth Option,,,Open Ended,Life Cycle Funds - Life Cycle Fund with Maturity of 25 Years
 155011,Tata Asset Management Private Limited,Tata Nifty Energy Index Fund Regular plan IDCW payout,INF277KA1FO8,,Open Ended,Index Funds - Equity Funds
 155012,Tata Asset Management Private Limited,Tata Nifty Energy Index Fund Direct Plan IDCW Reinvestment,INF277KA1FL4,,Open Ended,Index Funds - Equity Funds
 155013,Tata Asset Management Private Limited,Tata Nifty Energy Index Fund Direct plan Growth,INF277KA1FN0,,Open Ended,Index Funds - Equity Funds
@@ -36905,9 +36901,16 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 155067,SBI Funds Management Limited,SBI MSCI India ETF FOF - Regular Plan - Growth,INF200KB1CR9,,Open Ended,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic)
 155068,SBI Funds Management Limited,SBI MSCI India ETF FOF - Regular Plan - IDCW,INF200KB1CS7,INF200KB1CT5,Open Ended,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic)
 155069,JM Financial Asset Management Limited,JM Banking and Financial Services Fund,INF192K01NW2,,Open Ended,Equity Schemes - Sectoral Fund
-155070,Mahindra Manulife Investment Management Pvt Ltd,Mahindra Manulife Money Market Fund - Regular IDCW,INF174V01DF3,,Open Ended,Income/Debt Oriented Schemes - Money Market Fund
+155087,JM Financial Asset Management Limited,JM Banking and Financial Services Fund - Regular,INF192K01NZ5,,Open Ended,Equity Schemes - Sectoral Fund
+155088,JM Financial Asset Management Limited,JM Banking and Financial Services Fund - IDCW,INF192K01NY8,INF192K01NX0,Open Ended,Equity Schemes - Sectoral Fund
+155089,JM Financial Asset Management Limited,JM Banking and Financial Services Fund - Regular IDCW,INF192K01OB4,INF192K01OA6,Open Ended,Equity Schemes - Sectoral Fund
+155083,Mahindra Manulife Investment Management Pvt Ltd,Mahindra Manulife Money Market Fund - Regular Fortnightly IDCW,INF174V01DK3,,Open Ended,Income/Debt Oriented Schemes - Money Market Fund
+155084,Mahindra Manulife Investment Management Pvt Ltd,Mahindra Manulife Money Market Fund - Direct Weekly IDCW,INF174V01DL1,,Open Ended,Income/Debt Oriented Schemes - Money Market Fund
+155085,Mahindra Manulife Investment Management Pvt Ltd,Mahindra Manulife Money Market Fund - Regular Weekly IDCW,INF174V01DJ5,,Open Ended,Income/Debt Oriented Schemes - Money Market Fund
+155086,Mahindra Manulife Investment Management Pvt Ltd,Mahindra Manulife Money Market Fund - Direct Fortnightly IDCW,INF174V01DM9,,Open Ended,Income/Debt Oriented Schemes - Money Market Fund
+155070,Mahindra Manulife Investment Management Pvt Ltd,Mahindra Manulife Money Market Fund - Regular Daily IDCW,INF174V01DF3,,Open Ended,Income/Debt Oriented Schemes - Money Market Fund
 155071,Mahindra Manulife Investment Management Pvt Ltd,Mahindra Manulife Money Market Fund - Direct Growth,INF174V01DG1,,Open Ended,Income/Debt Oriented Schemes - Money Market Fund
-155072,Mahindra Manulife Investment Management Pvt Ltd,Mahindra Manulife Money Market Fund Direct IDCW,INF174V01DI7,,Open Ended,Income/Debt Oriented Schemes - Money Market Fund
+155072,Mahindra Manulife Investment Management Pvt Ltd,Mahindra Manulife Money Market Fund Direct Daily IDCW,INF174V01DI7,,Open Ended,Income/Debt Oriented Schemes - Money Market Fund
 155073,Mahindra Manulife Investment Management Pvt Ltd,Mahindra Manulife Money Market Fund - Regular Growth,INF174V01DD8,,Open Ended,Income/Debt Oriented Schemes - Money Market Fund
 155074,Nippon Life India Asset Management Limited,Nippon India Financial Services Debt Fund-,,,Open Ended,Income/Debt Oriented Schemes - Banking and PSU Debt Fund
 155075,Nippon Life India Asset Management Limited,Nippon India Financial Services Debt Fund....,,,Open Ended,Income/Debt Oriented Schemes - Banking and PSU Debt Fund
@@ -36917,4 +36920,4 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 155080,Kotak Mahindra Asset Management Company Limited.,Kotak Defence Fund - Regular growth,INF174KA1K19,,Open Ended,Equity Schemes - Sectoral Fund
 155081,Kotak Mahindra Asset Management Company Limited.,Kotak Defence Fund - Regular - IDCW Payout,INF174KA1K27,INF174KA1K35,Open Ended,Equity Schemes - Sectoral Fund
 155078,Kotak Mahindra Asset Management Company Limited.,Kotak Defence Fund- Direct growth,INF174KA1J87,,Open Ended,Equity Schemes - Sectoral Fund
-155082,Axis Asset Management Co. Ltd.,Axis Nifty Next 50 ETF,,,Open Ended,Exchange Traded Funds (ETFs) - Equity ETF
+155082,Axis Asset Management Co. Ltd.,Axis Nifty Next 50 ETF,INF846KA1689,,Open Ended,Exchange Traded Funds (ETFs) - Equity ETF
