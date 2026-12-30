@@ -14546,6 +14546,10 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 154984,Kotak Mahindra Mutual Fund,Kotak Fixed Maturity Plan Series 337,INF174KA1I96,,Close Ended Schemes,Income/Debt Oriented Schemes - Fixed Term Plan
 154985,Kotak Mahindra Mutual Fund,Kotak Fixed Maturity Plan Series 337,INF174KA1J12,,Close Ended Schemes,Income/Debt Oriented Schemes - Fixed Term Plan
 154986,Kotak Mahindra Mutual Fund,Kotak Fixed Maturity Plan Series 337,INF174KA1J04,,Close Ended Schemes,Income/Debt Oriented Schemes - Fixed Term Plan
+154992,Kotak Mahindra Mutual Fund,Kotak Nifty Infrastructure Index Fund,INF174KA1J61,INF174KA1J79,Open Ended Schemes,Index Funds - Equity Funds
+154993,Kotak Mahindra Mutual Fund,Kotak Nifty Infrastructure Index Fund,INF174KA1J20,,Open Ended Schemes,Index Funds - Equity Funds
+154994,Kotak Mahindra Mutual Fund,Kotak Nifty Infrastructure Index Fund,INF174KA1J38,INF174KA1J46,Open Ended Schemes,Index Funds - Equity Funds
+154995,Kotak Mahindra Mutual Fund,Kotak Nifty Infrastructure Index Fund,INF174KA1J53,,Open Ended Schemes,Index Funds - Equity Funds
 154996,Mirae Asset Mutual Fund,Mirae Asset CRISIL-IBX Financial Services 3-6 Months Debt Index Fund,INF769K01SI5,,Open Ended Schemes,Index Funds - Debt Funds
 154997,Mirae Asset Mutual Fund,Mirae Asset CRISIL-IBX Financial Services 3-6 Months Debt Index Fund,INF769K01SH7,,Open Ended Schemes,Index Funds - Debt Funds
 154998,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life Crisil Liquid Overnight ETF-Growth,INF209KC1AB7,,Open Ended Schemes,Exchange Traded Funds
@@ -14559,6 +14563,8 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 155010,Nippon India Mutual Fund,Nippon India Life Cycle Fund 2051,INF204KC1IL4,,Open Ended Schemes,Life Cycle Funds - Life Cycle Fund with Maturity of 25 Years
 155017,Invesco Mutual Fund,Invesco India Nifty IT ETF,INF205KA1DT9,,Open Ended Schemes,Exchange Traded Funds
 155018,Mirae Asset Mutual Fund,Mirae Asset MSCI India Capital Markets Select ETF,INF769K01SJ3,,Open Ended Schemes,Exchange Traded Funds
+155019,Mirae Asset Mutual Fund,Mirae Asset MSCI India Capital Markets Select ETF FOF,INF769K01SK1,,Open Ended Schemes,Fund of Funds Scheme
+155020,Mirae Asset Mutual Fund,Mirae Asset MSCI India Capital Markets Select ETF FOF,INF769K01SL9,,Open Ended Schemes,Fund of Funds Scheme
 155021,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life Fixed Maturity Plan- Series VE (90 Days),INF209KC1AC5,,Close Ended Schemes,Income/Debt Oriented Schemes - Fixed Term Plan
 155022,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life Fixed Maturity Plan- Series VE (90 Days),INF209KC1AF8,,Close Ended Schemes,Income/Debt Oriented Schemes - Fixed Term Plan
 155023,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life Fixed Maturity Plan- Series VE (90 Days),INF209KC1AH4,INF209KC1AG6,Close Ended Schemes,Income/Debt Oriented Schemes - Fixed Term Plan
@@ -36849,10 +36855,6 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 154989,Tata Asset Management Private Limited,Tata Nifty Metal Index Fund-Direct Plan-Growth,INF277KA1FH2,,Open Ended,Index Funds - Equity Funds
 154990,Tata Asset Management Private Limited,Tata Nifty Metal Index Fund-Direct Plan-IDCW Payout,INF277KA1FJ8,,Open Ended,Index Funds - Equity Funds
 154991,Tata Asset Management Private Limited,Tata Nifty Metal Index Fund-Regular Plan-IDCW Payout,INF277KA1FI0,,Open Ended,Index Funds - Equity Funds
-154992,Kotak Mahindra Asset Management Company Limited.,Kotak Nifty Infrastructure Index Fund - Regular Plan - IDCW,INF174KA1J61,INF174KA1J79,Open Ended,Index Funds - Equity Funds
-154993,Kotak Mahindra Asset Management Company Limited.,Kotak Nifty Infrastructure Index Fund - Direct Plan - Growth,INF174KA1J20,,Open Ended,Index Funds - Equity Funds
-154994,Kotak Mahindra Asset Management Company Limited.,Kotak Nifty Infrastructure Index Fund - Direct Plan - IDCW,INF174KA1J38,INF174KA1J46,Open Ended,Index Funds - Equity Funds
-154995,Kotak Mahindra Asset Management Company Limited.,Kotak Nifty Infrastructure Index Fund - Regular Plan - Growth,INF174KA1J53,,Open Ended,Index Funds - Equity Funds
 155001,DSP Asset Managers Private Limited,DSP Contra Fund - Regular - Growth,INF740KA1A01,,Open Ended,Equity Schemes - Contra Fund
 155002,DSP Asset Managers Private Limited,DSP Contra Fund - Regular - IDCW,INF740KA1A50,INF740KA1A19,Open Ended,Equity Schemes - Contra Fund
 154999,DSP Asset Managers Private Limited,DSP Contra Fund - Direct - Growth,INF740KA1A27,,Open Ended,Equity Schemes - Contra Fund
@@ -36863,8 +36865,6 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 155014,Tata Asset Management Private Limited,Tata Nifty Energy Index Fund Regular Plan IDCW reinvestment,INF277KA1FK6,,Open Ended,Index Funds - Equity Funds
 155015,Tata Asset Management Private Limited,Tata Nifty Energy Index Fund Regular Plan Growth,INF277KA1FM2,,Open Ended,Index Funds - Equity Funds
 155016,Tata Asset Management Private Limited,Tata Nifty Energy Index Fund Direct plan IDCW payout,INF277KA1FP5,,Open Ended,Index Funds - Equity Funds
-155019,Mirae Asset Investment Managers (India) Pvt. Ltd,Mirae Asset MSCI India Capital Markets Select India ETF FOF - Regular Plan - Growth,INF769K01SK1,,Open Ended,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic)
-155020,Mirae Asset Investment Managers (India) Pvt. Ltd,Mirae Asset MSCI India Capital Markets Select India ETF FOF- Direct Plan - Growth,INF769K01SL9,,Open Ended,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic)
 155025,Bandhan AMC Limited,Bandhan Nifty India Defence Index Fund - Regular Plan - Growth,INF194KB1LG1,,Open Ended,Index Funds - Equity Funds
 155026,Bandhan AMC Limited,Bandhan Nifty India Defence Index Fund - Direct Plan - Growth,INF194KB1LH9,,Open Ended,Index Funds - Equity Funds
 155028,Axis Asset Management Co. Ltd.,Axis Nifty MidSmallcap 400 Index Fund,INF846KA1671,,Open Ended,Index Funds - Equity Funds
@@ -36924,3 +36924,7 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 155090,Zerodha CASE Asset Management Private Limited,Zerodha CASE Liquid Fund - Direct Plan - Growth Option,INF0R8F01273,,Open Ended,Income/Debt Oriented Schemes - Liquid Fund
 155091,Bandhan AMC Limited,Bandhan Nifty Capital Markets Index Fund - Direct Plan - Growth,,,Open Ended,Index Funds - Equity Funds
 155092,Bandhan AMC Limited,Bandhan Nifty Capital Markets Index Fund - Regular Plan - Growth,,,Open Ended,Index Funds - Equity Funds
+155093,Kotak Mahindra Asset Management Company Limited.,Kotak Nifty FMCG Index Fund - Regular Plan,INF174KA1K76,,Open Ended,Index Funds - Equity Funds
+155094,Kotak Mahindra Asset Management Company Limited.,Kotak Nifty FMCG Index Fund - Regular Plan - IDCW - Payout & Reinvestment,INF174KA1K84,INF174KA1K92,Open Ended,Index Funds - Equity Funds
+155095,Kotak Mahindra Asset Management Company Limited.,Kotak Nifty FMCG Index Fund - Direct Plan,INF174KA1K43,,Open Ended,Index Funds - Equity Funds
+155096,Kotak Mahindra Asset Management Company Limited.,Kotak Nifty FMCG Index Fund - Direct Plan - IDCW - Payout & Reinvestment,INF174KA1K50,INF174KA1K68,Open Ended,Index Funds - Equity Funds
