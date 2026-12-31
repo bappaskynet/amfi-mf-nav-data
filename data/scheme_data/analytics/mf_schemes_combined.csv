@@ -14448,6 +14448,8 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 154873,Invesco Mutual Fund,Invesco India Silver ETF Fund of Fund,INF205KA1CQ7,,Open Ended Schemes,Fund of Funds Scheme
 154874,Invesco Mutual Fund,Invesco India Silver ETF Fund of Fund,INF205KA1CR5,INF205KA1CS3,Open Ended Schemes,Fund of Funds Scheme
 154875,Edelweiss Mutual Fund,Edelweiss Nifty Energy ETF,INF754K01XZ1,,Open Ended Schemes,Exchange Traded Funds
+154876,Abakkus Mutual Fund,Abakkus Dynamic Asset Allocation Fund,INF2JJD01219,,Open Ended Schemes,Hybrid Schemes - Balanced Advantage Fund/ Dynamic Asset Allocation
+154877,Abakkus Mutual Fund,Abakkus Dynamic Asset Allocation Fund,INF2JJD01227,,Open Ended Schemes,Hybrid Schemes - Balanced Advantage Fund/ Dynamic Asset Allocation
 154878,Kotak Mahindra Mutual Fund,Kotak Fixed Maturity Plan Series 336,INF174KA1H89,,Close Ended Schemes,Income/Debt Oriented Schemes - Fixed Term Plan
 154879,Kotak Mahindra Mutual Fund,Kotak Fixed Maturity Plan Series 336,INF174KA1H97,,Close Ended Schemes,Income/Debt Oriented Schemes - Fixed Term Plan
 154880,Kotak Mahindra Mutual Fund,Kotak Fixed Maturity Plan Series 336,INF174KA1I13,,Close Ended Schemes,Income/Debt Oriented Schemes - Fixed Term Plan
@@ -14576,6 +14578,7 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 155033,Tata Mutual Fund,Tata Fixed Maturity Plan Series 62 Scheme A (85 days),INF277KA1FR1,,Close Ended Schemes,Income/Debt Oriented Schemes - Fixed Term Plan
 155035,Bandhan Mutual Fund,Bandhan Fixed Maturity Plan (FMP) - Series 222 (77 days),INF194KB1LI7,,Close Ended Schemes,Income/Debt Oriented Schemes - Fixed Term Plan
 155036,Bandhan Mutual Fund,Bandhan Fixed Maturity Plan (FMP) - Series 222 (77 days),INF194KB1LJ5,,Close Ended Schemes,Income/Debt Oriented Schemes - Fixed Term Plan
+155037,Mirae Asset Mutual Fund,Mirae Asset Nifty NBFC ETF,INF769K01SM,,Open Ended Schemes,Exchange Traded Funds
 155042,Bandhan Mutual Fund,Bandhan Fixed Maturity Plan (FMP) - Series 222 (77 days),INF194KB1LK3,,Close Ended Schemes,Income/Debt Oriented Schemes - Fixed Term Plan
 155043,Bandhan Mutual Fund,Bandhan Fixed Maturity Plan (FMP) - Series 222 (77 days),INF194KB1LL1,,Close Ended Schemes,Income/Debt Oriented Schemes - Fixed Term Plan
 100027,Standard Chartered Mutual Fund,Grindlays Super Saver Income Fund-GSSIF-Half Yearly Dividend,,,Open Ended Schemes,Income
@@ -36844,8 +36847,6 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 154707,Monarch Networth Asset Management Private Limited,Monarch Overnight Fund - Direct Plan-Daily IDCW,INF2ZSC01044,,Open Ended,Income/Debt Oriented Schemes - Overnight Fund
 154709,Monarch Networth Asset Management Private Limited,Monarch Overnight Fund- Regular Plan- Monthly IDCW,INF2ZSC01077,INF2ZSC01051,Open Ended,Income/Debt Oriented Schemes - Overnight Fund
 154779,Carnelian Investment Managers Private Limited,Carnelian Liquid Fund - Regular Plan - Weekly IDCW Reinvest,INF30CN01087,,Open Ended,Income/Debt Oriented Schemes - Liquid Fund
-154876,Abakkus Investment Managers Private Limited,Abakkus Dynamic Asset Allocation Fund - Direct Plan - Growth,INF2JJD01219,,Open Ended,Hybrid Schemes - Balanced Advantage Fund/ Dynamic Asset Allocation
-154877,Abakkus Investment Managers Private Limited,Abakkus Dynamic Asset Allocation Fund - Regular Plan - Growth,INF2JJD01227,,Open Ended,Hybrid Schemes - Balanced Advantage Fund/ Dynamic Asset Allocation
 154931,Invesco Asset Management (India) Private Limited,Invesco India Financial Services Debt Fund - Direct Plan - Daily IDCW (Reinvestment),INF205KA1DP7,,Open Ended,Income/Debt Oriented Schemes - Sectoral Fund
 154961,Jio BlackRock Asset Management Private Limited,JioBlackRock Life Cycle Fund 2056 - Regular Plan - Growth Option,INF22M001424,,Open Ended,Life Cycle Funds - Life Cycle Fund with Maturity of 30 Years
 154962,Jio BlackRock Asset Management Private Limited,JioBlackRock Life Cycle Fund 2056 - Direct Plan - Growth Option,INF22M001416,,Open Ended,Life Cycle Funds - Life Cycle Fund with Maturity of 30 Years
@@ -36870,7 +36871,6 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 155028,Axis Asset Management Co. Ltd.,Axis Nifty MidSmallcap 400 Index Fund,INF846KA1671,,Open Ended,Index Funds - Equity Funds
 155029,Axis Asset Management Co. Ltd.,Axis Nifty MidSmallcap 400 Index Fund-,INF846KA1663,,Open Ended,Index Funds - Equity Funds
 155034,Edelweiss Asset Management Limited,Edelweiss BSE Midcap 150 Momentum 30 ETF,INF754K01YE4,,Open Ended,Exchange Traded Funds (ETFs) - Equity ETF
-155037,Mirae Asset Investment Managers (India) Pvt. Ltd,Mirae Asset Nifty NBFC ETF,INF769K01SM,,Open Ended,Exchange Traded Funds (ETFs) - Equity ETF
 155038,quant Money Managers Limited,quant Money Market Fund - Growth Option - Direct Plan,INF966L01FZ6,,Open Ended,Income/Debt Oriented Schemes - Money Market Fund
 155039,quant Money Managers Limited,quant Money Market Fund- IDCW Option - Regular Plan,INF966L01GD1,INF966L01GE9,Open Ended,Income/Debt Oriented Schemes - Money Market Fund
 155040,quant Money Managers Limited,quant Money Market Fund - Growth Option - Regular Plan,INF966L01GC3,,Open Ended,Income/Debt Oriented Schemes - Money Market Fund
