@@ -7950,10 +7950,10 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category,NAV,NAV d
 144816,ICICI Prudential Mutual Fund,ICICI Prudential Fixed Maturity Plan - Series 84 - 1101 Days Plan A,INF109KC1KI2,,Close Ended Schemes,Income,12.6371,13-Sep-2021
 144817,ICICI Prudential Mutual Fund,ICICI Prudential Fixed Maturity Plan - Series 84 - 1101 Days Plan A,INF109KC1KD3,,Close Ended Schemes,Income,12.5495,13-Sep-2021
 144819,ICICI Prudential Mutual Fund,ICICI Prudential Fixed Maturity Plan - Series 84 - 1101 Days Plan A,INF109KC1KG6,,Close Ended Schemes,Income,12.6372,13-Sep-2021
-144835,Sundaram Mutual Fund,Sundaram Services Fund,INF903JA1FA2,,Open Ended Schemes,Equity Schemes - Thematic Fund,40.0720,30-Dec-2026
-144836,Sundaram Mutual Fund,Sundaram Services Fund,INF903JA1FB0,INF903JA1FC8,Open Ended Schemes,Equity Schemes - Thematic Fund,23.8660,30-Dec-2026
-144838,Sundaram Mutual Fund,Sundaram Services Fund,INF903JA1EX7,,Open Ended Schemes,Equity Schemes - Thematic Fund,36.4175,30-Dec-2026
-144839,Sundaram Mutual Fund,Sundaram Services Fund,INF903JA1EY5,INF903JA1EZ2,Open Ended Schemes,Equity Schemes - Thematic Fund,21.6484,30-Dec-2026
+144835,Sundaram Mutual Fund,Sundaram Services Fund,INF903JA1FA2,,Open Ended Schemes,Equity Schemes - Thematic Fund,40.4104,31-Dec-2026
+144836,Sundaram Mutual Fund,Sundaram Services Fund,INF903JA1FB0,INF903JA1FC8,Open Ended Schemes,Equity Schemes - Thematic Fund,24.0675,31-Dec-2026
+144838,Sundaram Mutual Fund,Sundaram Services Fund,INF903JA1EX7,,Open Ended Schemes,Equity Schemes - Thematic Fund,36.7240,31-Dec-2026
+144839,Sundaram Mutual Fund,Sundaram Services Fund,INF903JA1EY5,INF903JA1EZ2,Open Ended Schemes,Equity Schemes - Thematic Fund,21.8306,31-Dec-2026
 144848,Kotak Mahindra Mutual Fund,Kotak FMP Series 243,INF174KA1541,,Close Ended Schemes,Income,13.30003554,11-Apr-2022
 144849,Kotak Mahindra Mutual Fund,Kotak FMP Series 243,INF174KA1558,,Close Ended Schemes,Income,13.30003773,11-Apr-2022
 144850,Kotak Mahindra Mutual Fund,Kotak FMP Series 243,INF174KA1566,,Close Ended Schemes,Income,13.43717344,11-Apr-2022
@@ -13782,10 +13782,10 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category,NAV,NAV d
 154120,Mahindra Manulife Mutual Fund,Mahindra Manulife Innovation Opportunities Fund,INF174V01CX8,,Open Ended Schemes,Equity Schemes - Thematic Fund,11.1183,31-Dec-2026
 154121,Mahindra Manulife Mutual Fund,Mahindra Manulife Innovation Opportunities Fund,INF174V01DA4,,Open Ended Schemes,Equity Schemes - Thematic Fund,11.2946,31-Dec-2026
 154122,Mahindra Manulife Mutual Fund,Mahindra Manulife Innovation Opportunities Fund,INF174V01DC0,INF174V01DB2,Open Ended Schemes,Equity Schemes - Thematic Fund,11.2946,31-Dec-2026
-154123,Sundaram Mutual Fund,Sundaram Income Plus Arbitrage Active FoF,INF903JA1LZ7,,Open Ended Schemes,Fund of Funds Scheme,10.5657,30-Dec-2026
-154124,Sundaram Mutual Fund,Sundaram Income Plus Arbitrage Active FoF,INF903JA1MA8,INF903JA1MB6,Open Ended Schemes,Fund of Funds Scheme,10.5657,30-Dec-2026
-154125,Sundaram Mutual Fund,Sundaram Income Plus Arbitrage Active FoF,INF903JA1MD2,INF903JA1ME0,Open Ended Schemes,Fund of Funds Scheme,10.5380,30-Dec-2026
-154127,Sundaram Mutual Fund,Sundaram Income Plus Arbitrage Active FoF,INF903JA1MC4,,Open Ended Schemes,Fund of Funds Scheme,10.5380,30-Dec-2026
+154123,Sundaram Mutual Fund,Sundaram Income Plus Arbitrage Active FoF,INF903JA1LZ7,,Open Ended Schemes,Fund of Funds Scheme,10.5689,31-Dec-2026
+154124,Sundaram Mutual Fund,Sundaram Income Plus Arbitrage Active FoF,INF903JA1MA8,INF903JA1MB6,Open Ended Schemes,Fund of Funds Scheme,10.5689,31-Dec-2026
+154125,Sundaram Mutual Fund,Sundaram Income Plus Arbitrage Active FoF,INF903JA1MD2,INF903JA1ME0,Open Ended Schemes,Fund of Funds Scheme,10.5411,31-Dec-2026
+154127,Sundaram Mutual Fund,Sundaram Income Plus Arbitrage Active FoF,INF903JA1MC4,,Open Ended Schemes,Fund of Funds Scheme,10.5411,31-Dec-2026
 154129,Bandhan Mutual Fund,Bandhan Gold ETF FOF,INF194KB1KL3,,Open Ended Schemes,Other Scheme - FoF Domestic,8.0526,31-Dec-2026
 154130,Bandhan Mutual Fund,Bandhan Gold ETF FOF,INF194KB1KK5,,Open Ended Schemes,Other Scheme - FoF Domestic,8.0169,31-Dec-2026
 154131,The Wealth Company Mutual Fund,The Wealth Company Gold ETF FOF,INF2F0001412,,Open Ended Schemes,Other Scheme - FoF Domestic,7.84,31-Dec-2026
