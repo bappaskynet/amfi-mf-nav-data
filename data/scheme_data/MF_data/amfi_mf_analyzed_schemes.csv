@@ -28748,10 +28748,10 @@ SchemeCode,AMC,SchemeName,ISIN,SchemeType,Category,SubCategory,PlanType,PlanOpti
 144899,Nippon India Mutual Fund,Nippon India Fixed Horizon Fund XXXIX- Series 4,INF204KB1I81,Close Ended,Income,Income,Other,Other,
 144900,Nippon India Mutual Fund,Nippon India Fixed Horizon Fund XXXIX- Series 4,INF204KB1I65,Close Ended,Income,Income,Other,Other,
 144901,Nippon India Mutual Fund,Nippon India Fixed Horizon Fund XXXIX- Series 4,INF204KB1I73,Close Ended,Income,Income,Other,Other,
-144902,Shriram Mutual Fund,Shriram Flexi Cap Fund,INF680P01075,Open Ended,Equity,Flexi Cap Fund,Other,Other,
-144903,Shriram Mutual Fund,Shriram Flexi Cap Fund,INF680P01083,Open Ended,Equity,Flexi Cap Fund,Other,Other,
-144905,Shriram Mutual Fund,Shriram Flexi Cap Fund,INF680P01109,Open Ended,Equity,Flexi Cap Fund,Other,Other,
-144906,Shriram Mutual Fund,Shriram Flexi Cap Fund,INF680P01117,Open Ended,Equity,Flexi Cap Fund,Other,Other,
+144902,Shriram Mutual Fund,Shriram Flexi Cap Fund,INF680P01075,Open Ended,Equitys,Flexi Cap Fund,Other,Other,
+144903,Shriram Mutual Fund,Shriram Flexi Cap Fund,INF680P01083,Open Ended,Equitys,Flexi Cap Fund,Other,Other,
+144905,Shriram Mutual Fund,Shriram Flexi Cap Fund,INF680P01109,Open Ended,Equitys,Flexi Cap Fund,Other,Other,
+144906,Shriram Mutual Fund,Shriram Flexi Cap Fund,INF680P01117,Open Ended,Equitys,Flexi Cap Fund,Other,Other,
 144908,Nippon India Mutual Fund,Nippon India Fixed Horizon Fund XXXIX- Series 5,INF204KB1J07,Close Ended,Income,Income,Other,Other,
 144909,Nippon India Mutual Fund,Nippon India Fixed Horizon Fund XXXIX- Series 5,INF204KB1J15,Close Ended,Income,Income,Other,Other,
 144910,Nippon India Mutual Fund,Nippon India Fixed Horizon Fund XXXIX- Series 5,INF204KB1J23,Close Ended,Income,Income,Other,Other,
@@ -29405,10 +29405,10 @@ SchemeCode,AMC,SchemeName,ISIN,SchemeType,Category,SubCategory,PlanType,PlanOpti
 145816,ICICI Prudential Asset Management Company Limited,ICICI Prudential Fixed Maturity Plan - Series 84 - 1225 Days Plan T - Half Yearly Dividend Option,,Close Ended,Income,Income,Other,IDCW,Annual
 145817,ICICI Prudential Asset Management Company Limited,ICICI Prudential Fixed Maturity Plan - Series 84 - 1225 Days Plan T - Direct Plan Half Yearly Dividend Option,,Close Ended,Income,Income,Direct,IDCW,Annual
 145818,ICICI Prudential Asset Management Company Limited,ICICI Prudential Fixed Maturity Plan - Series 84 - 1225 Days Plan T - Cumulative Option,,Close Ended,Income,Income,Other,Other,
-145819,Shriram Mutual Fund,Shriram ELSS Tax Saver Fund,INF680P01158,Open Ended,Equity,ELSS,Other,Other,
-145820,Shriram Mutual Fund,Shriram ELSS Tax Saver Fund,INF680P01133,Open Ended,Equity,ELSS,Other,Other,
-145821,Shriram Mutual Fund,Shriram ELSS Tax Saver Fund,INF680P01141,Open Ended,Equity,ELSS,Other,Other,
-145822,Shriram Mutual Fund,Shriram ELSS Tax Saver Fund,INF680P01166,Open Ended,Equity,ELSS,Other,Other,
+145819,Shriram Mutual Fund,Shriram ELSS Tax Saver Fund,INF680P01158,Open Ended,Equitys,ELSS- Tax Saver Fund,Other,Other,
+145820,Shriram Mutual Fund,Shriram ELSS Tax Saver Fund,INF680P01133,Open Ended,Equitys,ELSS- Tax Saver Fund,Other,Other,
+145821,Shriram Mutual Fund,Shriram ELSS Tax Saver Fund,INF680P01141,Open Ended,Equitys,ELSS- Tax Saver Fund,Other,Other,
+145822,Shriram Mutual Fund,Shriram ELSS Tax Saver Fund,INF680P01166,Open Ended,Equitys,ELSS- Tax Saver Fund,Other,Other,
 145823,Nippon India Mutual Fund,Nippon India Overnight Fund,,Open Ended,Debt,Overnight Fund,Other,Other,
 145824,Nippon India Mutual Fund,Nippon India Overnight Fund,INF204KB1R64,Open Ended,Debt,Overnight Fund,Other,Other,
 145825,Nippon India Mutual Fund,Nippon India Overnight Fund,INF204KB1R80,Open Ended,Debt,Overnight Fund,Other,Other,
@@ -33764,10 +33764,6 @@ SchemeCode,AMC,SchemeName,ISIN,SchemeType,Category,SubCategory,PlanType,PlanOpti
 151610,NJ Mutual Fund,NJ ELSS Tax Saver Fund,INF0J8L01107,Open Ended,Equitys,ELSS- Tax Saver Fund,Other,Other,
 151611,NJ Mutual Fund,NJ ELSS Tax Saver Fund,INF0J8L01115,Open Ended,Equitys,ELSS- Tax Saver Fund,Other,Other,
 151612,NJ Mutual Fund,NJ ELSS Tax Saver Fund,INF0J8L01123,Open Ended,Equitys,ELSS- Tax Saver Fund,Other,Other,
-151617,Trust Mutual Fund,TRUSTMF FIXED MATURITY PLAN -SERIES II (1196 DAYS),INF0GCD01636,Close Ended,Income,Income,Other,Other,
-151618,Trust Mutual Fund,TRUSTMF FIXED MATURITY PLAN -SERIES II (1196 DAYS),INF0GCD01644,Close Ended,Income,Income,Other,Other,
-151619,Trust Asset Management Private Limited,TRUSTMF FIXED MATURITY PLAN -SERIES II (1196 DAYS)-DIRECT PLAN -IDCW PAYOUT,INF0GCD01669,Close Ended,Income,Income,Direct,IDCW,
-151620,Trust Mutual Fund,TRUSTMF FIXED MATURITY PLAN -SERIES II (1196 DAYS),INF0GCD01651,Close Ended,Income,Income,Other,Other,
 151625,Axis Mutual Fund,Axis Fixed Term Plan - Series 114 (83 Days) - Direct Plan - Growth,,Close Ended,Income,Income,Direct,Growth,
 151626,Axis Mutual Fund,Axis Fixed Term Plan - Series 114 (83 Days) - Regular Plan - Quarterly IDCW,,Close Ended,Income,Income,Regular,IDCW,Quarterly
 151627,Axis Mutual Fund,Axis Fixed Term Plan - Series 114 (83 Days) - Regular Plan - Growth,,Close Ended,Income,Income,Regular,Growth,
@@ -35042,8 +35038,8 @@ SchemeCode,AMC,SchemeName,ISIN,SchemeType,Category,SubCategory,PlanType,PlanOpti
 153073,Bajaj Finserv Mutual Fund,Bajaj Finserv Consumption Fund,INF0QA701920,Open Ended,Equitys,Thematic Fund,Other,Other,
 153074,Bajaj Finserv Mutual Fund,Bajaj Finserv Consumption Fund,INF0QA701953,Open Ended,Equitys,Thematic Fund,Other,Other,
 153075,Bajaj Finserv Mutual Fund,Bajaj Finserv Consumption Fund,INF0QA701946,Open Ended,Equitys,Thematic Fund,Other,Other,
-153076,Shriram Mutual Fund,Shriram Multi Sector Rotation Fund,INF680P01455,Open Ended,Equity,Sectoral/ Thematic,Other,Other,
-153077,Shriram Mutual Fund,Shriram Multi Sector Rotation Fund,INF680P01463,Open Ended,Equity,Sectoral/ Thematic,Other,Other,
+153076,Shriram Mutual Fund,Shriram Multi Sector Rotation Fund,INF680P01455,Open Ended,Equitys,Thematic Fund,Other,Other,
+153077,Shriram Mutual Fund,Shriram Multi Sector Rotation Fund,INF680P01463,Open Ended,Equitys,Thematic Fund,Other,Other,
 153078,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life BSE India Infrastructure Index Fund,INF209KC1340,Open Ended,Index Funds,Equity Funds,Other,Other,
 153079,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life BSE India Infrastructure Index Fund,INF209KC1365,Open Ended,Index Funds,Equity Funds,Other,Other,
 153080,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life BSE India Infrastructure Index Fund,INF209KC1357,Open Ended,Index Funds,Equity Funds,Other,Other,
@@ -36900,7 +36896,7 @@ SchemeCode,AMC,SchemeName,ISIN,SchemeType,Category,SubCategory,PlanType,PlanOpti
 155066,SBI Funds Management Limited,SBI MSCI India ETF FOF - Direct Plan - IDCW,INF200KB1CV1,Open Ended,Fund of Funds (Domestic),Fund of Funds (Domestic),Direct,IDCW,
 155067,SBI Funds Management Limited,SBI MSCI India ETF FOF - Regular Plan - Growth,INF200KB1CR9,Open Ended,Fund of Funds (Domestic),Fund of Funds (Domestic),Regular,Growth,
 155068,SBI Funds Management Limited,SBI MSCI India ETF FOF - Regular Plan - IDCW,INF200KB1CS7,Open Ended,Fund of Funds (Domestic),Fund of Funds (Domestic),Regular,IDCW,
-155069,JM Financial Asset Management Limited,JM Banking and Financial Services Fund,INF192K01NW2,Open Ended,Equitys,Sectoral Fund,Other,Other,
+155069,JM Financial Asset Management Limited,JM Banking and Financial Services Fund (Direct)- Growth,INF192K01NW2,Open Ended,Equitys,Sectoral Fund,Direct,Growth,
 155070,Mahindra Manulife Investment Management Pvt Ltd,Mahindra Manulife Money Market Fund - Regular Daily IDCW,INF174V01DF3,Open Ended,Income/Debt Orienteds,Money Market Fund,Regular,IDCW,Daily
 155071,Mahindra Manulife Investment Management Pvt Ltd,Mahindra Manulife Money Market Fund - Direct Growth,INF174V01DG1,Open Ended,Income/Debt Orienteds,Money Market Fund,Direct,Growth,
 155072,Mahindra Manulife Investment Management Pvt Ltd,Mahindra Manulife Money Market Fund Direct Daily IDCW,INF174V01DI7,Open Ended,Income/Debt Orienteds,Money Market Fund,Direct,IDCW,Daily
@@ -36918,9 +36914,9 @@ SchemeCode,AMC,SchemeName,ISIN,SchemeType,Category,SubCategory,PlanType,PlanOpti
 155084,Mahindra Manulife Investment Management Pvt Ltd,Mahindra Manulife Money Market Fund - Direct Weekly IDCW,INF174V01DL1,Open Ended,Income/Debt Orienteds,Money Market Fund,Direct,IDCW,Weekly
 155085,Mahindra Manulife Investment Management Pvt Ltd,Mahindra Manulife Money Market Fund - Regular Weekly IDCW,INF174V01DJ5,Open Ended,Income/Debt Orienteds,Money Market Fund,Regular,IDCW,Weekly
 155086,Mahindra Manulife Investment Management Pvt Ltd,Mahindra Manulife Money Market Fund - Direct Fortnightly IDCW,INF174V01DM9,Open Ended,Income/Debt Orienteds,Money Market Fund,Direct,IDCW,Fortnightly
-155087,JM Financial Asset Management Limited,JM Banking and Financial Services Fund - Regular,INF192K01NZ5,Open Ended,Equitys,Sectoral Fund,Regular,Other,
-155088,JM Financial Asset Management Limited,JM Banking and Financial Services Fund - IDCW,INF192K01NY8,Open Ended,Equitys,Sectoral Fund,Other,IDCW,
-155089,JM Financial Asset Management Limited,JM Banking and Financial Services Fund - Regular IDCW,INF192K01OB4,Open Ended,Equitys,Sectoral Fund,Regular,IDCW,
+155087,JM Financial Asset Management Limited,JM Banking and Financial Services Fund (Regular) - Growth,INF192K01NZ5,Open Ended,Equitys,Sectoral Fund,Regular,Growth,
+155088,JM Financial Asset Management Limited,JM Banking and Financial Services Fund (Direct) - IDCW,INF192K01NY8,Open Ended,Equitys,Sectoral Fund,Direct,IDCW,
+155089,JM Financial Asset Management Limited,JM Banking and Financial Services Fund (Regular) - IDCW,INF192K01OB4,Open Ended,Equitys,Sectoral Fund,Regular,IDCW,
 155090,Zerodha CASE Asset Management Private Limited,Zerodha CASE Liquid Fund - Direct Plan - Growth Option,INF0R8F01273,Open Ended,Income/Debt Orienteds,Liquid Fund,Direct,Growth,
 155091,Bandhan AMC Limited,Bandhan Nifty Capital Markets Index Fund - Direct Plan - Growth,,Open Ended,Index Funds,Equity Funds,Direct,Growth,
 155092,Bandhan AMC Limited,Bandhan Nifty Capital Markets Index Fund - Regular Plan - Growth,,Open Ended,Index Funds,Equity Funds,Regular,Growth,
