@@ -5687,16 +5687,12 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 138525,PGIM India Mutual Fund,PGIM India Global Equity Opportunities Fund of Fund,INF223J01AV6,,Open Ended Schemes,Other Scheme - FoF Overseas
 138527,PGIM India Mutual Fund,PGIM India Global Equity Opportunities Fund of Fund,INF223J01NG0,,Open Ended Schemes,Other Scheme - FoF Overseas
 138528,PGIM India Mutual Fund,PGIM India Global Equity Opportunities Fund of Fund,INF223J01NF2,,Open Ended Schemes,Other Scheme - FoF Overseas
-138875,PGIM India Mutual Fund,PGIM India Arbitrage Fund,INF223J013N7,,Open Ended Schemes,Hybrid Scheme - Arbitrage Fund
-138876,PGIM India Mutual Fund,PGIM India Arbitrage Fund,INF223J019N4,,Open Ended Schemes,Hybrid Scheme - Arbitrage Fund
-138877,PGIM India Mutual Fund,PGIM India Arbitrage Fund,INF223J019M6,INF223J014N5,Open Ended Schemes,Hybrid Scheme - Arbitrage Fund
-138878,PGIM India Mutual Fund,PGIM India Arbitrage Fund,INF223J011N1,INF223J016N0,Open Ended Schemes,Hybrid Scheme - Arbitrage Fund
-138879,PGIM India Mutual Fund,PGIM India Arbitrage Fund,INF223J010N3,INF223J015N2,Open Ended Schemes,Hybrid Scheme - Arbitrage Fund
-138880,PGIM India Mutual Fund,PGIM India Arbitrage Fund,INF223J012N9,,Open Ended Schemes,Hybrid Scheme - Arbitrage Fund
-138883,PGIM India Mutual Fund,PGIM India Arbitrage Fund,INF223J011M3,INF223J015M4,Open Ended Schemes,Hybrid Scheme - Arbitrage Fund
-138884,PGIM India Mutual Fund,PGIM India Arbitrage Fund,INF223J010M5,INF223J014M7,Open Ended Schemes,Hybrid Scheme - Arbitrage Fund
-138885,PGIM India Mutual Fund,PGIM India Arbitrage Fund,INF223J012M1,INF223J016M2,Open Ended Schemes,Hybrid Scheme - Arbitrage Fund
-138887,PGIM India Mutual Fund,PGIM India Arbitrage Fund,INF223J019L8,INF223J013M9,Open Ended Schemes,Hybrid Scheme - Arbitrage Fund
+138875,PGIM India Mutual Fund,PGIM India Arbitrage Fund,INF223J013N7,,Open Ended Schemes,Hybrid Schemes - Arbitrage Fund
+138876,PGIM India Mutual Fund,PGIM India Arbitrage Fund,INF223J019N4,,Open Ended Schemes,Hybrid Schemes - Arbitrage Fund
+138877,PGIM India Mutual Fund,PGIM India Arbitrage Fund,INF223J019M6,INF223J014N5,Open Ended Schemes,Hybrid Schemes - Arbitrage Fund
+138878,PGIM India Mutual Fund,PGIM India Arbitrage Fund,INF223J011N1,INF223J016N0,Open Ended Schemes,Hybrid Schemes - Arbitrage Fund
+138883,PGIM India Mutual Fund,PGIM India Arbitrage Fund,INF223J011M3,INF223J015M4,Open Ended Schemes,Hybrid Schemes - Arbitrage Fund
+138887,PGIM India Mutual Fund,PGIM India Arbitrage Fund,INF223J019L8,INF223J013M9,Open Ended Schemes,Hybrid Schemes - Arbitrage Fund
 139078,Kotak Mahindra Mutual Fund,KOTAK FMP SERIES 191,INF174K018E1,,Close Ended Schemes,Income
 139079,Kotak Mahindra Mutual Fund,KOTAK FMP SERIES 191,INF174K017E3,,Close Ended Schemes,Income
 139080,Kotak Mahindra Mutual Fund,KOTAK FMP SERIES 191,INF174K016E5,,Close Ended Schemes,Income
@@ -5969,10 +5965,10 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 139986,UTI Mutual Fund,UTI - Capital Protection Oriented Scheme - Series VIII-III (1281 Days),INF789FC1EC2,,Close Ended Schemes,Income
 139987,UTI Mutual Fund,UTI - Capital Protection Oriented Scheme - Series VIII-III (1281 Days),INF789FC1EB4,,Close Ended Schemes,Income
 139988,UTI Mutual Fund,UTI - Capital Protection Oriented Scheme - Series VIII-III (1281 Days),INF789FC1DZ5,,Close Ended Schemes,Income
-139989,Sundaram Mutual Fund,SUNDARAM LONG TERM MICRO CAP TAX ADVANTAGE FUND SERIES IV,INF903JA1534,,Close Ended Schemes,ELSS
-139990,Sundaram Mutual Fund,SUNDARAM LONG TERM MICRO CAP TAX ADVANTAGE FUND SERIES IV,INF903JA1526,,Close Ended Schemes,ELSS
-139991,Sundaram Mutual Fund,SUNDARAM LONG TERM MICRO CAP TAX ADVANTAGE FUND SERIES IV,INF903JA1518,,Close Ended Schemes,ELSS
-139992,Sundaram Mutual Fund,SUNDARAM LONG TERM MICRO CAP TAX ADVANTAGE FUND SERIES IV,INF903JA1500,,Close Ended Schemes,ELSS
+139989,Sundaram Mutual Fund,SUNDARAM LONG TERM MICRO CAP TAX ADVANTAGE FUND SERIES IV,INF903JA1534,,Close Ended Schemes,Growth/Equity Oriented Schemes - ELSS
+139990,Sundaram Mutual Fund,SUNDARAM LONG TERM MICRO CAP TAX ADVANTAGE FUND SERIES IV,INF903JA1526,,Close Ended Schemes,Growth/Equity Oriented Schemes - ELSS
+139991,Sundaram Mutual Fund,SUNDARAM LONG TERM MICRO CAP TAX ADVANTAGE FUND SERIES IV,INF903JA1518,,Close Ended Schemes,Growth/Equity Oriented Schemes - ELSS
+139992,Sundaram Mutual Fund,SUNDARAM LONG TERM MICRO CAP TAX ADVANTAGE FUND SERIES IV,INF903JA1500,,Close Ended Schemes,Growth/Equity Oriented Schemes - ELSS
 139993,ICICI Prudential Mutual Fund,ICICI Prudential Multiple Yield Fund - Series 11 - Plan C - 1387 Days,INF109KB1G35,,Close Ended Schemes,Income
 139994,ICICI Prudential Mutual Fund,ICICI Prudential Multiple Yield Fund - Series 11 - Plan C - 1387 Days,INF109KB1G43,,Close Ended Schemes,Income
 139995,ICICI Prudential Mutual Fund,ICICI Prudential Multiple Yield Fund - Series 11 - Plan C - 1387 Days,INF109KB1G27,,Close Ended Schemes,Income
@@ -6435,10 +6431,10 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 141117,UTI Mutual Fund,UTI - FTIF Series XXVI-Plan-VIII (1154 Days),INF789FC1MS1,,Close Ended Schemes,Income
 141119,UTI Mutual Fund,UTI - FTIF Series XXVI-Plan-VIII (1154 Days),INF789FC1ML6,,Close Ended Schemes,Income
 141120,UTI Mutual Fund,UTI - FTIF Series XXVI-Plan-VIII (1154 Days),INF789FC1MO0,,Close Ended Schemes,Income
-141139,Sundaram Mutual Fund,SUNDARAM LONG TERM MICRO CAP TAX ADVANTAGE SERIES V,INF903JA1930,,Close Ended Schemes,ELSS
-141140,Sundaram Mutual Fund,SUNDARAM LONG TERM MICRO CAP TAX ADVANTAGE SERIES V,INF903JA1948,,Close Ended Schemes,ELSS
-141141,Sundaram Mutual Fund,SUNDARAM LONG TERM MICRO CAP TAX ADVANTAGE SERIES V,INF903JA1955,,Close Ended Schemes,ELSS
-141142,Sundaram Mutual Fund,SUNDARAM LONG TERM MICRO CAP TAX ADVANTAGE SERIES V,INF903JA1963,,Close Ended Schemes,ELSS
+141139,Sundaram Mutual Fund,SUNDARAM LONG TERM MICRO CAP TAX ADVANTAGE FUND SERIES V,INF903JA1930,,Close Ended Schemes,Growth/Equity Oriented Schemes - ELSS
+141140,Sundaram Mutual Fund,SUNDARAM LONG TERM MICRO CAP TAX ADVANTAGE FUND SERIES V,INF903JA1948,,Close Ended Schemes,Growth/Equity Oriented Schemes - ELSS
+141141,Sundaram Mutual Fund,SUNDARAM LONG TERM MICRO CAP TAX ADVANTAGE FUND SERIES V,INF903JA1955,,Close Ended Schemes,Growth/Equity Oriented Schemes - ELSS
+141142,Sundaram Mutual Fund,SUNDARAM LONG TERM MICRO CAP TAX ADVANTAGE FUND SERIES V,INF903JA1963,,Close Ended Schemes,Growth/Equity Oriented Schemes - ELSS
 141151,Nippon India Mutual Fund,Nippon India Fixed Horizon Fund XXXIII- Series 8,INF204KB1JQ2,,Close Ended Schemes,Income
 141152,Nippon India Mutual Fund,Nippon India Fixed Horizon Fund XXXIII- Series 8,INF204KB1JR0,,Close Ended Schemes,Income
 141153,Nippon India Mutual Fund,Nippon India Fixed Horizon Fund XXXIII- Series 8,INF204KB1JT6,,Close Ended Schemes,Income
@@ -6660,10 +6656,10 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 141553,Nippon India Mutual Fund,Nippon India Fixed Horizon Fund XXXIV- Series 7,INF204KB1PO4,,Close Ended Schemes,Income
 141558,ICICI Prudential Mutual Fund,ICICI Prudential Value Fund - Series 14,INF109KB16J6,,Close Ended Schemes,Growth
 141559,ICICI Prudential Mutual Fund,ICICI Prudential Value Fund - Series 14,INF109KB18J2,,Close Ended Schemes,Growth
-141564,Sundaram Mutual Fund,SUNDARAM LONG TERM MICRO CAP TAX ADVANTAGE FUND SERIES VI,INF903JA1AZ0,,Close Ended Schemes,ELSS
-141565,Sundaram Mutual Fund,SUNDARAM LONG TERM MICRO CAP TAX ADVANTAGE FUND SERIES VI,INF903JA1AX5,,Close Ended Schemes,ELSS
-141566,Sundaram Mutual Fund,SUNDARAM LONG TERM MICRO CAP TAX ADVANTAGE FUND SERIES VI,INF903JA1AY3,,Close Ended Schemes,ELSS
-141567,Sundaram Mutual Fund,SUNDARAM LONG TERM MICRO CAP TAX ADVANTAGE FUND SERIES VI,INF903JA1BA1,,Close Ended Schemes,ELSS
+141564,Sundaram Mutual Fund,SUNDARAM LONG TERM MICRO CAP TAX ADVANTAGE FUND SERIES VI,INF903JA1AZ0,,Close Ended Schemes,Growth/Equity Oriented Schemes - ELSS
+141565,Sundaram Mutual Fund,SUNDARAM LONG TERM MICRO CAP TAX ADVANTAGE FUND SERIES VI,INF903JA1AX5,,Close Ended Schemes,Growth/Equity Oriented Schemes - ELSS
+141566,Sundaram Mutual Fund,SUNDARAM LONG TERM MICRO CAP TAX ADVANTAGE FUND SERIES VI,INF903JA1AY3,,Close Ended Schemes,Growth/Equity Oriented Schemes - ELSS
+141567,Sundaram Mutual Fund,SUNDARAM LONG TERM MICRO CAP TAX ADVANTAGE FUND SERIES VI,INF903JA1BA1,,Close Ended Schemes,Growth/Equity Oriented Schemes - ELSS
 141569,UTI Mutual Fund,UTI - FTIF - Series XXVII - Plan III (1096 Days),INF789FC1M83,,Close Ended Schemes,Income
 141570,UTI Mutual Fund,UTI - FTIF - Series XXVII - Plan III (1096 Days),INF789FC1M91,,Close Ended Schemes,Income
 141571,UTI Mutual Fund,UTI - FTIF - Series XXVII - Plan III (1096 Days),INF789FC1N41,,Close Ended Schemes,Income
@@ -6993,10 +6989,10 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 142148,Nippon India Mutual Fund,Nippon India Capital Builder Fund IV- Series D,INF204KB1TH0,,Close Ended Schemes,Growth
 142149,Nippon India Mutual Fund,Nippon India Capital Builder Fund IV- Series D,INF204KB1TI8,,Close Ended Schemes,Growth
 142150,Nippon India Mutual Fund,Nippon India Capital Builder Fund IV- Series D,INF204KB1TJ6,,Close Ended Schemes,Growth
-142151,Sundaram Mutual Fund,Sundaram Long Term Tax Advantage Fund Series III,INF903JA1BR5,,Close Ended Schemes,ELSS
-142152,Sundaram Mutual Fund,Sundaram Long Term Tax Advantage Fund Series III,INF903JA1BS3,,Close Ended Schemes,ELSS
-142153,Sundaram Mutual Fund,Sundaram Long Term Tax Advantage Fund Series III,INF903JA1BT1,,Close Ended Schemes,ELSS
-142154,Sundaram Mutual Fund,Sundaram Long Term Tax Advantage Fund Series III,INF903JA1BU9,,Close Ended Schemes,ELSS
+142151,Sundaram Mutual Fund,Sundaram Long Term Tax Advantage Fund Series III,INF903JA1BR5,,Close Ended Schemes,Growth/Equity Oriented Schemes - ELSS
+142152,Sundaram Mutual Fund,Sundaram Long Term Tax Advantage Fund Series III,INF903JA1BS3,,Close Ended Schemes,Growth/Equity Oriented Schemes - ELSS
+142153,Sundaram Mutual Fund,Sundaram Long Term Tax Advantage Fund Series III,INF903JA1BT1,,Close Ended Schemes,Growth/Equity Oriented Schemes - ELSS
+142154,Sundaram Mutual Fund,Sundaram Long Term Tax Advantage Fund Series III,INF903JA1BU9,,Close Ended Schemes,Growth/Equity Oriented Schemes - ELSS
 142155,ICICI Prudential Mutual Fund,ICICI Prudential Fixed Maturity Plan - Series 82 - 1217 Days Plan C,INF109KC1119,,Close Ended Schemes,Income
 142156,ICICI Prudential Mutual Fund,ICICI Prudential Fixed Maturity Plan - Series 82 - 1217 Days Plan C,INF109KC1143,,Close Ended Schemes,Income
 142158,ICICI Prudential Mutual Fund,ICICI Prudential Fixed Maturity Plan - Series 82 - 1217 Days Plan C,INF109KC1127,,Close Ended Schemes,Income
@@ -7127,7 +7123,6 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 142418,Kotak Mahindra Mutual Fund,Kotak India Growth Fund Series 4,INF174KA1GF8,,Close Ended Schemes,Growth
 142421,PGIM India Mutual Fund,PGIM India Aggressive Hybrid Equity Fund,INF663L01ZA0,INF663L01ZB8,Open Ended Schemes,Hybrid Scheme - Aggressive Hybrid Fund
 142422,PGIM India Mutual Fund,PGIM India Aggressive Hybrid Equity Fund,INF663L01ZC6,INF663L01ZD4,Open Ended Schemes,Hybrid Scheme - Aggressive Hybrid Fund
-142424,PGIM India Mutual Fund,PGIM India Arbitrage Fund,INF663L01YU1,INF663L01YV9,Open Ended Schemes,Hybrid Scheme - Arbitrage Fund
 142426,PGIM India Mutual Fund,PGIM India Equity Savings Fund,INF663L01YO4,INF663L01YP1,Open Ended Schemes,Hybrid Scheme - Equity Savings
 142427,PGIM India Mutual Fund,PGIM India Equity Savings Fund,INF663L01YM8,INF663L01YN6,Open Ended Schemes,Hybrid Scheme - Equity Savings
 142428,PGIM India Mutual Fund,PGIM India Equity Savings Fund,INF663L01YQ9,INF663L01YR7,Open Ended Schemes,Hybrid Scheme - Equity Savings
@@ -7314,10 +7309,10 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 143059,Kotak Mahindra Mutual Fund,Kotak FMP Series 224,INF174K013W4,,Close Ended Schemes,Income
 143060,Kotak Mahindra Mutual Fund,Kotak FMP Series 224,INF174K014W2,,Close Ended Schemes,Income
 143061,Kotak Mahindra Mutual Fund,Kotak FMP Series 224,INF174K015W9,,Close Ended Schemes,Income
-143077,Sundaram Mutual Fund,Sundaram Long Term Tax Advantage Fund Series IV,INF903JA1CX1,,Close Ended Schemes,ELSS
-143078,Sundaram Mutual Fund,Sundaram Long Term Tax Advantage Fund Series IV,INF903JA1CY9,,Close Ended Schemes,ELSS
-143079,Sundaram Mutual Fund,Sundaram Long Term Tax Advantage Fund Series IV,INF903JA1CZ6,,Close Ended Schemes,ELSS
-143080,Sundaram Mutual Fund,Sundaram Long Term Tax Advantage Fund Series IV,INF903JA1DA7,,Close Ended Schemes,ELSS
+143077,Sundaram Mutual Fund,Sundaram Long Term Tax Advantage Fund Series IV,INF903JA1CX1,,Close Ended Schemes,Growth/Equity Oriented Schemes - ELSS
+143078,Sundaram Mutual Fund,Sundaram Long Term Tax Advantage Fund Series IV,INF903JA1CY9,,Close Ended Schemes,Growth/Equity Oriented Schemes - ELSS
+143079,Sundaram Mutual Fund,Sundaram Long Term Tax Advantage Fund Series IV,INF903JA1CZ6,,Close Ended Schemes,Growth/Equity Oriented Schemes - ELSS
+143080,Sundaram Mutual Fund,Sundaram Long Term Tax Advantage Fund Series IV,INF903JA1DA7,,Close Ended Schemes,Growth/Equity Oriented Schemes - ELSS
 143081,Nippon India Mutual Fund,Nippon India Fixed Horizon Fund XXXVII- Series 1,INF204KB1WA9,,Close Ended Schemes,Income
 143082,Nippon India Mutual Fund,Nippon India Fixed Horizon Fund XXXVII- Series 1,INF204KB1WC5,,Close Ended Schemes,Income
 143083,Nippon India Mutual Fund,Nippon India Fixed Horizon Fund XXXVII- Series 1,INF204KB1WB7,,Close Ended Schemes,Income
@@ -9402,18 +9397,18 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 147929,Axis Mutual Fund,Axis ESG Integration Strategy Fund,INF846K01W56,,Open Ended Schemes,Equity Scheme - Sectoral/ Thematic
 147930,Axis Mutual Fund,Axis ESG Integration Strategy Fund,INF846K01W64,INF846K01W72,Open Ended Schemes,Equity Scheme - Sectoral/ Thematic
 147931,Axis Mutual Fund,Axis ESG Integration Strategy Fund,INF846K01W31,INF846K01W49,Open Ended Schemes,Equity Scheme - Sectoral/ Thematic
-147936,Bank of India Mutual Fund,BANK OF INDIA OVERNIGHT FUND,INF761K01EZ6,,Open Ended Schemes,Debt Scheme - Overnight Fund
+147936,Bank of India Mutual Fund,BANK OF INDIA OVERNIGHT FUND,INF761K01EZ6,,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund
 147943,Bandhan Mutual Fund,BANDHAN Small Cap Fund,INF194KB1AM2,,Open Ended Schemes,Equity Scheme - Small Cap Fund
 147944,Bandhan Mutual Fund,BANDHAN Small Cap Fund,INF194KB1AJ8,,Open Ended Schemes,Equity Scheme - Small Cap Fund
 147945,Bandhan Mutual Fund,BANDHAN Small Cap Fund,INF194KB1AK6,,Open Ended Schemes,Equity Scheme - Small Cap Fund
 147946,Bandhan Mutual Fund,BANDHAN Small Cap Fund,INF194KB1AL4,,Open Ended Schemes,Equity Scheme - Small Cap Fund
-147947,Bank of India Mutual Fund,BANK OF INDIA OVERNIGHT FUND,,INF761K01FB4,Open Ended Schemes,Debt Scheme - Overnight Fund
-147948,Bank of India Mutual Fund,BANK OF INDIA OVERNIGHT FUND,INF761K01EY9,INF761K01EX1,Open Ended Schemes,Debt Scheme - Overnight Fund
-147949,Bank of India Mutual Fund,BANK OF INDIA OVERNIGHT FUND,INF761K01FD0,INF761K01FC2,Open Ended Schemes,Debt Scheme - Overnight Fund
-147950,Bank of India Mutual Fund,BANK OF INDIA OVERNIGHT FUND,,INF761K01EW3,Open Ended Schemes,Debt Scheme - Overnight Fund
-147951,Bank of India Mutual Fund,BANK OF INDIA OVERNIGHT FUND,INF761K01EU7,,Open Ended Schemes,Debt Scheme - Overnight Fund
-147952,Bank of India Mutual Fund,BANK OF INDIA OVERNIGHT FUND,,INF761K01EV5,Open Ended Schemes,Debt Scheme - Overnight Fund
-147953,Bank of India Mutual Fund,BANK OF INDIA OVERNIGHT FUND,,INF761K01FA6,Open Ended Schemes,Debt Scheme - Overnight Fund
+147947,Bank of India Mutual Fund,BANK OF INDIA OVERNIGHT FUND,,INF761K01FB4,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund
+147948,Bank of India Mutual Fund,BANK OF INDIA OVERNIGHT FUND,INF761K01EY9,INF761K01EX1,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund
+147949,Bank of India Mutual Fund,BANK OF INDIA OVERNIGHT FUND,INF761K01FD0,INF761K01FC2,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund
+147950,Bank of India Mutual Fund,BANK OF INDIA OVERNIGHT FUND,,INF761K01EW3,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund
+147951,Bank of India Mutual Fund,BANK OF INDIA OVERNIGHT FUND,INF761K01EU7,,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund
+147952,Bank of India Mutual Fund,BANK OF INDIA OVERNIGHT FUND,,INF761K01EV5,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund
+147953,Bank of India Mutual Fund,BANK OF INDIA OVERNIGHT FUND,,INF761K01FA6,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund
 147954,Franklin Templeton Mutual Fund,Franklin India Credit Risk Fund (No. of segregated portfolios-3),INF090I01TJ6,,Open Ended Schemes,Debt Scheme - Credit Risk Fund
 147955,Franklin Templeton Mutual Fund,Franklin India Credit Risk Fund (No. of segregated portfolios-3),INF090I01TL2,,Open Ended Schemes,Debt Scheme - Credit Risk Fund
 147956,Franklin Templeton Mutual Fund,Franklin India Credit Risk Fund (No. of segregated portfolios-3),INF090I01TK4,,Open Ended Schemes,Debt Scheme - Credit Risk Fund
@@ -10413,10 +10408,10 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 149409,ICICI Prudential Mutual Fund,ICICI Prudential Overnight Fund,INF109KC17H6,,Open Ended Schemes,Debt Scheme - Overnight Fund
 149410,ICICI Prudential Mutual Fund,ICICI Prudential Overnight Fund,INF109KC15H0,,Open Ended Schemes,Debt Scheme - Overnight Fund
 149411,ICICI Prudential Mutual Fund,ICICI Prudential Overnight Fund,INF109KC18H4,,Open Ended Schemes,Debt Scheme - Overnight Fund
-149412,Bank of India Mutual Fund,BANK OF INDIA OVERNIGHT FUND,,,Open Ended Schemes,Debt Scheme - Overnight Fund
-149413,Bank of India Mutual Fund,BANK OF INDIA OVERNIGHT FUND,,,Open Ended Schemes,Debt Scheme - Overnight Fund
-149414,Bank of India Mutual Fund,BANK OF INDIA OVERNIGHT FUND,,,Open Ended Schemes,Debt Scheme - Overnight Fund
-149415,Bank of India Mutual Fund,BANK OF INDIA OVERNIGHT FUND,,,Open Ended Schemes,Debt Scheme - Overnight Fund
+149412,Bank of India Mutual Fund,BANK OF INDIA OVERNIGHT FUND,,,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund
+149413,Bank of India Mutual Fund,BANK OF INDIA OVERNIGHT FUND,,,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund
+149414,Bank of India Mutual Fund,BANK OF INDIA OVERNIGHT FUND,,,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund
+149415,Bank of India Mutual Fund,BANK OF INDIA OVERNIGHT FUND,,,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund
 149430,SBI Mutual Fund,SBI Fixed Maturity Plan (FMP) - Series 57 (1835 Days),INF200KA15C2,,Close Ended Schemes,Income
 149431,SBI Mutual Fund,SBI Fixed Maturity Plan (FMP) - Series 57 (1835 Days),INF200KA14C5,,Close Ended Schemes,Income
 149432,SBI Mutual Fund,SBI Fixed Maturity Plan (FMP) - Series 57 (1835 Days),INF200KA12C9,,Close Ended Schemes,Income
@@ -11190,10 +11185,10 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 150837,UTI Mutual Fund,UTI Fixed Term Income Fund - Series XXXV-I (1260Days),INF789F1AWJ2,,Close Ended Schemes,Income
 150838,Samco Mutual Fund,Samco ELSS Tax Saver Fund,INF0K1H01065,,Open Ended Schemes,Equity Schemes - ELSS- Tax Saver Fund
 150839,Samco Mutual Fund,Samco ELSS Tax Saver Fund,INF0K1H01057,,Open Ended Schemes,Equity Schemes - ELSS- Tax Saver Fund
-150840,DSP Mutual Fund,DSP FMP Series - 267 - 1172 Days,INF740KA1YM2,INF740KA1YN0,Close Ended Schemes,Income
-150841,DSP Mutual Fund,DSP FMP Series - 267 - 1172 Days,INF740KA1YJ8,INF740KA1YK6,Close Ended Schemes,Income
-150842,DSP Mutual Fund,DSP FMP Series - 267 - 1172 Days,INF740KA1YL4,,Close Ended Schemes,Income
-150843,DSP Mutual Fund,DSP FMP Series - 267 - 1172 Days,INF740KA1YI0,,Close Ended Schemes,Income
+150840,DSP Mutual Fund,DSP FMP Series - 267 - 1172 Days,INF740KA1YM2,INF740KA1YN0,Close Ended Schemes,Income/Debt Oriented Schemes - Fixed Term Plan
+150841,DSP Mutual Fund,DSP FMP Series - 267 - 1172 Days,INF740KA1YJ8,INF740KA1YK6,Close Ended Schemes,Income/Debt Oriented Schemes - Fixed Term Plan
+150842,DSP Mutual Fund,DSP FMP Series - 267 - 1172 Days,INF740KA1YL4,,Close Ended Schemes,Income/Debt Oriented Schemes - Fixed Term Plan
+150843,DSP Mutual Fund,DSP FMP Series - 267 - 1172 Days,INF740KA1YI0,,Close Ended Schemes,Income/Debt Oriented Schemes - Fixed Term Plan
 150844,HDFC Mutual Fund,HDFC Nifty G-Sec Dec 2026 Index Fund,INF179KC1EG4,,Open Ended Schemes,Other Scheme - Index Funds
 150845,HDFC Mutual Fund,HDFC Nifty G-Sec Dec 2026 Index Fund,INF179KC1EE9,,Open Ended Schemes,Other Scheme - Index Funds
 150846,HDFC Mutual Fund,HDFC Nifty G-Sec July 2031 Index Fund,INF179KC1EI0,,Open Ended Schemes,Other Scheme - Index Funds
@@ -11590,10 +11585,10 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 151444,Bank of India Mutual Fund,BANK OF INDIA MULTI CAP FUND,INF761K01FQ2,INF761K01FS8,Open Ended Schemes,Equity Scheme - Multi Cap Fund
 151445,Bank of India Mutual Fund,BANK OF INDIA MULTI CAP FUND,INF761K01FU4,,Open Ended Schemes,Equity Scheme - Multi Cap Fund
 151446,Bank of India Mutual Fund,BANK OF INDIA MULTI CAP FUND,INF761K01FT6,INF761K01FV2,Open Ended Schemes,Equity Scheme - Multi Cap Fund
-151447,DSP Mutual Fund,DSP FMP Series - 270 - 1172 Days,INF740KA1YO8,,Close Ended Schemes,Income
-151448,DSP Mutual Fund,DSP FMP Series - 270 - 1172 Days,INF740KA1YP5,INF740KA1YQ3,Close Ended Schemes,Income
-151449,DSP Mutual Fund,DSP FMP Series - 270 - 1172 Days,INF740KA1YR1,,Close Ended Schemes,Income
-151450,DSP Mutual Fund,DSP FMP Series - 270 - 1172 Days,INF740KA1YS9,INF740KA1YT7,Close Ended Schemes,Income
+151447,DSP Mutual Fund,DSP FMP Series - 270 - 1172 Days,INF740KA1YO8,,Close Ended Schemes,Income/Debt Oriented Schemes - Fixed Term Plan
+151448,DSP Mutual Fund,DSP FMP Series - 270 - 1172 Days,INF740KA1YP5,INF740KA1YQ3,Close Ended Schemes,Income/Debt Oriented Schemes - Fixed Term Plan
+151449,DSP Mutual Fund,DSP FMP Series - 270 - 1172 Days,INF740KA1YR1,,Close Ended Schemes,Income/Debt Oriented Schemes - Fixed Term Plan
+151450,DSP Mutual Fund,DSP FMP Series - 270 - 1172 Days,INF740KA1YS9,INF740KA1YT7,Close Ended Schemes,Income/Debt Oriented Schemes - Fixed Term Plan
 151455,HDFC Mutual Fund,HDFC Nifty SDL Oct 2026 Index Fund,INF179KC1FJ5,,Open Ended Schemes,Other Scheme - Index Funds
 151456,HDFC Mutual Fund,HDFC Nifty SDL Oct 2026 Index Fund,INF179KC1FI7,,Open Ended Schemes,Other Scheme - Index Funds
 151457,HDFC Mutual Fund,HDFC MNC Fund,INF179KC1FF3,,Open Ended Schemes,Equity Scheme - Sectoral/ Thematic
@@ -14289,6 +14284,7 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 154704,Navi Mutual Fund,Navi Nifty Reits & Realty Index fund,INF959L01HT0,,Open Ended Schemes,Index Funds - Equity Funds
 154705,Monarch Mutual Fund,Monarch Overnight Fund,INF2ZSC01085,INF2ZSC01069,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund
 154706,Monarch Mutual Fund,Monarch Overnight Fund,INF2ZSC01028,,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund
+154707,Monarch Mutual Fund,Monarch Overnight Fund,,INF2ZSC01044,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund
 154710,Monarch Mutual Fund,Monarch Overnight Fund,,INF2ZSC01036,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund
 154711,Monarch Mutual Fund,Monarch Overnight Fund,INF2ZSC01010,,Open Ended Schemes,Income/Debt Oriented Schemes - Overnight Fund
 154712,Invesco Mutual Fund,Invesco India Nifty India Defence Index Fund,INF205KA1CG8,,Open Ended Schemes,Index Funds - Equity Funds
@@ -14552,6 +14548,10 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 154996,Mirae Asset Mutual Fund,Mirae Asset CRISIL-IBX Financial Services 3-6 Months Debt Index Fund,INF769K01SI5,,Open Ended Schemes,Index Funds - Debt Funds
 154997,Mirae Asset Mutual Fund,Mirae Asset CRISIL-IBX Financial Services 3-6 Months Debt Index Fund,INF769K01SH7,,Open Ended Schemes,Index Funds - Debt Funds
 154998,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life Crisil Liquid Overnight ETF-Growth,INF209KC1AB7,,Open Ended Schemes,Exchange Traded Funds
+154999,DSP Mutual Fund,DSP Contra Fund,INF740KA1A27,,Open Ended Schemes,Equity Schemes - Contra Fund
+155000,DSP Mutual Fund,DSP Contra Fund,INF740KA1A35,INF740KA1A43,Open Ended Schemes,Equity Schemes - Contra Fund
+155001,DSP Mutual Fund,DSP Contra Fund,INF740KA1A01,,Open Ended Schemes,Equity Schemes - Contra Fund
+155002,DSP Mutual Fund,DSP Contra Fund,INF740KA1A50,INF740KA1A19,Open Ended Schemes,Equity Schemes - Contra Fund
 155003,Nippon India Mutual Fund,Nippon India Life Cycle Fund 2036,INF204KC1IG4,INF204KC1II0,Open Ended Schemes,Life Cycle Funds - Life Cycle Fund with Maturity of 10 Years
 155004,Nippon India Mutual Fund,Nippon India Life Cycle Fund 2036,INF204KC1IH2,INF204KC1IJ8,Open Ended Schemes,Life Cycle Funds - Life Cycle Fund with Maturity of 10 Years
 155005,Nippon India Mutual Fund,Nippon India Life Cycle Fund 2036,INF204KC1IE9,,Open Ended Schemes,Life Cycle Funds - Life Cycle Fund with Maturity of 10 Years
@@ -14573,6 +14573,7 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 155031,Tata Mutual Fund,Tata Fixed Maturity Plan Series 62 Scheme A (85 days),INF277KA1FT7,,Close Ended Schemes,Income/Debt Oriented Schemes - Fixed Term Plan
 155032,Tata Mutual Fund,Tata Fixed Maturity Plan Series 62 Scheme A (85 days),INF277KA1FQ3,,Close Ended Schemes,Income/Debt Oriented Schemes - Fixed Term Plan
 155033,Tata Mutual Fund,Tata Fixed Maturity Plan Series 62 Scheme A (85 days),INF277KA1FR1,,Close Ended Schemes,Income/Debt Oriented Schemes - Fixed Term Plan
+155034,Edelweiss Mutual Fund,Edelweiss BSE Midcap 150 Momentum 30 ETF,INF754K01YE4,,Open Ended Schemes,Exchange Traded Funds
 155035,Bandhan Mutual Fund,Bandhan Fixed Maturity Plan (FMP) - Series 222 (77 days),INF194KB1LI7,,Close Ended Schemes,Income/Debt Oriented Schemes - Fixed Term Plan
 155036,Bandhan Mutual Fund,Bandhan Fixed Maturity Plan (FMP) - Series 222 (77 days),INF194KB1LJ5,,Close Ended Schemes,Income/Debt Oriented Schemes - Fixed Term Plan
 155037,Mirae Asset Mutual Fund,Mirae Asset Nifty NBFC ETF,INF769K01SM,,Open Ended Schemes,Exchange Traded Funds
@@ -32811,6 +32812,10 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 138696,DHFL Pramerica Mutual Fund,DHFL Pramerica Medium Term Fund - Direct Plan - Annual Dividend,,,Open Ended Schemes,Debt Scheme - Medium Duration Fund
 138697,DHFL Pramerica Mutual Fund,DHFL Pramerica Medium Term Fund - Direct Plan - Monthly Dividend,,,Open Ended Schemes,Debt Scheme - Medium Duration Fund
 138700,DHFL Pramerica Mutual Fund,DHFL Pramerica Medium Term Fund - Regular Plan - Monthly Dividend,,,Open Ended Schemes,Debt Scheme - Medium Duration Fund
+138879,PGIM India Mutual Fund,PGIM India Arbitrage Fund - Direct Plan - Quarterly Dividend,,,Open Ended Schemes,Hybrid Scheme - Arbitrage Fund
+138880,PGIM India Mutual Fund,PGIM India Arbitrage Fund - Direct Plan - Annual Dividend,,,Open Ended Schemes,Hybrid Scheme - Arbitrage Fund
+138884,PGIM India Mutual Fund,PGIM India Arbitrage Fund - Regular Plan - Quarterly Dividend,,,Open Ended Schemes,Hybrid Scheme - Arbitrage Fund
+138885,PGIM India Mutual Fund,PGIM India Arbitrage Fund - Regular Plan - Annual Dividend,,,Open Ended Schemes,Hybrid Scheme - Arbitrage Fund
 138897,PGIM India Mutual Fund,PGIM India Credit Risk Fund - Direct Plan - Annual Dividend,,,Open Ended Schemes,Debt Scheme - Credit Risk Fund
 138898,PGIM India Mutual Fund,PGIM India Credit Risk Fund - Direct Plan - Growth,,,Open Ended Schemes,Debt Scheme - Credit Risk Fund
 138899,PGIM India Mutual Fund,PGIM India Credit Risk Fund - Direct Plan - Monthly Dividend,,,Open Ended Schemes,Debt Scheme - Credit Risk Fund
@@ -33538,6 +33543,7 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 142394,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life Fixed Term Plan - Series PC (1169 days) - Regular Plan-Growth,,,Close Ended Schemes,Income
 142395,L&T Mutual Fund,L&T Emerging Opportunities Fund-Series I-Direct Plan-IDCW,,,Close Ended Schemes,Growth
 142397,L&T Mutual Fund,L&T Emerging Opportunities Fund-Series I- Regular Plan-IDCW,,,Close Ended Schemes,Growth
+142424,DHFL Pramerica Mutual Fund,DHFL Pramerica Arbitrage Fund - Direct Plan - Half yearly Dividend Option,,,Open Ended Schemes,Hybrid Scheme - Arbitrage Fund
 142429,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life Fixed Term Plan - Series PD (1177 days) - Regular Plan-Growth,,,Close Ended Schemes,Income
 142430,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life Fixed Term Plan - Series PD (1177 days) -REGULAR - NORMAL IDCW,,,Close Ended Schemes,Income
 142431,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life Fixed Term Plan - Series PD (1177 days) -REGULAR - Quarterly IDCW,,,Close Ended Schemes,Income
@@ -35714,7 +35720,6 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 138469,PGIM India Asset Management Private Limite,PGIM India Gilt Fund - Institutional Plan - Dividend,,,Open Ended,Debt Scheme - Gilt Fund
 138473,PGIM India Asset Management Private Limite,PGIM India Gilt Fund - Direct Plan -  Regular Bonus,,,Open Ended,Debt Scheme - Gilt Fund
 138526,PGIM India Asset Management Private Limite,DHFL Pramerica Global Equity Opportunities Fund - Direct Plan - Bonus,,,Open Ended,Other Scheme - FoF Overseas
-142423,PGIM India Asset Management Private Limite,PGIM India Arbitrage Fund - Regular Plan - Half yearly Dividend Option,INF663L01YS5,INF663L01YT3,Open Ended,Hybrid Scheme - Arbitrage Fund
 139077,Kotak Mahindra Asset Management Company Limited.,Kotak FMP Series 191 - Direct - Dividend Payout,INF174K019E9,,Close Ended,Income
 139082,Kotak Mahindra Asset Management Company Limited.,Kotak FMP Series 192 - Direct - Dividend Payout,INF174K013F9,,Close Ended,Income
 139094,HSBC Asset Management (India) Private Ltd.,HSBC Fixed Term Series 125 - Direct Plan Dividend Option,INF336L01KY5,,Close Ended,Income
@@ -36840,7 +36845,6 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 154650,Jio BlackRock Asset Management Private Limited,JioBlackRock Liquid Fund - Regular Plan - Daily IDCW Reinvestment Option,INF22M001275,,Open Ended,Income/Debt Oriented Schemes - Liquid Fund
 154656,Jio BlackRock Asset Management Private Limited,JioBlackRock Liquid Fund - Regular Plan - Weekly IDCW Option,INF22M001283,INF22M001291,Open Ended,Income/Debt Oriented Schemes - Liquid Fund
 154522,Abakkus Investment Managers Private Limited,Abakkus Liquid Fund - Unclaimed IDCW Less than 3 Years,,,Open Ended,Income/Debt Oriented Schemes - Liquid Fund
-154707,Monarch Networth Asset Management Private Limited,Monarch Overnight Fund - Direct Plan-Daily IDCW,INF2ZSC01044,,Open Ended,Income/Debt Oriented Schemes - Overnight Fund
 154709,Monarch Networth Asset Management Private Limited,Monarch Overnight Fund- Regular Plan- Monthly IDCW,INF2ZSC01077,INF2ZSC01051,Open Ended,Income/Debt Oriented Schemes - Overnight Fund
 154779,Carnelian Investment Managers Private Limited,Carnelian Liquid Fund - Regular Plan - Weekly IDCW Reinvest,INF30CN01087,,Open Ended,Income/Debt Oriented Schemes - Liquid Fund
 154931,Invesco Asset Management (India) Private Limited,Invesco India Financial Services Debt Fund - Direct Plan - Daily IDCW (Reinvestment),INF205KA1DP7,,Open Ended,Income/Debt Oriented Schemes - Sectoral Fund
@@ -36852,10 +36856,6 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 154989,Tata Asset Management Private Limited,Tata Nifty Metal Index Fund-Direct Plan-Growth,INF277KA1FH2,,Open Ended,Index Funds - Equity Funds
 154990,Tata Asset Management Private Limited,Tata Nifty Metal Index Fund-Direct Plan-IDCW Payout,INF277KA1FJ8,,Open Ended,Index Funds - Equity Funds
 154991,Tata Asset Management Private Limited,Tata Nifty Metal Index Fund-Regular Plan-IDCW Payout,INF277KA1FI0,,Open Ended,Index Funds - Equity Funds
-155001,DSP Asset Managers Private Limited,DSP Contra Fund - Regular - Growth,INF740KA1A01,,Open Ended,Equity Schemes - Contra Fund
-155002,DSP Asset Managers Private Limited,DSP Contra Fund - Regular - IDCW,INF740KA1A50,INF740KA1A19,Open Ended,Equity Schemes - Contra Fund
-154999,DSP Asset Managers Private Limited,DSP Contra Fund - Direct - Growth,INF740KA1A27,,Open Ended,Equity Schemes - Contra Fund
-155000,DSP Asset Managers Private Limited,DSP Contra Fund - Direct - IDCW,INF740KA1A35,INF740KA1A43,Open Ended,Equity Schemes - Contra Fund
 155011,Tata Asset Management Private Limited,Tata Nifty Energy Index Fund Regular plan IDCW payout,INF277KA1FO8,,Open Ended,Index Funds - Equity Funds
 155012,Tata Asset Management Private Limited,Tata Nifty Energy Index Fund Direct Plan IDCW Reinvestment,INF277KA1FL4,,Open Ended,Index Funds - Equity Funds
 155013,Tata Asset Management Private Limited,Tata Nifty Energy Index Fund Direct plan Growth,INF277KA1FN0,,Open Ended,Index Funds - Equity Funds
@@ -36866,7 +36866,6 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 155026,Bandhan AMC Limited,Bandhan Nifty India Defence Index Fund - Direct Plan - Growth,INF194KB1LH9,,Open Ended,Index Funds - Equity Funds
 155028,Axis Asset Management Co. Ltd.,Axis Nifty MidSmallcap 400 Index Fund,INF846KA1671,,Open Ended,Index Funds - Equity Funds
 155029,Axis Asset Management Co. Ltd.,Axis Nifty MidSmallcap 400 Index Fund-,INF846KA1663,,Open Ended,Index Funds - Equity Funds
-155034,Edelweiss Asset Management Limited,Edelweiss BSE Midcap 150 Momentum 30 ETF,INF754K01YE4,,Open Ended,Exchange Traded Funds (ETFs) - Equity ETF
 155038,quant Money Managers Limited,quant Money Market Fund - Growth Option - Direct Plan,INF966L01FZ6,,Open Ended,Income/Debt Oriented Schemes - Money Market Fund
 155039,quant Money Managers Limited,quant Money Market Fund- IDCW Option - Regular Plan,INF966L01GD1,INF966L01GE9,Open Ended,Income/Debt Oriented Schemes - Money Market Fund
 155040,quant Money Managers Limited,quant Money Market Fund - Growth Option - Regular Plan,INF966L01GC3,,Open Ended,Income/Debt Oriented Schemes - Money Market Fund
@@ -36928,3 +36927,11 @@ SchemeCode,AMC,SchemeName,ISIN,ISINdivReinvestment,SchemeType,Category
 155099,Edelweiss Asset Management Limited,Edelweiss BSE Smallcap 500 Momentum 50 Index Fund - Direct Plan - Growth,,,Open Ended,Index Funds - Equity Funds
 155100,Edelweiss Asset Management Limited,Edelweiss BSE Smallcap 500 Momentum 50 Index Fund - Regular Plan - IDCW,,,Open Ended,Index Funds - Equity Funds
 155097,Edelweiss Asset Management Limited,Edelweiss BSE Smallcap 500 Momentum 50 Index Fund - Direct Plan - IDCW,,,Open Ended,Index Funds - Equity Funds
+155101,HDFC Asset Management Company Limited,HDFC Aggressive Hybrid Active FOF-Direct Plan-Growth Option,,,Open Ended,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic)
+155102,HDFC Asset Management Company Limited,HDFC Aggressive Hybrid Active FOF-Growth Option,,,Open Ended,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic)
+155103,HDFC Asset Management Company Limited,HDFC Aggressive Hybrid Active FOF-Direct Plan-IDCW Option,,,Open Ended,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic)
+155104,HDFC Asset Management Company Limited,HDFC Aggressive Hybrid Active FOF-IDCW Option,,,Open Ended,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic)
+155108,Axis Asset Management Co. Ltd.,Axis Fixed Maturity Plan - Series 133 (364 days) - Regular Plan - Growth,,,Close Ended,Income/Debt Oriented Schemes - Fixed Term Plan
+155105,Axis Asset Management Co. Ltd.,Axis Fixed Maturity Plan - Series 133 (364 days) - Direct Plan - IDCW,,,Close Ended,Income/Debt Oriented Schemes - Fixed Term Plan
+155106,Axis Asset Management Co. Ltd.,Axis Fixed Maturity Plan - Series 133 (364 days) - Regular Plan - IDCW,,,Close Ended,Income/Debt Oriented Schemes - Fixed Term Plan
+155107,Axis Asset Management Co. Ltd.,Axis Fixed Maturity Plan - Series 133 (364 days) - Direct Plan - Growth,,,Close Ended,Income/Debt Oriented Schemes - Fixed Term Plan
